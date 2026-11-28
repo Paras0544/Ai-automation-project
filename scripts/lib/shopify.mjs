@@ -2,6 +2,7 @@
 // Prices and stock come from the store itself, refreshed every run, so reels never show stale prices.
 // Products land in data/catalog.json with source:"shopify" and a finds `type` (jacket, hoodie, …).
 // Photos are NOT downloaded here (that would be hundreds of files); planFinds downloads only the ones it uses.
+import { affiliateConfig, isEarning } from "./affiliate.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { paths } from "./env.mjs";
@@ -72,7 +73,12 @@ export async function importShopify({ log = console.log } = {}) {
   const cache = readCache();
   const seen = new Set();
   let added = 0, updated = 0;
+  const aff = affiliateConfig();
   for (const src of shopify) {
+    // only stores whose links pay AND whose campaign allows social media (everything imported can end up in a reel)
+    if (src.enabled === false) continue;
+    if (!isEarning(`https://${src.domain}/`, aff)) { log(`  ${src.store}: skipped (no paying affiliate link yet)`); continue; }
+    if (aff.social?.[src.domain.replace(/^www\./, "")] === false) { log(`  ${src.store}: skipped (campaign doesn't allow social media)`); continue; }
     for (const [type, handle] of Object.entries(src.collections || {})) {
       let list = [];
       try {

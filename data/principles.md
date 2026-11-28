@@ -39,6 +39,11 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Every link must land on the exact product page. Test new stores' affiliate links end to end before using them; if a network drops deep links, flag it and get it fixed.
 - DM replies should arrive within ~10 minutes of the comment.
 
+## Affiliate programs
+- A store only feeds reels if its affiliate program pays AND allows social media traffic (data/affiliate.json "social"). Bewakoof, Ajio and Jack & Jones on Cuelinks forbid social media: website/guides only.
+- Before turning on a new store: check the campaign isn't paused, social is allowed, and a test link lands on the exact product.
+- Queued stores with readable feeds (Snitch, Powerlook, Bonkers Corner, Urban Monkey, Rare Rabbit) sit in data/sources.json with enabled:false until a paying program approves us.
+
 ## Reach and engagement
 - What Instagram ranks: watch time, sends (shares) per reach, likes per reach, originality. Optimise for those, not vanity.
 - Rotate formats (finds / guess the price / price drops, more as they prove out) and test hooks, hashtags, music, voiceover; let the numbers decide.

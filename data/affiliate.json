@@ -10,7 +10,16 @@
     "tatacliq.com": "https://linksredirect.com/?cid=337706&source=linkkit&url={url_encoded}"
   },
   "amazonTag": "wellpriced-21",
-  "_status": "Cuelinks: Bear House (11.25%), Bewakoof (11.55%), Tata CLiQ (4.25%) approved; Myntra/Flipkart/Ajio pending. Templates need the long (unshortened) link format.",
+  "_status": "Cuelinks (account jesus333qwerty1@gmail.com, cid 337706): Bear House 11.25% (deep links broken: support emailed 28 Nov 2026), Bewakoof 11.55% but NO social media, Tata CLiQ 4.25%. Snitch, Powerlook, Bonkers Corner, Urbanic, Nobero, Beyoung, Souled Store campaigns are paused by the advertiser on Cuelinks. vCommission signup started 28 Nov 2026 (for Snitch/Powerlook/Myntra etc.).",
   "_pendingTemplate": "https://linksredirect.com/?cid=337706&source=linkkit&url={url_encoded}",
-  "telegram": "https://t.me/wellpricedfit"
+  "telegram": "https://t.me/wellpricedfit",
+  "social": {
+    "_help": "Campaign rules from Cuelinks: false = commissions are rejected for social media traffic (Instagram, Telegram, DMs). Such stores may only appear on the website/guides.",
+    "bewakoof.com": false,
+    "ajio.com": false,
+    "jackjones.in": false,
+    "thebearhouse.com": true,
+    "tatacliq.com": true,
+    "myntra.com": true
+  }
 }

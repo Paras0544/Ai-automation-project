@@ -25,6 +25,56 @@
         "loafer": "loafers",
         "co-ord": "co-ords"
       }
+    },
+    {
+      "store": "Snitch",
+      "domain": "snitch.com",
+      "enabled": false,
+      "_waiting": "Feed readable from GitHub (checked 28 Nov 2026). Turn on only once an affiliate program that allows social media pays for it (Cuelinks campaign paused; try vCommission / brand's own program). Then fill collections from https://snitch.com/collections.json.",
+      "maxPrice": 2499,
+      "perCollection": 40,
+      "minSizes": 3,
+      "collections": {}
+    },
+    {
+      "store": "Powerlook",
+      "domain": "powerlook.in",
+      "enabled": false,
+      "_waiting": "Feed readable from GitHub (checked 28 Nov 2026). Turn on only once an affiliate program that allows social media pays for it (Cuelinks campaign paused; try vCommission / brand's own program). Then fill collections from https://powerlook.in/collections.json.",
+      "maxPrice": 2499,
+      "perCollection": 40,
+      "minSizes": 3,
+      "collections": {}
+    },
+    {
+      "store": "Bonkers Corner",
+      "domain": "bonkerscorner.com",
+      "enabled": false,
+      "_waiting": "Feed readable from GitHub (checked 28 Nov 2026). Turn on only once an affiliate program that allows social media pays for it (Cuelinks campaign paused; try vCommission / brand's own program). Then fill collections from https://bonkerscorner.com/collections.json.",
+      "maxPrice": 2499,
+      "perCollection": 40,
+      "minSizes": 3,
+      "collections": {}
+    },
+    {
+      "store": "Urban Monkey",
+      "domain": "urbanmonkey.com",
+      "enabled": false,
+      "_waiting": "Feed readable from GitHub (checked 28 Nov 2026). Turn on only once an affiliate program that allows social media pays for it (Cuelinks campaign paused; try vCommission / brand's own program). Then fill collections from https://urbanmonkey.com/collections.json.",
+      "maxPrice": 2499,
+      "perCollection": 40,
+      "minSizes": 3,
+      "collections": {}
+    },
+    {
+      "store": "Rare Rabbit",
+      "domain": "thehouseofrare.com",
+      "enabled": false,
+      "_waiting": "Feed readable from GitHub (checked 28 Nov 2026). Turn on only once an affiliate program that allows social media pays for it (Cuelinks campaign paused; try vCommission / brand's own program). Then fill collections from https://thehouseofrare.com/collections.json.",
+      "maxPrice": 2499,
+      "perCollection": 40,
+      "minSizes": 3,
+      "collections": {}
     }
   ]
 }
