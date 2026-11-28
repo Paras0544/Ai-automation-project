@@ -101,11 +101,12 @@ export function nextIdeas(count = 1) {
       const fScore = sample(arms.formats[format]);
       if (format === "steal") {
         const f = st.formats.steal;
-        const n = candidatesFor("steal", "any", f.cap || 3999).length;
+        let n = 0;
+        try { n = candidatesFor("steal", "any", f.cap || 4999).length; } catch { n = 0; } // budget below the cheapest possible look
         if (n >= 6)
           for (const a of f.aesthetics || []) {
             if (ideas.some((i) => i.type === a) || avoid.has(a)) continue;
-            options.push({ format, type: a, cap: f.cap || 3999, score: fScore * fw * sample(arms.types[a]) * (st.typeBoost?.[a] ?? 1) });
+            options.push({ format, type: a, cap: f.cap || 4999, score: fScore * fw * sample(arms.types[a]) * (st.typeBoost?.[a] ?? 1) });
           }
         continue;
       }

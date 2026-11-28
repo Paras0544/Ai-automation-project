@@ -109,9 +109,16 @@ const ideas = [...manual];
         used++;
         continue;
       }
-      console.log(`✗ stopped: ${e.message}`);
+      const apiLimit = /quota|RESOURCE_EXHAUSTED|429|rate.?limit|fetch failed|ECONNRESET|ETIMEDOUT|\b5\d\d\b/i.test(e.message + " " + (e.status || ""));
       if (id) results.push({ id, occasion, ok: false, flags: [`error: ${e.message.split("\n")[0]}`], look: readLook(id) });
-      break; // API limits or errors: stop so the remaining ideas stay in the queue
+      if (!apiLimit) {
+        // a bad idea (can't be planned) shouldn't cost the day's other reels
+        console.log(`- skipped: ${e.message.split("\n")[0]}`);
+        used++;
+        continue;
+      }
+      console.log(`✗ stopped: ${e.message}`);
+      break; // API limits: stop so the remaining ideas stay in the queue
     }
   }
 

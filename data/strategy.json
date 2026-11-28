@@ -18,7 +18,7 @@
     "steal": {
       "weight": 1.0,
       "topic": "Steal the look: {type} under {cap}",
-      "cap": 3999,
+      "cap": 4999,
       "aesthetics": [
         "old money",
         "clean casual",
