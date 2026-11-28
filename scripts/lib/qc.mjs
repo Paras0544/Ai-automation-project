@@ -39,7 +39,7 @@ FAIL the reel (pass=false) if ANY of these is true:
 Otherwise pass=true. Be strict but don't invent problems you can't see.
 
 Brand standards:
-${principles.slice(0, 3000)}`;
+${principles.slice(0, 8000)}`;
   try {
     return await generateJson(prompt, schema, { temperature: 0.2, images });
   } catch (e) {

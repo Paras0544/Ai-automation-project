@@ -1,6 +1,7 @@
 // "Finds" reels: ONE kind of product (jackets, hoodies, cargos…), 4-5 picks, every one under a price cap.
 // Products, prices and stock come from the stores' live feeds (shopify.mjs), so what the reel shows is what the link sells.
 // Idea line format (data/ideas.txt):   Hoodies under ₹1,499 | hoodie | 1499
+import { styleOf, aestheticFit, styleBrief } from "./style.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { generateJson } from "./gemini.mjs";
@@ -29,8 +30,10 @@ function onePerStyle(list) {
   const seen = new Set();
   return list.filter((c) => {
     const k = styleKey(c);
-    if (seen.has(k)) return false;
+    const img = (c.imageUrl || "").split("?")[0];
+    if (seen.has(k) || (img && seen.has(img))) return false;
     seen.add(k);
+    if (img) seen.add(img);
     return true;
   });
 }
@@ -41,7 +44,9 @@ export function findsCandidates(types, cap) {
   return onePerStyle(
     Object.values(readCache())
       .filter((c) => c.source === "shopify" && c.inStock !== false && (any || want.has(c.type)) && c.price && c.price <= cap && c.imageUrl)
-      .sort((a, b) => (a.timesUsed || 0) - (b.timesUsed || 0) || a.price - b.price),
+      .map((c) => ({ ...c, style: styleOf(c) }))
+      .filter((c) => c.style.verdict !== "out") // skinny fits, loud prints etc. never make a reel
+      .sort((a, b) => b.style.score - a.style.score || (a.timesUsed || 0) - (b.timesUsed || 0) || a.price - b.price),
   );
 }
 
@@ -102,6 +107,7 @@ Rules:
 - Pick the ones a stylish 22-year-old would actually want right now: trendy but wearable, clean colours, no loud slogans or cartoon prints.
 - Make the set varied: different colours AND visibly different styles (never 3 near-identical items), and prefer products used fewer times.
 - Labels: shorten the product name; keep EVERY colour in it and never invent colours, fabrics or features that aren't in the name.
+- ${styleBrief()}
 - Never mention celebrities. Never claim you wore or tested anything. Don't state prices in the hook other than "under ${inr(cap)}".${rulesForPrompt()}${problem ? `\n\nYour previous answer was rejected: ${problem}. Fix it.` : ""}`;
 }
 
@@ -149,20 +155,21 @@ export const minFor = (format) => (format === "guess" || format === "pricedrop" 
 export function candidatesFor(format, types, cap) {
   if (format === "pricedrop") return priceDrops().filter((c) => c.price <= cap).slice(0, 25);
   if (format === "steal") {
-    // each piece gets what the budget leaves after the cheapest possible other two pieces
-    const all = findsCandidates("any", 2499).sort((a, b) => (a.timesUsed || 0) - (b.timesUsed || 0) || a.price - b.price);
+    // pieces that fit the aesthetic ("old money" → knits, pleated trousers, loafers); each piece gets what the
+    // budget leaves after the cheapest possible other two pieces
     const cats = ["top", "bottom", "footwear"];
-    const min = Object.fromEntries(cats.map((k) => [k, all.find((c) => c.category === k)?.price]));
-    if (cats.some((k) => !min[k])) return [];
+    const every = findsCandidates("any", 2499).map((c) => ({ ...c, fit: aestheticFit(c, types) }));
+    const pool = Object.fromEntries(cats.map((k) => {
+      const inCat = every.filter((c) => c.category === k);
+      const good = inCat.filter((c) => c.fit >= 1);
+      const ok = inCat.filter((c) => c.fit > 0);
+      return [k, (good.length >= 2 ? good : ok.length ? ok : inCat).sort((a, b) => b.fit - a.fit || b.style.score - a.style.score || (a.timesUsed || 0) - (b.timesUsed || 0) || a.price - b.price)];
+    }));
+    if (cats.some((k) => !pool[k].length)) return [];
+    const min = Object.fromEntries(cats.map((k) => [k, Math.min(...pool[k].map((c) => c.price))]));
     const floor = cats.reduce((t, k) => t + min[k], 0);
-    if (floor > cap) throw new Error(`only 0 usable looks: the cheapest top+bottom+shoes is ${inr(floor)}, over ${inr(cap)}`);
-    const by = {};
-    for (const c of all) {
-      if (!cats.includes(c.category)) continue;
-      const room = cap - (floor - min[c.category]);
-      if (c.price <= room && (by[c.category] ||= []).length < 8) by[c.category].push(c);
-    }
-    return cats.flatMap((k) => by[k] || []);
+    if (floor > cap) throw new Error(`only 0 usable looks: the cheapest "${types}" top+bottom+shoes is ${inr(floor)}, over ${inr(cap)}`);
+    return cats.flatMap((k) => pool[k].filter((c) => c.price <= cap - (floor - min[k])).slice(0, 10));
   }
   return findsCandidates(types, cap).slice(0, 25);
 }
@@ -174,7 +181,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
   const cands = candidatesFor(format, types, cap);
   if (cands.length < need) throw new Error(`only ${cands.length} usable products for ${format} "${types}" under ${inr(cap)} right now`);
   const byId = new Map(cands.map((c) => [c.id, c]));
-  const list = cands.map((c) => `${c.id} | ${format === "steal" ? `[${c.category}] ` : ""}${c.title} | ${inr(c.price)}${c.wasPrice ? ` (was ${inr(c.wasPrice)}, -${c.dropPct}%)` : ""} | ${c.sizesInStock ?? "?"} sizes | used ${c.timesUsed || 0}x`).join("\n");
+  const list = cands.map((c) => `${c.id} | ${format === "steal" ? `[${c.category}] ` : ""}${c.style?.verdict === "in" ? "[in] " : ""}${c.title} | ${inr(c.price)}${c.wasPrice ? ` (was ${inr(c.wasPrice)}, -${c.dropPct}%)` : ""} | ${c.sizesInStock ?? "?"} sizes | used ${c.timesUsed || 0}x`).join("\n");
 
   const hookStyle = pickVariant("hook");
   const hashtagStyle = pickVariant("hashtags");

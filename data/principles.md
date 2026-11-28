@@ -4,9 +4,17 @@ Every reel, change and review is checked against this list. It comes from Paras'
 
 ## Who it's for and what sells
 - Indian guys ~18–28 on a budget. Promise: looks expensive, costs little.
-- Single trendy items (jackets, sweatshirts, hoodies, shirts, cargos, sneakers…), never full outfits. Nobody buys a ₹10k outfit.
+- Single trendy items (jackets, sweatshirts, hoodies, shirts, cargos, sneakers…), never expensive full outfits. Nobody buys a ₹10k outfit.
+- Exception, approved by Paras: the "Steal the look" series shows one cheap 3-piece look (top + bottom + shoes, total under the cap) where each piece is linked on its own. Don't fail it for being an outfit; do fail it if the pieces don't match the aesthetic in the hook.
 - Budget-friendly per item. Nothing that breaks the "well priced" promise (no ₹2.5k sunglasses).
 - Variety: different styles and colours in one reel; never the same design in 4 colours; don't repeat a product type within ~3 days.
+
+## Style: what's actually in (Paras, 28 Nov 2026: "you will keep posting things no one buys nowadays")
+- Follow data/style.json, refreshed weekly from current trend sources. Products are scored before the AI sees them.
+- In: relaxed / straight / wide / pleated bottoms, oversized or boxy tops, knits and textured fabrics, overshirts and shackets, clean minimal sneakers, suede, loafers.
+- Out (never in a reel or on the site): skinny or slim-fit bottoms, ripped or heavily distressed denim, bootcut, loud character or slogan prints, neon.
+- Basics without a trend signal are fine as fillers (at most ~1 in 3); not everything has to be hype, but every reel should feel current.
+- A steal-the-look must read as its aesthetic at a glance (old money = knits, linen, pleated trousers, loafers or clean sneakers; no cargos, flannels or graphics).
 
 ## Accuracy (never compromise)
 - Every product, photo, name and price comes from the store's live data. Labels can't add or drop colours or invent features.

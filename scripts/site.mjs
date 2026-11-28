@@ -1,5 +1,6 @@
 // npm run site  ->  builds the shop website into site/ (one page per reel, every item with a buy link)
 // Cloudflare Pages runs this automatically on every push: build command "node scripts/site.mjs", output "site".
+import { isWearable } from "./lib/style.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { paths } from "./lib/env.mjs";
@@ -34,6 +35,7 @@ const looks = fs
   .filter((f) => f.endsWith(".json"))
   .map((f) => JSON.parse(fs.readFileSync(path.join(paths.looks, f), "utf8")))
   .filter((l) => l.items?.length && l.items.every((i) => i.url) && !failed.has(l.id) && (rendered.has(l.id) || l.status === "ready"))
+  .filter((l) => l.kind && l.kind !== "outfit") // old Amazon-era outfit looks (slim jeans etc.) are retired from the site
   .map((l) => ({ ...l, mtime: fs.statSync(path.join(paths.looks, `${l.id}.json`)).mtimeMs }))
   .sort((a, b) => b.mtime - a.mtime);
 
@@ -108,7 +110,7 @@ const tgUrl = cfg.telegram || "https://t.me/wellpricedfit";
 const productLooks = looks
   .filter((l) => isProduct(l) && !l.retired && l.qc?.pass !== false)
   .sort((a, b) => String(b.publishedAt || b.createdAt || "").localeCompare(String(a.publishedAt || a.createdAt || "")));
-const shown = productLooks.length ? productLooks : looks;
+const shown = productLooks;
 const heroLook = productLooks.find((l) => l.videoUrl);
 const hero = heroLook
   ? `<div class="hero"><video src="${esc(heroLook.videoUrl)}" ${heroLook.coverUrl ? `poster="${esc(heroLook.coverUrl)}"` : ""} autoplay muted loop playsinline preload="metadata"></video>
@@ -267,7 +269,7 @@ const history = (() => {
   }
 })();
 const priceItems = Object.values(cache)
-  .filter((c) => c.name && c.price && history[c.id]?.length)
+  .filter((c) => c.name && c.price && history[c.id]?.length && isWearable(c))
   .map((c) => {
     const pts = history[c.id];
     const prices = pts.map((p) => p[1]);
