@@ -167,8 +167,11 @@ const Grid: React.FC<{ look: Look }> = ({ look }) => {
       <div style={{ marginTop: 40, display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 20, width: "100%" }}>
         {items.map((it, i) => {
           const s = useSpring(4 + i * 3);
+          // odd count: the first tile runs two rows tall so the grid has no hole
+          const tall = i === 0 && items.length % cols !== 0 && items.length > cols;
+          const h = cols === 2 ? 560 : 430;
           return (
-            <div key={i} style={{ position: "relative", borderRadius: 20, overflow: "hidden", height: cols === 2 ? 560 : 430, opacity: s, transform: `scale(${0.9 + 0.1 * s})` }}>
+            <div key={i} style={{ position: "relative", borderRadius: 20, overflow: "hidden", height: tall ? h * 2 + 20 : h, gridRow: tall ? "span 2" : undefined, opacity: s, transform: `scale(${0.9 + 0.1 * s})` }}>
               <Img src={staticFile(it.image)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 20%" }} />
               <div style={{ position: "absolute", left: 12, bottom: 12, background: STICKER, color: "#fff", fontFamily: fonts.sans, fontWeight: 800, fontSize: cols === 2 ? 46 : 36, padding: "6px 16px", borderRadius: 12 }}>{inr(it.price)}</div>
             </div>

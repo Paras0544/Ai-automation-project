@@ -87,7 +87,7 @@ const schema = S("OBJECT", {
 const FORMAT_BRIEF = {
   finds: (topic, cap) => `Make ONE "finds" reel: "${topic}". Every product must cost at most ${inr(cap)}. The reel shows each product with its price, then all of them together.`,
   guess: (topic, cap) => `Make ONE "guess the price" reel: "${topic}". Each product appears with "guess the price?" before its real price is revealed. Pick products that LOOK more expensive than they are (clean, premium-looking), with DIFFERENT prices so guessing is fun. The hook should dare viewers to guess. Every product costs at most ${inr(cap)}.`,
-  steal: (topic, cap) => `Make ONE "steal the look" reel: "${topic}". Build ONE complete outfit in that aesthetic from 3 or 4 pieces, exactly one per category (top, bottom, footwear, and optionally a layer/outerwear). The pieces must go together (colours, vibe). Total of all pieces must be at most ${inr(cap)}: add up the prices before answering (check the sum). The hook should make the look feel aspirational and the price feel like a steal.`,
+  steal: (topic, cap) => `Make ONE "steal the look" reel: "${topic}". Build ONE complete outfit in that aesthetic from exactly 3 pieces: one top, one bottom, one pair of footwear. The pieces must go together (colours, vibe). Total of all pieces must be at most ${inr(cap)}: add up the prices before answering (check the sum). The hook should make the look feel aspirational and the price feel like a steal.`,
   pricedrop: (topic) => `Make ONE "price drop" reel: "${topic}". These products are cheaper today than the highest price we recorded in the last 30 days (shown as "was"). The hook should create urgency without exaggerating.`,
 };
 
@@ -95,7 +95,7 @@ function prompt(topic, cap, list, problem, format = "finds", hook = null) {
   return `You run "Well Priced" (@wellpriced.fit), an honest Indian menswear page for guys aged 18-28 on a budget. Promise: looks expensive, costs little.
 ${FORMAT_BRIEF[format](topic, cap)}${hook && HOOK_STYLE[hook] ? `\nHook style: ${HOOK_STYLE[hook]}` : ""}
 
-Pick ${MIN_FINDS} to ${MAX_FINDS} products ONLY from this list (id | name | price | sizes in stock | times used before):
+${format === "steal" ? "Pick EXACTLY 3 products — one [top], one [bottom], one [footwear] —" : format === "guess" ? "Pick 3 or 4 products" : `Pick ${MIN_FINDS} to ${MAX_FINDS} products`} ONLY from this list (id | name | price | sizes in stock | times used before):
 ${list}
 
 Rules:
@@ -109,10 +109,17 @@ function validate(ai, byId, cap, need = MIN_FINDS, format = "finds") {
   const picks = ai?.picks || [];
   if (picks.length < need) return `pick at least ${need} products`;
   if (format === "steal") {
-    const cats = picks.map((p) => byId.get(p.id)?.category);
+    const seenCat = new Set();
+    ai.picks = picks.filter((p) => {
+      const k = byId.get(p.id)?.category;
+      if (!k || !["top", "bottom", "footwear"].includes(k) || seenCat.has(k)) return false;
+      seenCat.add(k);
+      return true;
+    });
+    const cats = ai.picks.map((p) => byId.get(p.id)?.category);
     if (new Set(cats).size !== cats.length) return "use exactly one piece per category";
     if (!cats.includes("top") || !cats.includes("bottom") || !cats.includes("footwear")) return "the look needs a top, a bottom and footwear";
-    const total = picks.reduce((s, p) => s + (byId.get(p.id)?.price || 0), 0);
+    const total = ai.picks.reduce((s, p) => s + (byId.get(p.id)?.price || 0), 0);
     if (total > cap) return `the pieces add up to ${inr(total)}, over ${inr(cap)}`;
     return null;
   }
@@ -183,12 +190,19 @@ export async function planFinds(topic, types, cap, format = "finds") {
   }
   if (problem && format === "steal") {
     // fall back to the cheapest valid look (one per category) so the series doesn't skip a day
-    const pick = ["top", "bottom", "footwear"].map((k) => cands.filter((c) => c.category === k).sort((a, b) => a.price - b.price)[0]);
+    const mine = Object.fromEntries((ai?.picks || []).map((p) => byId.get(p.id)).filter(Boolean).map((c) => [c.category, c]));
+    const cheapest = (k) => cands.filter((c) => c.category === k).sort((a, b) => a.price - b.price)[0];
+    let pick = ["top", "bottom", "footwear"].map((k) => mine[k] || cheapest(k));
+    // still over budget: swap the priciest AI piece for the cheapest of its category until it fits
+    for (let i = 0; i < 3 && pick.every(Boolean) && pick.reduce((t, c) => t + c.price, 0) > cap; i++) {
+      const j = pick.reduce((m, c, k) => (c.price - cheapest(c.category).price > pick[m].price - cheapest(pick[m].category).price ? k : m), 0);
+      pick[j] = cheapest(pick[j].category);
+    }
     if (pick.every(Boolean) && pick.reduce((t, c) => t + c.price, 0) <= cap) {
       ai = { ...(ai || {}), picks: pick.map((c) => ({ id: c.id, label: c.name, why: "" })) };
       ai.hook ||= topic; ai.subhook ||= ""; ai.caption ||= topic; ai.hashtags ||= ["mensfashion", "budgetfashion", "stealthelook"];
       problem = null;
-      console.log("  steal: used the cheapest valid combination");
+      console.log("  steal: repaired the look to fit the budget");
     }
   }
   if (problem) throw new Error(`couldn't plan "${topic}": ${problem}`);
