@@ -1,5 +1,6 @@
 // npm run site  ->  builds the shop website into site/ (one page per reel, every item with a buy link)
 // Cloudflare Pages runs this automatically on every push: build command "node scripts/site.mjs", output "site".
+import { redirectLines } from "./lib/shortlinks.mjs";
 import { isWearable } from "./lib/style.mjs";
 import fs from "node:fs";
 import path from "node:path";
@@ -390,6 +391,8 @@ fs.writeFileSync(
   ),
 );
 fs.writeFileSync(path.join(outDir, "google6b60ae15a0959df0.html"), "google-site-verification: google6b60ae15a0959df0.html");
+// short links (/go/<product>-<code>) for DMs: same codes the DM bot computes
+fs.writeFileSync(path.join(outDir, "_redirects"), redirectLines([...productLooks].sort((a, b) => b.mtime - a.mtime), ["dm"], cfg).join("\n") + "\n");
 fs.writeFileSync(path.join(outDir, "_headers"), "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n");
 const earning = looks.flatMap((l) => l.items).filter((i) => affiliateUrl(i.url, cfg) !== i.url).length;
 const allItems = looks.reduce((s, l) => s + l.items.length, 0);

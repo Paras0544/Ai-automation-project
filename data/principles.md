@@ -34,6 +34,11 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Keep named series people can follow: Guess the price, Steal the look, Finds, Price drops. Add series that fit; drop ones that the numbers say don't work.
 - Every channel funnels into the others: captions, the reel end card, the website, DMs and Telegram all point at each other (Telegram join is on every page).
 
+## Links (Paras, 28 Nov 2026: long links look ugly and land on the homepage)
+- Links people see (DMs, bio, captions) are short and readable on our domain: wellpriced.pages.dev/go/<product>-<code>.
+- Every link must land on the exact product page. Test new stores' affiliate links end to end before using them; if a network drops deep links, flag it and get it fixed.
+- DM replies should arrive within ~10 minutes of the comment.
+
 ## Reach and engagement
 - What Instagram ranks: watch time, sends (shares) per reach, likes per reach, originality. Optimise for those, not vanity.
 - Rotate formats (finds / guess the price / price drops, more as they prove out) and test hooks, hashtags, music, voiceover; let the numbers decide.

@@ -6,6 +6,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { paths } from "./lib/env.mjs";
 import { affiliateUrl, affiliateConfig } from "./lib/affiliate.mjs";
+import { bestLink } from "./lib/shortlinks.mjs";
 
 const token = (process.env.IG_ACCESS_TOKEN || "").trim();
 const igLogin = /^IG/.test(token);
@@ -34,9 +35,10 @@ async function ig(method, url, params = {}) {
 // keyword match: "link", "LINK pls", "links?", "🔗" … (also the reel's own keyword if it has one)
 export const wantsLink = (text, kw = "LINK") => new RegExp(`(^|\\W)(${kw}|links?|🔗)(\\W|$)`, "i").test(String(text || ""));
 
-export function dmText(look, cfg = affiliateConfig()) {
-  const lines = look.items.map((it, n) => `${n + 1}. ${it.name}: ${inr(it.price)}\n${affiliateUrl(it.url, cfg, `dm-${look.id}`)}`);
-  return [`Here are the links from "${look.hook}" 👇`, "", ...lines, "", "Prices were checked when the reel went live; the store's price is final.", "", "🔔 Daily drops before anyone else: t.me/wellpricedfit", "(Affiliate links: we may earn a small commission at no cost to you.)"].join("\n").slice(0, 1000);
+export async function dmText(look, cfg = affiliateConfig()) {
+  const lines = [];
+  for (const [n, it] of look.items.entries()) lines.push(`${n + 1}. ${it.name} · ${inr(it.price)}\n${await bestLink(it, `dm-${look.id}`, cfg)}`);
+  return [`Here you go 👇`, "", ...lines, "", "Follow @wellpriced.fit so you don't miss tomorrow's finds.", "🔔 Price drops first: t.me/wellpricedfit", "", "Prices checked when the reel went live; the store's price is final. Affiliate links: we may earn a small commission at no cost to you."].join("\n").slice(0, 1000);
 }
 
 if (!token || !IG_USER) {
@@ -66,7 +68,7 @@ if (!token || !IG_USER) {
       const r = (state.perReel[lookId] ||= { asked: 0, sent: 0, failed: 0 });
       r.asked++;
       try {
-        await ig("POST", `${API}/${IG_USER}/messages`, { recipient: { comment_id: c.id }, message: { text: dmText(look, cfg) } });
+        await ig("POST", `${API}/${IG_USER}/messages`, { recipient: { comment_id: c.id }, message: { text: await dmText(look, cfg) } });
         r.sent++;
         sent++;
         state.handled[c.id] = { ok: true, at: new Date().toISOString(), look: lookId };
