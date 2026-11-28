@@ -1,5 +1,17 @@
 {
-  "handled": {},
-  "perReel": {},
+  "handled": {
+    "18123172472286407": {
+      "ok": true,
+      "at": "2026-11-28T15:12:00.741Z",
+      "look": "guess-the-price-polos"
+    }
+  },
+  "perReel": {
+    "guess-the-price-polos": {
+      "asked": 1,
+      "sent": 1,
+      "failed": 0
+    }
+  },
   "errors": []
 }
