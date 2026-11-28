@@ -81,7 +81,7 @@
   "rampPaused": false,
   "_ramp": "Posting ramp: 1/day until 4 Dec, 2/day from 5 Dec (19:17 IST slot), 3/day from 12 Dec (14:17 IST slot). Set rampPaused true to hold at 1/day.",
   "dm": {
-    "enabled": false,
+    "enabled": true,
     "keyword": "LINK",
     "_note": "Comment-to-DM (scripts/dm.mjs, hourly). Turn enabled on only after a real comment from a non-admin account got the DM; then reels and captions say 'Comment LINK'."
   }
