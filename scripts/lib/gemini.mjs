@@ -43,7 +43,7 @@ export async function generateJson(prompt, schema, opts = {}) {
         exhausted.add(m);
         const next = await nextFreeModel().catch(() => undefined);
         if (next) {
-          console.log(`  (${m} used up its free daily limit; switching to ${next})`);
+          console.log(`  (${m} ${e.status === 404 ? "isn't available" : "used up its free daily limit"}; switching to ${next})`);
           i--; // doesn't count as a retry
           continue;
         }
@@ -85,7 +85,7 @@ async function callJson(m, prompt, schema, { temperature = 0.9, images = [] } = 
   const body = await res.json().catch(() => ({}));
   if (!res.ok) {
     const msg = body?.error?.message || res.statusText;
-    if (res.status === 404) throw new Error(`Model "${m}" not found. Run "npm run models" and set GEMINI_MODEL in .env.\n${msg}`);
+    if (res.status === 404) throw Object.assign(new Error(`Model "${m}" not found. Run "npm run models" and set GEMINI_MODEL in .env.\n${msg}`), { daily: true, status: 404 }); // gone/retired: rotate like a used-up model
     const err = new Error(res.status === 429 ? `Free-tier limit hit, wait a minute and retry.\n${msg}` : `Gemini error ${res.status}: ${msg}`);
     err.status = res.status;
     err.retry = [500, 502, 503, 504].includes(res.status) || (res.status === 429 && !/per ?day|daily|billing/i.test(msg));
