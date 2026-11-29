@@ -18,3 +18,9 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 
 ## Gemini
 - 2026-11-29: Repeated manual dispatches burned the free daily quota of most flash models; QC fell back down the chain to gemini-3-flash-preview. Fine at 1–2 runs/day; watch once 3 reels/day starts.
+
+## 2026-11-29 Instagram insights still blocked
+- Re-tried: token from app 1197609799595445 (insights permission is already "Ready for testing") → login dialog forces picking business "Well Priced | Men's Outfits" (2153849711936807), which is disabled because Paras's Facebook account isn't in it.
+- Partner share 2153 → 1450796073345864 again refused ("Unable to add a partner, try again later").
+- New app "Well Priced Insights" (1537987511554847) created: Unified login requires a business portfolio too, so it doesn't help. Unused; delete only if Paras asks.
+- Weekly review: retry the partner share each Sunday; once it works, regenerate the token (Generate token → pick @wellpriced.fit with insights) and Paras updates IG_ACCESS_TOKEN.
