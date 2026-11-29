@@ -1,0 +1,107 @@
+{
+  "id": "guess-the-price-oxford-shirts",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: oxford shirts",
+  "type": "oxford",
+  "budget": 1299,
+  "hook": "Under ₹1,299 office shirts price guess",
+  "subhook": "sahi price guess karo bhai",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Comment your guesses for these clean shirts",
+  "hashtags": [
+    "oxfordshirts",
+    "budgetfits",
+    "streetwearindia"
+  ],
+  "hookStyle": "number",
+  "hashtagStyle": "niche-3",
+  "voiceover": "off",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-11-29T04:53:40.846Z",
+  "createdAt": "2026-11-29T04:53:40.846Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-beek",
+      "name": "Men White Casual Shirt",
+      "why": "Pair with dark blue denim",
+      "store": "The Bear House",
+      "price": 999,
+      "image": "catalog/thebearhouse-beek.jpg",
+      "url": "https://thebearhouse.com/products/beek",
+      "productTitle": "Men White Solid Slim Fit Pure Cotton Casual Shirt",
+      "type": "oxford",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-unam",
+      "name": "Men Beige Solid Shirt",
+      "why": "Style with pleated black trousers",
+      "store": "The Bear House",
+      "price": 999,
+      "image": "catalog/thebearhouse-unam.jpg",
+      "url": "https://thebearhouse.com/products/unam",
+      "productTitle": "Men Beige Solid Slim Fit Cotton Shirt",
+      "type": "oxford",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-solomun",
+      "name": "Men Green Striped Shirt",
+      "why": "Layer over a plain tee",
+      "store": "The Bear House",
+      "price": 999,
+      "image": "catalog/thebearhouse-solomun.jpg",
+      "url": "https://thebearhouse.com/products/solomun",
+      "productTitle": "Men Green Striped Slim Fit Pure Cotton Casual Shirt",
+      "type": "oxford",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-fria",
+      "name": "Men Grey Striped Casual Shirt",
+      "why": "Wear with tailored white pants",
+      "store": "The Bear House",
+      "price": 999,
+      "image": "catalog/thebearhouse-fria.jpg",
+      "url": "https://thebearhouse.com/products/fria",
+      "productTitle": "Men Grey Pure Cotton Slim Fit Striped Casual Shirt",
+      "type": "oxford",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2495
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_77bf408ff0.mp3",
+  "coverSeconds": 15.23,
+  "qc": {
+    "pass": false,
+    "score": 4,
+    "issues": [
+      "Reel consists entirely of basics, violating the brand standard that basics should be at most 1 in 3 items.",
+      "Slim-fit silhouettes contradict the 'In' style guide which calls for oversized or boxy tops.",
+      "Hook promises 'office shirts' but product labels explicitly state 'Casual Shirt'."
+    ],
+    "improvements": [
+      "Replace slim-fit items with oversized or boxy fits to align with current trends.",
+      "Mix in textured fabrics or overshirts to provide variety beyond simple cotton basics.",
+      "Ensure the hook terminology matches the product labels for better consistency."
+    ],
+    "at": "2026-11-29T04:57:50.344Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-oxford-shirts.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-oxford-shirts.cover.jpg",
+  "postCaption": "Comment your guesses for these clean shirts\n\n1. Men White Casual Shirt – ₹999 (The Bear House)\n2. Men Beige Solid Shirt – ₹999 (The Bear House)\n3. Men Green Striped Shirt – ₹999 (The Bear House)\n4. Men Grey Striped Casual Shirt – ₹999 (The Bear House)\nPrices checked 29 Nov; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#oxfordshirts #budgetfits #streetwearindia",
+  "publishedAt": "2026-11-29T04:57:52.211Z"
+}

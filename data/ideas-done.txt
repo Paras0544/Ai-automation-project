@@ -17,3 +17,5 @@ Guess the price: polos | polo | 1299 | guess  ->  guess-the-price-polos
 Guess the price: hoodies | hoodie | 1999 | guess  ->  guess-the-price-hoodies
 Guess the price: jeans | jeans | 1799 | guess  ->  guess-the-price-jeans
 Sweatshirts under ₹1,499 | sweatshirt | 1499 | finds  ->  sweatshirts-under-1-499
+Trousers under ₹1,299 | trouser | 1299 | finds  ->  trousers-under-1-299
+Guess the price: oxford shirts | oxford | 1299 | guess  ->  guess-the-price-oxford-shirts

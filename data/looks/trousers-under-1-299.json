@@ -1,0 +1,107 @@
+{
+  "id": "trousers-under-1-299",
+  "kind": "finds",
+  "format": "finds",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Trousers under ₹1,299",
+  "type": "trouser",
+  "budget": 1299,
+  "hook": "Need office trousers under ₹1,299?",
+  "subhook": "ye smart options try karo",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Upgrade your daily wardrobe with these trousers.",
+  "hashtags": [
+    "mensfashion",
+    "budgetfashion",
+    "trousersforguys",
+    "mensstyle",
+    "streetwearindia"
+  ],
+  "hookStyle": "question",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "off",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-11-29T04:53:24.379Z",
+  "createdAt": "2026-11-29T04:53:24.379Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-looper-ol",
+      "name": "Olive Solid Loose Fit Trouser",
+      "why": "Pair with an oversized shirt",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-looper-ol.jpg",
+      "url": "https://thebearhouse.com/products/looper-ol",
+      "productTitle": "Olive Solid Loose Fit Casual Trouser",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-brinj-ny",
+      "name": "Navy Textured Stripe Casual Trousers",
+      "why": "Style with a white tee",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-brinj-ny.jpg",
+      "url": "https://thebearhouse.com/products/brinj-ny",
+      "productTitle": "Navy Textured Stripe Regular Fit Casual Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2299
+    },
+    {
+      "catalogId": "thebearhouse-bees-br",
+      "name": "Brown Solid Relax Fit Trousers",
+      "why": "Wear with clean white sneakers",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-bees-br.jpg",
+      "url": "https://thebearhouse.com/products/bees-br",
+      "productTitle": "Brown Solid Relax Fit Casual Trousers with Utility Pocket",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-chili-bk",
+      "name": "Black Textured Relax Fit Trousers",
+      "why": "Match with a knit polo",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-chili-bk.jpg",
+      "url": "https://thebearhouse.com/products/chili-bk",
+      "productTitle": "Black Textured Relax Fit Casual Trousers with Concealed Drawstring",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2599
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_f164ee3ae5.mp3",
+  "coverSeconds": 12.03,
+  "qc": {
+    "pass": true,
+    "score": 7,
+    "issues": [
+      "The hook promises 'office trousers', but the featured items are casual relaxed/loose-fit utility trousers styled with t-shirts and sandals."
+    ],
+    "improvements": [
+      "Align the hook with the actual aesthetic (e.g. 'Need relaxed trousers under ₹1,299?' or 'Casual trousers under ₹1,299?') to attract the right audience.",
+      "Increase visual variety in the 4-grid: the navy textured and black textured trousers look nearly identical at thumbnail scale.",
+      "Show a full-body shot including the model's head or outfit context on the first card to make the silhouette feel more premium."
+    ],
+    "at": "2026-11-29T04:56:56.997Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-under-1-299.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-under-1-299.cover.jpg",
+  "postCaption": "Upgrade your daily wardrobe with these trousers.\n\n1. Olive Solid Loose Fit Trouser – ₹1,299 (The Bear House)\n2. Navy Textured Stripe Casual Trousers – ₹1,299 (The Bear House)\n3. Brown Solid Relax Fit Trousers – ₹1,299 (The Bear House)\n4. Black Textured Relax Fit Trousers – ₹1,299 (The Bear House)\nPrices checked 29 Nov; they can change.\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensfashion #budgetfashion #trousersforguys #mensstyle #streetwearindia",
+  "publishedAt": "2026-11-29T04:57:53.330Z"
+}

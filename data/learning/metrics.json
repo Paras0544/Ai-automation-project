@@ -18,6 +18,14 @@
         "comments": 2,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-11-29T04:58:42.341Z",
+        "ageH": 15,
+        "likes": 1,
+        "comments": 2,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
       }
     ],
     "format": "guess",
@@ -28,6 +36,29 @@
     "music": "audio_411cd6c8ff.mp3",
     "hook": "pov",
     "hashtags": "niche-3",
+    "voiceover": "off"
+  },
+  "trousers-under-1-299": {
+    "mediaId": "17914934457665607",
+    "postedAt": "2026-11-29T04:58:39.477Z",
+    "snapshots": [
+      {
+        "at": "2026-11-29T04:58:45.385Z",
+        "ageH": 0,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
+      }
+    ],
+    "format": "finds",
+    "type": "trouser",
+    "hookText": "Need office trousers under ₹1,299?",
+    "cap": 1299,
+    "items": 4,
+    "music": "audio_f164ee3ae5.mp3",
+    "hook": "question",
+    "hashtags": "mixed-5",
     "voiceover": "off"
   }
 }
