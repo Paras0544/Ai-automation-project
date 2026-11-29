@@ -18,6 +18,7 @@ Every reel, change and review is checked against this list. It comes from Paras'
 
 ## Accuracy (never compromise)
 - Every product, photo, name and price comes from the store's live data. Labels can't add or drop colours or invent features.
+- Hooks describe only what's shown: no occasion ("office trousers") the topic and photos don't back up.
 - Re-check price and stock right before posting; a reel with a changed price or sold-out item is retired, never posted.
 - Captions list exact prices with a "prices checked <date>" note. Always disclose affiliate links (#affiliate).
 - Amazon: no Amazon prices anywhere until they come from Amazon's own API (needs 10 sales/30 days). Tagged search links only.

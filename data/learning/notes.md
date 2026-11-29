@@ -1,0 +1,19 @@
+# Notes for the Sunday weekly review
+
+Daily checks leave observations here; the weekly review acts on them and clears what's done.
+
+## Scheduler reliability (GitHub free cron)
+- 2026-11-29: "Daily reels" (cron 03:47 UTC) had no scheduled run yet today by 10:43 IST; today's two runs were manual dispatches (04:36, 04:52 UTC). The 28 Nov runs were all dispatches too: the schedule has never fired on its own so far.
+- 2026-11-29: "Extra posts" 13:47 UTC slot started 21:25 UTC (7.6 h late). 08:47 UTC slot: no run seen.
+- 2026-11-29: "Comment to DM" (every 10 min) ran on schedule only twice in ~14 h (22:09, 03:00 UTC). The "DM within ~10 min" principle is not being met.
+- Verdict so far: an external scheduler is needed (e.g. a free Cloudflare Worker cron or cron-job.org calling the workflow dispatch API). Needs a fine-grained GitHub token with Actions: write; the same token (+ Secrets: write) would also set GH_SECRETS_TOKEN so the Instagram token renews itself (HAS_PAT=false in runs today).
+
+## Metrics
+- 2026-11-29: Instagram insights return "(#10) Application does not have permission for this action" — metrics.json only gets likes, no reach/watch time/shares, so the learning loop can't rank by what Instagram ranks. Token needs the insights permission (instagram_business_manage_insights); Paras asked to regenerate.
+
+## Catalogue
+- 2026-11-29: Bear House sweater, loafer, co-ord give 0 usable products under ₹2,499 with 4+ sizes, though the collections aren't empty (probe: sweaters feed 324 KB, loafers 70 KB). Likely all over the cap or low on sizes. Knits/loafers are on-trend in winter: decide whether a higher cap for these types fits the "well priced" promise. jacket/hoodie/jeans have only 5 each, shacket 3.
+- 2026-11-29: QC failed "Guess the price: oxford shirts" for being all basics / slim-looking. style.json "in.top" counts plain "solid"/"striped" as on-trend, so a reel of plain shirts scores as all-in. Consider dropping those two from in.top.
+
+## Gemini
+- 2026-11-29: Repeated manual dispatches burned the free daily quota of most flash models; QC fell back down the chain to gemini-3-flash-preview. Fine at 1–2 runs/day; watch once 3 reels/day starts.

@@ -113,11 +113,21 @@ Rules:
 - Make the set varied: different colours AND visibly different styles (never 3 near-identical items), and prefer products used fewer times.
 - Labels: shorten the product name; keep EVERY colour in it and never invent colours, fabrics or features that aren't in the name.
 - ${styleBrief()}
+- The hook describes only what's in the reel: never add an occasion or use (office, work, gym, wedding, date, college…) that isn't in the topic "${topic}" — store photos rarely match one.
 - Never mention celebrities. Never claim you wore or tested anything. Don't state prices in the hook other than "under ${inr(cap)}".${rulesForPrompt()}${problem ? `\n\nYour previous answer was rejected: ${problem}. Fix it.` : ""}`;
 }
 
-function validate(ai, byId, cap, need = MIN_FINDS, format = "finds") {
+// occasions the AI likes to bolt onto a hook ("office trousers") when the products don't show one (QC 29 Nov 2026)
+const OCCASION = /\b(office|work(?:wear)?|formal|interview|gym|wedding|shaadi|mehendi|sangeet|date|college|party|festive|diwali|vacation|beach)\b/gi;
+export function hookProblem(hook = "", topic = "") {
+  const extra = [...new Set((`${hook}`.match(OCCASION) || []).map((w) => w.toLowerCase()))].filter((w) => !new RegExp(`\\b${w}`, "i").test(topic));
+  return extra.length ? `the hook says "${extra.join(", ")}" but the topic is "${topic}"; describe only the products` : null;
+}
+
+function validate(ai, byId, cap, need = MIN_FINDS, format = "finds", topic = "") {
   const picks = ai?.picks || [];
+  const hp = hookProblem(ai?.hook, topic);
+  if (hp) return hp;
   if (picks.length < need) return `pick at least ${need} products`;
   if (format === "steal") {
     const seenCat = new Set();
@@ -196,7 +206,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
     ai = process.env.MOCK_AI === "1"
       ? { hook: `${topic}.`, subhook: "sab budget mein", caption: "Save karo, baad mein kaam aayega.", hashtags: ["mensfashion", "budgetfashion", "indianmen", "winterfashion", "outfitideas"], picks: (format === "steal" ? ["top", "bottom", "footwear"].map((k) => cands.find((c) => c.category === k)).filter(Boolean) : cands.slice(0, format === "guess" ? 4 : 5)).map((c) => ({ id: c.id, label: c.name, why: "Layer it over a tee" })) }
       : await generateJson(prompt(topic, cap, list, problem, format, hookStyle), schema, { temperature: 0.7 });
-    problem = validate(ai, byId, cap, need, format);
+    problem = validate(ai, byId, cap, need, format, topic);
     if (!problem) break;
     console.log(`  finds retry: ${problem}`);
   }
@@ -216,6 +226,11 @@ export async function planFinds(topic, types, cap, format = "finds") {
       problem = null;
       console.log("  steal: repaired the look to fit the budget");
     }
+  }
+  // only the hook is still wrong: use the topic as the hook rather than drop the reel
+  if (problem && ai?.hook && hookProblem(ai.hook, topic) && !validate({ ...ai, hook: topic }, byId, cap, need, format, topic)) {
+    ai.hook = topic;
+    problem = null;
   }
   if (problem) throw new Error(`couldn't plan "${topic}": ${problem}`);
 
