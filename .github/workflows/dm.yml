@@ -1,34 +1,52 @@
-# Comment-to-DM: every hour, DM the product links to anyone who commented LINK on a reel (last 7 days).
+# Comment-to-DM + our own scheduler.
+# GitHub's free cron is hours late or skipped (29 Nov 2026: DM cron fired twice in 14 h, the 19:17 slot ran 7.6 h late),
+# so this job stays alive ~5.5 h, replying to LINK comments every 3 min and starting "Daily reels" / "Extra posts"
+# when they're due, then starts its own next run. The hourly cron only restarts the chain if it ever breaks.
+# Double triggers are harmless: ig-post.mjs has a ramp guard (posts per IST day + 3 h gap).
 name: Comment to DM
 on:
   schedule:
-    - cron: "7,17,27,37,47,57 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: comment-dm
   cancel-in-progress: false
 jobs:
   dm:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Reply to LINK comments
-        run: node scripts/dm.mjs
+      - name: Reply to LINK comments every 3 min, start due runs
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID || '17841461989685675' }}
-      - name: Save
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
         run: |
           git config user.name "well-priced-bot"
           git config user.email "well-priced-bot@users.noreply.github.com"
-          git add data/learning/dm.json
-          git diff --cached --quiet && exit 0
-          git commit -m "dm replies $(date -u +%F-%H%M)"
-          git pull --rebase --autostash -X theirs || (git rebase --abort; git pull --no-rebase -X ours --no-edit)
-          git push
+          end=$(( $(date +%s) + 330*60 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            git pull -q --rebase --autostash || git rebase --abort || true
+            node scripts/dm.mjs || echo "::warning::dm.mjs failed"
+            git add data/learning/dm.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "dm replies $(date -u +%F-%H%M)"
+              git pull -q --rebase --autostash -X theirs || (git rebase --abort; git pull -q --no-rebase -X ours --no-edit)
+              git push -q || echo "::warning::push failed"
+            fi
+            bash scripts/tick.sh || echo "::warning::tick failed"
+            sleep 180
+          done
+      - name: Start the next run
+        if: success() || failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/dm.yml/dispatches -f ref=main

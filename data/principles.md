@@ -54,5 +54,6 @@ Every reel, change and review is checked against this list. It comes from Paras'
 ## Running the system
 - Paras's time is the scarcest resource. Ask him only for things only he can do (logins, legal agreements, payouts) and batch them.
 - Think ahead about consequences before he has to ask: if a change affects volume, catalogue depth, account safety, accuracy, compliance or cost, handle it in the same change.
+- Never rely on GitHub's cron timing: our own scheduler (Comment-to-DM loop + scripts/tick.sh) starts runs, and posting has a per-day ramp guard so a duplicate trigger can't over-post.
 - Every failure gets logged with its cause and fixed at the root; never silently drop work.
 - Zero spend unless Paras approves it (he's open to a ₹500/month cap once the page earns).

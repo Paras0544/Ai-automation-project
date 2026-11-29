@@ -66,9 +66,30 @@ async function ig(method, url, params) {
   return data;
 }
 
+// Ramp guard (account safety): however many triggers fire (a late GitHub cron plus a backup dispatch),
+// never post more than the ramp allows per IST day, and keep posts at least MIN_GAP_H apart.
+const RAMP = [["2026-12-12", 3], ["2026-12-05", 2], ["0000", 1]];
+const MIN_GAP_H = 3;
+export function rampAllowance(posted, strategy = {}, now = new Date()) {
+  const istDay = (t) => new Date(Date.parse(t) + 5.5 * 36e5).toISOString().slice(0, 10);
+  const today = istDay(now.toISOString());
+  const times = Object.values(posted).map((p) => p?.instagram?.at).filter(Boolean);
+  const cap = strategy.rampPaused ? 1 : RAMP.find(([from]) => today >= from)[1];
+  const todayCount = times.filter((t) => istDay(t) === today).length;
+  const gapH = times.length ? (now - Math.max(...times.map(Date.parse))) / 36e5 : Infinity;
+  const left = gapH < MIN_GAP_H ? 0 : Math.max(0, cap - todayCount);
+  return { left, cap, todayCount, gapH };
+}
+
 export async function postNext() {
   if (!token) return console.log("Instagram: no IG_ACCESS_TOKEN set, skipping auto-post.");
   const posted = fs.existsSync(postedFile) ? JSON.parse(fs.readFileSync(postedFile, "utf8")) : {};
+  let strategy = {};
+  try { strategy = JSON.parse(fs.readFileSync(path.join(paths.root, "data", "strategy.json"), "utf8")); } catch {}
+  const ramp = rampAllowance(posted, strategy);
+  if (!ramp.left && process.env.IG_IGNORE_RAMP !== "1") {
+    return console.log(`Instagram: ramp guard: ${ramp.todayCount}/${ramp.cap} posted today (IST), last ${ramp.gapH.toFixed(1)} h ago (min ${MIN_GAP_H} h). Not posting.`);
+  }
   const queue = fs
     .readdirSync(paths.looks)
     .filter((f) => f.endsWith(".json"))
@@ -83,7 +104,7 @@ export async function postNext() {
 
   let done = 0;
   for (const look of queue) {
-    if (done >= perRun) break;
+    if (done >= perRun || (done >= ramp.left && process.env.IG_IGNORE_RAMP !== "1")) break;
     const problem = await stillAccurate(look);
     if (problem) {
       // never post a reel with a wrong price or a sold-out product; retire it
