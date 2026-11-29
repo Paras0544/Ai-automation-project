@@ -1,0 +1,98 @@
+{
+  "id": "sweaters-under-2-999",
+  "kind": "finds",
+  "format": "finds",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweaters under ₹2,999",
+  "type": "sweater",
+  "budget": 2999,
+  "hook": "Looking for sweaters under ₹2,999?",
+  "subhook": "cheapest textured knits for winter",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Elevate your winter style with these budget knit sweaters.",
+  "hashtags": [
+    "winterfashion",
+    "sweaters",
+    "budgetstyle"
+  ],
+  "hookStyle": "question",
+  "hashtagStyle": "niche-3",
+  "voiceover": "off",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-11-29T12:42:20.316Z",
+  "createdAt": "2026-11-29T12:42:20.316Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-nanna-gy",
+      "name": "Grey Oversized Knitted Sweater",
+      "why": "pair with wide black trousers",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-nanna-gy.jpg",
+      "url": "https://thebearhouse.com/products/nanna-gy",
+      "productTitle": "Grey Oversized Fit Knitted Sweater with Tonal Houndstooth Design",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6
+    },
+    {
+      "catalogId": "thebearhouse-adad-ol",
+      "name": "Olive Fuzzy Knit Polo Sweater",
+      "why": "layer over a white tee",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-adad-ol.jpg",
+      "url": "https://thebearhouse.com/products/adad-ol",
+      "productTitle": "Olive Relaxed Fit Color-blocked Fuzzy Knit Polo Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 5
+    },
+    {
+      "catalogId": "thebearhouse-rames-bk",
+      "name": "Black Flat Knit Turtleneck Sweater",
+      "why": "style with straight beige chinos",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-rames-bk.jpg",
+      "url": "https://thebearhouse.com/products/rames-bk",
+      "productTitle": "Black Elevated Regular Fit Solid Flat Knit Turtleneck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6
+    },
+    {
+      "catalogId": "thebearhouse-nisaba-br",
+      "name": "Brown Fur Textured Crew Sweater",
+      "why": "wear with relaxed blue jeans",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-nisaba-br.jpg",
+      "url": "https://thebearhouse.com/products/nisaba-br",
+      "productTitle": "Brown Relaxed Fit Fur Textured Crew Neck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 4
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_66bec2a500.mp3",
+  "coverSeconds": 12.03,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Include MRP strikethrough or percentage discount badges to highlight the value proposition even more clearly.",
+      "Add quick outfit pairings or styling tip callouts on the individual product cards to increase watch time."
+    ],
+    "at": "2026-11-29T12:43:25.925Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-under-2-999.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-under-2-999.cover.jpg",
+  "postCaption": "Elevate your winter style with these budget knit sweaters.\n\n1. Grey Oversized Knitted Sweater – ₹2,599 (The Bear House)\n2. Olive Fuzzy Knit Polo Sweater – ₹2,799 (The Bear House)\n3. Black Flat Knit Turtleneck Sweater – ₹2,599 (The Bear House)\n4. Brown Fur Textured Crew Sweater – ₹2,799 (The Bear House)\nPrices checked 29 Nov; they can change.\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#winterfashion #sweaters #budgetstyle",
+  "publishedAt": "2026-11-29T12:43:57.684Z"
+}

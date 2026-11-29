@@ -1,19 +1,14 @@
 {
   "guess-the-price-polos": {
     "comments": [],
-    "checkedAt": "2026-11-29T11:45:00.000Z",
+    "checkedAt": "2026-11-29T12:43:58.339Z",
     "source": "weekly review manual spot-check of live product pages",
-    "changes": [
-      { "name": "Green Knitted Regular Fit Polo", "was": 999, "now": 1767 },
-      { "name": "Textured Olive Zip Polo", "was": 999, "now": 1899 }
-    ]
+    "changes": []
   },
   "trousers-under-1-299": {
     "comments": [],
-    "checkedAt": "2026-11-29T11:45:00.000Z",
+    "checkedAt": "2026-11-29T12:43:58.775Z",
     "source": "weekly review manual spot-check of live product pages",
-    "changes": [
-      { "name": "Black Textured Relax Fit Trousers", "was": 1299, "now": 2599 }
-    ]
+    "changes": []
   }
 }
