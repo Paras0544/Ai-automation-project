@@ -1,0 +1,38 @@
+# Second page ("Bit", AI & dev tools): make reels end to end WITHOUT posting, for review.
+# Results (mp4, cover, frame sheet, script json) go to the "preview-tools" branch.
+name: Tools reels preview
+on:
+  workflow_dispatch:
+    inputs:
+      reels:
+        description: "How many reels"
+        default: "3"
+      theme:
+        description: "Optional theme id from data/tools/channel.json"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/tools/make.mjs "${{ github.event.inputs.reels }}" "${{ github.event.inputs.theme }}"
+      - run: node scripts/tools/render.mjs
+      - name: Push to the preview-tools branch
+        run: |
+          mkdir -p pv && cp out/tools/*.mp4 out/tools/*.cover.jpg out/tools/*.sheet.jpg data/tools/reels/*.json pv/ 2>/dev/null || true
+          cd pv && git init -q && git checkout -q -b preview-tools
+          git config user.name "bit-bot" && git config user.email "bit-bot@users.noreply.github.com"
+          git add -A && git commit -qm "tools preview $(date -u +%F-%H%M)"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" preview-tools

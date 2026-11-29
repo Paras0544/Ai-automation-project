@@ -149,3 +149,65 @@ export async function listModels() {
     .filter((m) => (m.supportedGenerationMethods || []).includes("generateContent"))
     .map((m) => m.name.replace("models/", ""));
 }
+
+// Text-to-speech with Gemini (free tier). Returns { wav: Buffer, seconds, rms: number[] (one value per frame at fps) }.
+// Picks the newest model with "tts" in its name unless GEMINI_TTS_MODEL is set.
+let ttsModel;
+async function pickTtsModel() {
+  if (process.env.GEMINI_TTS_MODEL) return process.env.GEMINI_TTS_MODEL;
+  if (ttsModel) return ttsModel;
+  const all = await listModels();
+  const tts = all.filter((m) => /tts/i.test(m)).sort((a, b) => (/flash/.test(b) - /flash/.test(a)) || b.localeCompare(a));
+  if (!tts.length) throw new Error("No Gemini text-to-speech model is available on this key");
+  return (ttsModel = tts[0]);
+}
+
+export async function speak(text, { voice = "Puck", style = "", fps = 30 } = {}) {
+  const delays = [5000, 15000, 30000];
+  let lastErr;
+  for (let i = 0; i <= delays.length; i++) {
+    const m = await pickTtsModel();
+    const res = await fetch(`${BASE}/models/${m}:generateContent`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": key() },
+      body: JSON.stringify({
+        contents: [{ role: "user", parts: [{ text: style ? `${style}: ${text}` : text }] }],
+        generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
+      }),
+    }).catch((e) => ({ ok: false, status: "network", json: async () => ({ error: { message: e.message } }) }));
+    const body = await res.json().catch(() => ({}));
+    if (res.ok) {
+      const part = body?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data);
+      if (!part) throw new Error("Gemini TTS returned no audio");
+      const pcm = Buffer.from(part.inlineData.data, "base64");
+      const rate = Number((part.inlineData.mimeType || "").match(/rate=(\d+)/)?.[1] || 24000);
+      return { wav: wavFromPcm(pcm, rate), seconds: pcm.length / 2 / rate, rms: rmsPerFrame(pcm, rate, fps) };
+    }
+    lastErr = new Error(`Gemini TTS ${res.status}: ${body?.error?.message || ""}`);
+    if (res.status === 404) { ttsModel = null; process.env.GEMINI_TTS_MODEL = ""; }
+    if (i < delays.length && [429, 500, 503, "network"].includes(res.status) && !/per day|daily/i.test(lastErr.message)) { await wait(delays[i]); continue; }
+    break;
+  }
+  throw lastErr;
+}
+
+function wavFromPcm(pcm, rate) {
+  const h = Buffer.alloc(44);
+  h.write("RIFF", 0); h.writeUInt32LE(36 + pcm.length, 4); h.write("WAVE", 8); h.write("fmt ", 12);
+  h.writeUInt32LE(16, 16); h.writeUInt16LE(1, 20); h.writeUInt16LE(1, 22); h.writeUInt32LE(rate, 24);
+  h.writeUInt32LE(rate * 2, 28); h.writeUInt16LE(2, 32); h.writeUInt16LE(16, 34); h.write("data", 36); h.writeUInt32LE(pcm.length, 40);
+  return Buffer.concat([h, pcm]);
+}
+
+// loudness per video frame (0..1), drives the mascot's mouth
+function rmsPerFrame(pcm, rate, fps) {
+  const per = Math.floor(rate / fps), n = Math.floor(pcm.length / 2);
+  const out = [];
+  for (let s = 0; s < n; s += per) {
+    let sum = 0, c = 0;
+    for (let j = s; j < Math.min(n, s + per); j++) { const v = pcm.readInt16LE(j * 2) / 32768; sum += v * v; c++; }
+    out.push(Math.sqrt(sum / (c || 1)));
+  }
+  const max = Math.max(0.0001, ...out);
+  return out.map((v) => +(Math.min(1, v / max) ** 0.7).toFixed(3));
+}

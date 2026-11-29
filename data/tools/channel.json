@@ -1,0 +1,19 @@
+{
+  "_about": "Second page: faceless AI & dev-tool reels with an original mascot. Placeholder handle until Paras creates the account.",
+  "name": "Bit",
+  "handle": "@bit.tools",
+  "keyword": "TOOLS",
+  "voice": "Puck",
+  "voiceStyle": "Say this like an upbeat, friendly tech creator talking fast to a friend",
+  "items": 5,
+  "themes": [
+    { "id": "claude-code", "angle": "free add-ons that make Claude Code / AI coding agents better", "q": "claude-code in:name,description,topics" },
+    { "id": "ai-agents", "angle": "free open-source AI agents you can run today", "q": "topic:ai-agents" },
+    { "id": "mcp", "angle": "MCP servers that give your AI assistant superpowers", "q": "topic:mcp-server" },
+    { "id": "self-hosted-ai", "angle": "free self-hosted alternatives to paid AI apps", "q": "topic:self-hosted topic:llm" },
+    { "id": "cli", "angle": "terminal tools developers can't stop recommending", "q": "topic:cli topic:developer-tools" },
+    { "id": "alternatives", "angle": "free open-source alternatives to expensive apps", "q": "topic:alternative" },
+    { "id": "productivity-ai", "angle": "free AI tools that save hours every week", "q": "topic:productivity topic:ai" },
+    { "id": "learn-code", "angle": "free resources and tools to learn coding faster", "q": "topic:learning-resources" }
+  ]
+}
