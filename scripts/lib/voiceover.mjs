@@ -6,7 +6,7 @@
 // so the A/B numbers stay honest.
 import fs from "node:fs";
 import path from "node:path";
-import { speakSegments } from "./gemini.mjs";
+import { speak } from "./gemini.mjs";
 
 // copy of productTiming in src/ProductReel.tsx (keep in sync)
 export const PRODUCT_TIMING = { hook: 1.7, per: 1.9, perGuess: 2.7, perSteal: 2.0, grid: 3.4 };
@@ -33,7 +33,7 @@ const sayHook = (h) => String(h || "").replace(/₹\s?([\d,]+)/g, (_, d) => pric
 // the lines, one per scene (hook, each item, grid)
 export function voiceLines(look) {
   const items = look.items.map((it, i) =>
-    look.kind === "guess" ? `Number ${i + 1}. Guess?` : `${short(it.name)}, ${priceWords(it.price)}.`,
+    look.kind === "guess" ? `Number ${ONES[i + 1]}, guess?` : `${short(it.name)}, ${priceWords(it.price)}.`,
   );
   const end = look.dmKeyword ? `Comment ${look.dmKeyword} for every link.` : look.kind === "guess" ? "How many did you get right?" : "Links in bio.";
   return [sayHook(look.hook), ...items, end];
@@ -43,6 +43,34 @@ export function voiceLines(look) {
 export function sceneStarts(look, t = PRODUCT_TIMING) {
   const per = look.kind === "guess" ? t.perGuess : look.kind === "steal" ? t.perSteal : t.per;
   return [0, ...look.items.map((_, i) => t.hook + i * per), t.hook + look.items.length * per];
+}
+
+// One TTS call for all lines (free quota is small), then cut at the N-1 longest pauses: the blank line
+// between lines gives a clearly longer pause than any pause inside a line. (Gemini's own split by word
+// position gave an 8 s hook and empty clips in the first cloud preview, 29 Nov 2026.)
+export function splitAtLongestPauses(pcm, rate, lines) {
+  const n = Math.floor(pcm.length / 2);
+  const win = Math.floor(rate / 100); // 10 ms
+  const loud = [];
+  for (let s = 0; s + win <= n; s += win) { let m = 0; for (let j = s; j < s + win; j++) m = Math.max(m, Math.abs(pcm.readInt16LE(j * 2))); loud.push(m); }
+  const thr = Math.max(...loud) * 0.04;
+  let first = loud.findIndex((v) => v >= thr), last = loud.length - 1;
+  while (last > 0 && loud[last] < thr) last--;
+  const runs = [];
+  for (let i = first; i <= last; i++) {
+    if (loud[i] >= thr) continue;
+    let j = i; while (j <= last && loud[j] < thr) j++;
+    runs.push({ len: j - i, mid: Math.floor((i + j) / 2), a: i, b: j });
+    i = j;
+  }
+  const cuts = runs.sort((x, y) => y.len - x.len).slice(0, lines.length - 1).sort((x, y) => x.mid - y.mid);
+  if (cuts.length < lines.length - 1) throw new Error("not enough pauses to split the voiceover");
+  const bounds = [[first, cuts[0]?.a ?? last + 1]];
+  for (let k = 0; k < cuts.length; k++) bounds.push([cuts[k].b, cuts[k + 1]?.a ?? last + 1]);
+  return lines.map((text, k) => {
+    const clip = pcm.subarray(Math.max(0, bounds[k][0] - 3) * win * 2, Math.min(n, bounds[k][1] + 3) * win * 2);
+    return { text, seconds: clip.length / 2 / rate, wav: wavHeader(clip, rate) };
+  });
 }
 
 // silent stand-in for MOCK_AI runs (about 0.32 s per word, short pause between lines)
@@ -64,7 +92,15 @@ export async function buildVoiceover(look, publicDir) {
   const per = look.kind === "guess" ? t.perGuess : look.kind === "steal" ? t.perSteal : t.per;
   const totalSeconds = t.hook + look.items.length * per + t.grid;
   const lines = voiceLines(look);
-  const clips = process.env.MOCK_AI === "1" ? mockClips(lines) : await speakSegments(lines, { voice: process.env.WP_VOICE || "Puck" });
+  let clips;
+  if (process.env.MOCK_AI === "1") clips = mockClips(lines);
+  else {
+    const a = await speak(lines.join("\n\n"), { voice: process.env.WP_VOICE || "Puck" });
+    clips = splitAtLongestPauses(a.pcm, a.rate, lines);
+  }
+  // sanity: every line must have plausible length (~0.2-0.7 s per word), else don't use a garbled voiceover
+  const bad = clips.find((c) => { const w = c.text.split(/\s+/).length; return c.seconds < 0.15 * w || c.seconds > 0.9 * w + 0.8; });
+  if (bad) throw new Error(`voice split looks wrong ("${bad.text}" got ${bad.seconds.toFixed(2)} s)`);
   const starts = sceneStarts(look, t);
   const dir = path.join(publicDir, "vo");
   fs.mkdirSync(dir, { recursive: true });
