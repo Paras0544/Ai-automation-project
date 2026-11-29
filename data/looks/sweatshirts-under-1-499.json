@@ -1,0 +1,106 @@
+{
+  "id": "sweatshirts-under-1-499",
+  "kind": "finds",
+  "format": "finds",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweatshirts under ₹1,499",
+  "type": "sweatshirt",
+  "budget": 1499,
+  "hook": "POV: you need date night layers under ₹1,499",
+  "subhook": "looks expensive, costs little",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Elevate your casual layering game without breaking the bank",
+  "hashtags": [
+    "menswear",
+    "sweatshirts",
+    "budgetfashion",
+    "streetwear",
+    "mensstyle"
+  ],
+  "hookStyle": "pov",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "off",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-11-29T04:47:08.755Z",
+  "createdAt": "2026-11-29T04:47:08.755Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-pharoh-wh",
+      "name": "White Relaxed Fit High-Neck Knitted Sweatshirt",
+      "why": "Layer over straight leg trousers",
+      "store": "The Bear House",
+      "price": 1279,
+      "image": "catalog/thebearhouse-pharoh-wh.jpg",
+      "url": "https://thebearhouse.com/products/pharoh-wh",
+      "productTitle": "White Relaxed Fit High-Neck Knitted Sweatshirt with Classic Stripe Design",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "mrp": 1999
+    },
+    {
+      "catalogId": "thebearhouse-blend",
+      "name": "Men White Printed Relaxed Fit Hoodie",
+      "why": "Pair with minimal white sneakers",
+      "store": "The Bear House",
+      "price": 1259,
+      "image": "catalog/thebearhouse-blend.jpg",
+      "url": "https://thebearhouse.com/products/blend",
+      "productTitle": "Men White Printed Relaxed Fit Hoodie",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "mrp": 2999
+    },
+    {
+      "catalogId": "thebearhouse-briz",
+      "name": "Olive high neck sweatshirt",
+      "why": "Style with beige pleated bottoms",
+      "store": "The Bear House",
+      "price": 1351,
+      "image": "catalog/thebearhouse-briz.jpg",
+      "url": "https://thebearhouse.com/products/briz",
+      "productTitle": "Olive Solid Relax Fit High Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-blend-wh",
+      "name": "Off-white drop-shoulder hoodie",
+      "why": "Throw on for coffee dates",
+      "store": "The Bear House",
+      "price": 1259,
+      "image": "catalog/thebearhouse-blend-wh.jpg",
+      "url": "https://thebearhouse.com/products/blend-wh",
+      "productTitle": "Off-White Drop-Shoulder Hoodie with Abstract Green Back Graphic",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "mrp": 2999
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_6e481a0b9e.mp3",
+  "coverSeconds": 12.03,
+  "qc": {
+    "pass": false,
+    "score": 5,
+    "issues": [
+      "The final grid duplicates the exact same image and price tag (₹1,259 hoodie) in both the top-right and bottom-right quadrants."
+    ],
+    "improvements": [
+      "Ensure the final grid displays distinct product images for all four items instead of repeating the photo for item #2 and #4.",
+      "Double-check grid templates before exporting to prevent duplicate card tiles."
+    ],
+    "at": "2026-11-29T04:48:50.927Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-under-1-499.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-under-1-499.cover.jpg",
+  "postCaption": "Elevate your casual layering game without breaking the bank\n\n1. White Relaxed Fit High-Neck Knitted Sweatshirt – ₹1,279 (The Bear House)\n2. Men White Printed Relaxed Fit Hoodie – ₹1,259 (The Bear House)\n3. Olive high neck sweatshirt – ₹1,351 (The Bear House)\n4. Off-white drop-shoulder hoodie – ₹1,259 (The Bear House)\nPrices checked 29 Nov; they can change.\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#menswear #sweatshirts #budgetfashion #streetwear #mensstyle",
+  "publishedAt": "2026-11-29T04:48:53.686Z"
+}

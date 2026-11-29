@@ -15,3 +15,5 @@ Old money look, mid budget | 5000  ->  old-money-look-mid-budget
 Old money look, premium | 10000  ->  old-money-look-premium
 Guess the price: polos | polo | 1299 | guess  ->  guess-the-price-polos
 Guess the price: hoodies | hoodie | 1999 | guess  ->  guess-the-price-hoodies
+Guess the price: jeans | jeans | 1799 | guess  ->  guess-the-price-jeans
+Sweatshirts under ₹1,499 | sweatshirt | 1499 | finds  ->  sweatshirts-under-1-499
