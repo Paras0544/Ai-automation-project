@@ -200,7 +200,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
 
   const hookStyle = pickVariant("hook");
   const hashtagStyle = pickVariant("hashtags");
-  const voiceover = pickVariant("voiceover") || "off";
+  const voiceover = process.env.FORCE_VOICEOVER || pickVariant("voiceover") || "off"; // FORCE_VOICEOVER: preview runs only
   let ai, problem = null;
   for (let attempt = 0; attempt < 3; attempt++) {
     ai = process.env.MOCK_AI === "1"

@@ -93,11 +93,17 @@ export async function importShopify({ log = console.log } = {}) {
         if (!list.length) { log(`  ${src.store}/${handle}: couldn't read (${e.message})`); continue; }
       }
       let kept = 0;
+      const maxPrice = src.maxPriceByType?.[type] || src.maxPrice || 99999; // pricier categories (loafers, knits) can get their own cap
       for (const p of list) {
         if (kept >= (src.perCollection || 30)) break;
         const s = summarize(p, src.minSizes || 3);
-        if (!s.price || !s.image || !s.inStock || s.price > (src.maxPrice || 99999)) continue;
         const id = `${src.domain.split(".")[0]}-${p.handle}`.slice(0, 60);
+        if (!s.price || !s.image || !s.inStock || s.price > maxPrice) {
+          // already in our catalog but now pricier than the cap (a sale ended) or sold out: record that, so
+          // nothing keeps showing the old price (before 29 Nov the old price stayed in the catalog as "in stock")
+          if (cache[id] && !seen.has(id)) Object.assign(cache[id], { price: s.price || cache[id].price, mrp: s.mrp && s.mrp > s.price ? s.mrp : null, sizesInStock: s.sizesInStock, inStock: false, offReason: !s.inStock ? "sold out" : `₹${s.price} is over the ₹${maxPrice} cap`, checkedAt: new Date().toISOString() });
+          continue;
+        }
         if (seen.has(id)) continue; // same product in two collections: first type wins
         seen.add(id);
         const c = cache[id] || { id, timesUsed: 0, source: "shopify" };
@@ -117,12 +123,13 @@ export async function importShopify({ log = console.log } = {}) {
           inStock: true,
           imageUrl: s.image.startsWith("//") ? "https:" + s.image : s.image,
           checkedAt: new Date().toISOString(),
+          offReason: undefined,
         });
         cache[id] = c;
         recordPrice(id, c);
         kept++;
       }
-      log(`  ${src.store} · ${type}: ${kept} in stock under ₹${src.maxPrice}`);
+      log(`  ${src.store} · ${type}: ${kept} in stock under ₹${maxPrice}`);
       await sleep(800);
     }
   }

@@ -37,7 +37,9 @@ Comment-to-DM (`scripts/dm.mjs`, hourly `.github/workflows/dm.yml`): anyone who 
 
 Posting ramp (`.github/workflows/post.yml`): 1 reel/day until 4 Dec 2026, 2/day from 5 Dec (adds 19:17 IST), 3/day from 12 Dec (adds 14:17 IST). If Instagram flags or restricts the account, set `"rampPaused": true` in `data/strategy.json` to hold at 1/day.
 
-Preview without posting: GitHub → Actions → "Preview reels" (frames land on the `preview` branch).
+Preview without posting: GitHub → Actions → "Preview reels" (frames land on the `preview` branch). Set its `voiceover` input to `on` to hear the AI voiceover (Gemini TTS: hook, short names, prices, CTA; music ducks under it).
+
+Price watch (`scripts/price-watch.mjs`, daily): re-checks every product in reels posted in the last 14 days; changes land in `data/learning/price-watch.json`, the site hides looks whose prices changed, and DMs always quote live prices.
 
 ## Setup on Windows (one time)
 

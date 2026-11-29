@@ -1,26 +1,303 @@
 {
   "_about": "What 18-28 Indian guys actually buy now. Products are scored before the AI sees them: 'out' never goes in a reel, 'in' is ranked first, 'core' fills gaps (max ~1 in 3). Refreshed by the weekly review from current trend sources; edit freely.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "sources": [
     "Straight/relaxed is the mainstream default in 2026, wide-leg is the fashion-forward end, skinny is out (Levi's, PacSun, RealMenRealStyle, Yiume 2026 denim guides)",
-    "India 2026: relaxed straight jeans, oversized top + relaxed bottom + clean footwear, mature streetwear with subtler graphics (Underrated Club, Pearl Academy)"
+    "India 2026: relaxed straight jeans, oversized top + relaxed bottom + clean footwear, mature streetwear with subtler graphics (Underrated Club, Pearl Academy)",
+    "Winter 2026: relaxed denim, wide-leg trousers with a break, embroidered overshirts, ribbed turtlenecks and heavy polos, brown leather, checks in brown/grey/cream, overcoats; skinny jeans \"beyond out of fashion\" (Ape to Gentleman, Nov 2026; Esquire India winter trends)",
+    "India streetwear 2026: relaxed cargos, oversized hoodies, straight/baggy jeans, varsity, co-ords; big logos and hype fits calming down, grown-up subtle streetwear (Underrated Club, Elle India, Pearl Academy)"
   ],
   "out": {
-    "any": ["skinny", "super slim", "spray on", "ripped", "heavily distressed", "bootcut", "low rise", "neon", "cartoon", "batman", "superman", "marvel", "anime", "slogan", "typography", "funny", "biker jeans"],
-    "bottom": ["slim", "skinny", "stretch chino", "jogger jeans"],
-    "footwear": ["chunky dad", "light up", "mesh running"]
+    "any": [
+      "skinny",
+      "super slim",
+      "spray on",
+      "ripped",
+      "heavily distressed",
+      "bootcut",
+      "low rise",
+      "neon",
+      "cartoon",
+      "batman",
+      "superman",
+      "marvel",
+      "anime",
+      "slogan",
+      "typography",
+      "funny",
+      "biker jeans",
+      "big logo",
+      "all over print",
+      "shiny satin"
+    ],
+    "bottom": [
+      "slim",
+      "skinny",
+      "stretch chino",
+      "jogger jeans"
+    ],
+    "footwear": [
+      "chunky dad",
+      "light up",
+      "mesh running"
+    ]
   },
   "in": {
-    "any": ["relaxed", "relax fit", "loose", "straight fit", "wide", "baggy", "pleated", "oversized", "boxy", "korean", "waffle", "textured", "knit", "knitted", "corduroy", "suede", "linen", "oxford", "overshirt", "shacket", "quarter zip", "half zip", "varsity", "bomber", "chore", "flannel", "polo", "mock neck", "henley", "cuban", "resort", "acid wash", "light fade", "loafer", "derby", "minimal", "clean"],
-    "top": ["solid", "striped"],
-    "bottom": ["cargo", "drawstring", "parachute", "carpenter", "mid-rise"]
+    "any": [
+      "relaxed",
+      "relax fit",
+      "loose",
+      "straight fit",
+      "wide",
+      "baggy",
+      "pleated",
+      "oversized",
+      "boxy",
+      "korean",
+      "waffle",
+      "textured",
+      "knit",
+      "knitted",
+      "corduroy",
+      "suede",
+      "linen",
+      "oxford",
+      "overshirt",
+      "shacket",
+      "quarter zip",
+      "half zip",
+      "varsity",
+      "bomber",
+      "chore",
+      "flannel",
+      "polo",
+      "mock neck",
+      "henley",
+      "cuban",
+      "resort",
+      "acid wash",
+      "light fade",
+      "loafer",
+      "derby",
+      "minimal",
+      "clean",
+      "pleat",
+      "herringbone",
+      "turtleneck",
+      "ribbed",
+      "wide leg",
+      "embroidered",
+      "shearling",
+      "sherpa",
+      "borg",
+      "chelsea",
+      "clog",
+      "overcoat",
+      "trench",
+      "puffer",
+      "quilted",
+      "wool",
+      "brown leather"
+    ],
+    "top": [],
+    "bottom": [
+      "cargo",
+      "drawstring",
+      "parachute",
+      "carpenter",
+      "mid-rise"
+    ]
   },
   "aesthetics": {
-    "old money": { "top": ["polo", "knit", "oxford", "sweater", "linen", "cable", "quarter zip"], "bottom": ["pleated", "trouser", "straight fit", "linen"], "footwear": ["loafer", "derby", "suede", "minimal", "classic"], "avoid": ["cargo", "graphic", "hoodie", "flannel", "check", "print"] },
-    "clean casual": { "top": ["solid", "oxford", "polo", "crew", "henley", "striped"], "bottom": ["straight", "relaxed", "trouser", "jeans"], "footwear": ["sneaker", "minimal", "classic", "loafer"], "avoid": ["graphic", "print", "distressed"] },
-    "winter layers": { "top": ["flannel", "overshirt", "shacket", "sweatshirt", "hoodie", "sweater", "jacket", "corduroy"], "bottom": ["straight", "relaxed", "cargo", "jeans"], "footwear": ["sneaker", "suede", "boot"], "avoid": ["linen", "cuban", "resort"] },
-    "streetwear": { "top": ["oversized", "boxy", "hoodie", "graphic", "varsity", "sweatshirt"], "bottom": ["cargo", "baggy", "loose", "relaxed", "parachute", "jeans"], "footwear": ["sneaker", "high top", "lace-up"], "avoid": ["formal", "pleated", "oxford"] },
-    "date night": { "top": ["knit", "polo", "cuban", "solid", "textured", "overshirt", "shirt"], "bottom": ["pleated", "trouser", "straight", "relaxed"], "footwear": ["loafer", "suede", "derby", "minimal"], "avoid": ["graphic", "cargo", "hoodie", "flannel"] },
-    "office smart": { "top": ["oxford", "polo", "solid", "striped", "knit", "shirt"], "bottom": ["trouser", "pleated", "straight", "formal"], "footwear": ["loafer", "derby", "minimal", "classic"], "avoid": ["graphic", "cargo", "hoodie", "oversized"] }
+    "old money": {
+      "top": [
+        "polo",
+        "knit",
+        "oxford",
+        "sweater",
+        "linen",
+        "cable",
+        "quarter zip",
+        "turtleneck",
+        "ribbed"
+      ],
+      "bottom": [
+        "pleated",
+        "trouser",
+        "straight fit",
+        "linen",
+        "pleat"
+      ],
+      "footwear": [
+        "loafer",
+        "derby",
+        "suede",
+        "minimal",
+        "classic"
+      ],
+      "avoid": [
+        "cargo",
+        "graphic",
+        "hoodie",
+        "flannel",
+        "check",
+        "print"
+      ]
+    },
+    "clean casual": {
+      "top": [
+        "solid",
+        "oxford",
+        "polo",
+        "crew",
+        "henley",
+        "striped"
+      ],
+      "bottom": [
+        "straight",
+        "relaxed",
+        "trouser",
+        "jeans"
+      ],
+      "footwear": [
+        "sneaker",
+        "minimal",
+        "classic",
+        "loafer"
+      ],
+      "avoid": [
+        "graphic",
+        "print",
+        "distressed"
+      ]
+    },
+    "winter layers": {
+      "top": [
+        "flannel",
+        "overshirt",
+        "shacket",
+        "sweatshirt",
+        "hoodie",
+        "sweater",
+        "jacket",
+        "corduroy",
+        "turtleneck",
+        "quilted",
+        "puffer",
+        "overcoat"
+      ],
+      "bottom": [
+        "straight",
+        "relaxed",
+        "cargo",
+        "jeans"
+      ],
+      "footwear": [
+        "sneaker",
+        "suede",
+        "boot",
+        "chelsea"
+      ],
+      "avoid": [
+        "linen",
+        "cuban",
+        "resort"
+      ]
+    },
+    "streetwear": {
+      "top": [
+        "oversized",
+        "boxy",
+        "hoodie",
+        "graphic",
+        "varsity",
+        "sweatshirt"
+      ],
+      "bottom": [
+        "cargo",
+        "baggy",
+        "loose",
+        "relaxed",
+        "parachute",
+        "jeans"
+      ],
+      "footwear": [
+        "sneaker",
+        "high top",
+        "lace-up"
+      ],
+      "avoid": [
+        "formal",
+        "pleated",
+        "oxford"
+      ]
+    },
+    "date night": {
+      "top": [
+        "knit",
+        "polo",
+        "cuban",
+        "solid",
+        "textured",
+        "overshirt",
+        "shirt",
+        "turtleneck"
+      ],
+      "bottom": [
+        "pleated",
+        "trouser",
+        "straight",
+        "relaxed",
+        "pleat"
+      ],
+      "footwear": [
+        "loafer",
+        "suede",
+        "derby",
+        "minimal"
+      ],
+      "avoid": [
+        "graphic",
+        "cargo",
+        "hoodie",
+        "flannel"
+      ]
+    },
+    "office smart": {
+      "top": [
+        "oxford",
+        "polo",
+        "solid",
+        "striped",
+        "knit",
+        "shirt"
+      ],
+      "bottom": [
+        "trouser",
+        "pleated",
+        "straight",
+        "formal",
+        "pleat"
+      ],
+      "footwear": [
+        "loafer",
+        "derby",
+        "minimal",
+        "classic"
+      ],
+      "avoid": [
+        "graphic",
+        "cargo",
+        "hoodie",
+        "oversized"
+      ]
+    }
+  },
+  "demote": {
+    "_help": "Not out, but never counts as on-trend (stays a basic filler, max ~1 in 3). Slim-fit shirts are still normal in India; they just are not the look.",
+    "top": [
+      "slim fit",
+      "muscle fit"
+    ]
   }
 }

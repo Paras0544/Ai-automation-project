@@ -24,3 +24,10 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Partner share 2153 → 1450796073345864 again refused ("Unable to add a partner, try again later").
 - New app "Well Priced Insights" (1537987511554847) created: Unified login requires a business portfolio too, so it doesn't help. Unused; delete only if Paras asks.
 - Weekly review: retry the partner share each Sunday; once it works, regenerate the token (Generate token → pick @wellpriced.fit with insights) and Paras updates IG_ACCESS_TOKEN.
+
+## 2026-11-29 weekly review (first one)
+- Done: style.json refresh (plain solid/striped no longer counts as on-trend; slim-fit shirts demoted to basics; added turtleneck, ribbed, herringbone, pleat, chelsea, quilted, wool…); rules.md occasion rule replaced (it caused "office trousers"/"date night layers").
+- Done: sweaters + loafers get a ₹2,999 cap (sources.json maxPriceByType, strategy caps).
+- Found: Bear House prices rose after Black Friday on items in posted reels (spot-check 29 Nov: chili-bk ₹1,299→₹2,599, southe ₹999→₹1,767, kugro-ol ₹999→₹1,899). Catalog kept the old price when an item rose above the cap. Fixed: import now marks those items off; site/feed hide stale looks; DMs quote live prices; scripts/price-watch.mjs logs posted reels whose prices changed (data/learning/price-watch.json). Public correction comments are off unless Paras sets repo variable PRICE_WATCH_COMMENT=1.
+- Voiceover built (scripts/lib/voiceover.mjs). Stays weight 0 until a real cloud preview (Preview reels, voiceover=on) shows clips; next review: if the preview look JSON has a "vo" array, set experiments.voiceover.on to 0.5.
+- Next review: check the scheduler chain stayed alive all week; whether daily.yml cron ever fired on its own; retry the Meta partner share.

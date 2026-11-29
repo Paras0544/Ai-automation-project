@@ -188,13 +188,14 @@ const Grid: React.FC<{ look: Look }> = ({ look }) => {
   );
 };
 
-const Music: React.FC<{ src: string }> = ({ src }) => {
+const Music: React.FC<{ src: string; duck?: boolean }> = ({ src, duck }) => {
   const { durationInFrames, fps } = useVideoConfig();
+  const level = duck ? 0.16 : 0.5; // quieter under a voiceover
   return (
     <Audio
       loop
       src={staticFile(src)}
-      volume={(f) => interpolate(f, [0, fps * 0.4, durationInFrames - fps, durationInFrames], [0, 0.5, 0.5, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
+      volume={(f) => interpolate(f, [0, fps * 0.4, durationInFrames - fps, durationInFrames], [0, level, level, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })}
     />
   );
 };
@@ -223,7 +224,12 @@ export const ProductReel: React.FC<Look> = (look) => {
       <Sequence from={f(at)} durationInFrames={f(t.grid)}>
         <Grid look={look} />
       </Sequence>
-      {look.music ? <Music src={look.music} /> : null}
+      {look.music ? <Music src={look.music} duck={!!look.vo?.length} /> : null}
+      {(look.vo || []).map((v, i) => (
+        <Sequence key={`vo${i}`} from={f(v.from)} durationInFrames={Math.max(1, f(v.seconds + 0.2))}>
+          <Audio src={staticFile(v.src)} volume={1} />
+        </Sequence>
+      ))}
     </AbsoluteFill>
   );
 };

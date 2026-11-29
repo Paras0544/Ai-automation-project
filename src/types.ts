@@ -25,6 +25,7 @@ export type Look = {
   items: Item[]; // 3–5 real products
   cta: string; // "Comment FIT for links"
   music?: string; // path inside /public, e.g. "music/track1.mp3" (added at render time)
+  vo?: { src: string; from: number; seconds: number; text?: string }[]; // AI voiceover clips (public/vo), start in seconds
   status?: "needs-products" | "ready" | "needs-attention";
   mode?: "board" | "ai-fits";
   occasion?: string;

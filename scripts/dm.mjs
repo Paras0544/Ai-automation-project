@@ -7,6 +7,7 @@ import path from "node:path";
 import { paths } from "./lib/env.mjs";
 import { affiliateUrl, affiliateConfig } from "./lib/affiliate.mjs";
 import { bestLink } from "./lib/shortlinks.mjs";
+import { liveProduct } from "./lib/shopify.mjs";
 
 const token = (process.env.IG_ACCESS_TOKEN || "").trim();
 const igLogin = /^IG/.test(token);
@@ -37,8 +38,19 @@ export const wantsLink = (text, kw = "LINK") => new RegExp(`(^|\\W)(${kw}|links?
 
 export async function dmText(look, cfg = affiliateConfig()) {
   const lines = [];
-  for (const [n, it] of look.items.entries()) lines.push(`${n + 1}. ${it.name} · ${inr(it.price)}\n${await bestLink(it, `dm-${look.id}`, cfg)}`);
-  return [`Here you go 👇`, "", ...lines, "", "Follow @wellpriced.fit so you don't miss tomorrow's finds.", "🔔 Price drops first: t.me/wellpricedfit", "", "Prices checked when the reel went live; the store's price is final. Affiliate links: we may earn a small commission at no cost to you."].join("\n").slice(0, 1000);
+  // live price at DM time: sale prices end (Black Friday 2026 moved Bear House items ₹999 -> ₹1,899 a day after posting)
+  for (const [n, it] of look.items.entries()) {
+    let price = inr(it.price);
+    if (process.env.DM_LIVE_PRICES !== "0" && it.url && /\/products\//.test(it.url)) {
+      try {
+        const live = await liveProduct(it.url);
+        if (!live.sizesInStock) price = "sold out right now";
+        else if (live.price && live.price !== it.price) price = `now ${inr(live.price)}`;
+      } catch {}
+    }
+    lines.push(`${n + 1}. ${it.name} · ${price}\n${await bestLink(it, `dm-${look.id}`, cfg)}`);
+  }
+  return [`Here you go 👇`, "", ...lines, "", "Follow @wellpriced.fit so you don't miss tomorrow's finds.", "🔔 Price drops first: t.me/wellpricedfit", "", `Prices checked ${new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" })}; the store's price is final. Affiliate links: we may earn a small commission at no cost to you.`].join("\n").slice(0, 1000);
 }
 
 if (!token || !IG_USER) {

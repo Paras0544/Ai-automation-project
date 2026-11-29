@@ -10,6 +10,9 @@ on:
       ideas:
         description: "Optional idea lines separated by ;; (topic | type | cap | format)"
         default: ""
+      voiceover:
+        description: "Force the AI voiceover: on / off (empty = learning loop decides)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -21,6 +24,7 @@ jobs:
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       SYNC: "0"
       CATALOG_ONLY: "1"
+      FORCE_VOICEOVER: ${{ github.event.inputs.voiceover }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

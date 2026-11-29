@@ -31,12 +31,25 @@ if (fs.existsSync(runsFile)) {
   }
 }
 
+// today's catalog (refreshed from the store feeds every run) vs the prices a look shows
+const catalogNow = (() => { try { return JSON.parse(fs.readFileSync(path.join(paths.root, "data", "catalog.json"), "utf8")); } catch { return {}; } })();
+const catalogById = new Map((Array.isArray(catalogNow) ? catalogNow : Object.values(catalogNow)).map((c) => [c.id, c]));
+function staleLook(l) {
+  return l.items.some((i) => {
+    const c = i.catalogId && catalogById.get(i.catalogId);
+    if (!c || c.source !== "shopify" || !c.checkedAt) return false;
+    if (l.pricesCheckedAt && c.checkedAt < l.pricesCheckedAt) return false;
+    return c.inStock === false || (c.price && c.price !== i.price);
+  });
+}
+
 const looks = fs
   .readdirSync(paths.looks)
   .filter((f) => f.endsWith(".json"))
   .map((f) => JSON.parse(fs.readFileSync(path.join(paths.looks, f), "utf8")))
   .filter((l) => l.items?.length && l.items.every((i) => i.url) && !failed.has(l.id) && (rendered.has(l.id) || l.status === "ready"))
   .filter((l) => l.kind && l.kind !== "outfit") // old Amazon-era outfit looks (slim jeans etc.) are retired from the site
+  .filter((l) => !staleLook(l)) // a sale ended or an item sold out since the reel: never show an old price on the site/feed
   .map((l) => ({ ...l, mtime: fs.statSync(path.join(paths.looks, `${l.id}.json`)).mtimeMs }))
   .sort((a, b) => b.mtime - a.mtime);
 

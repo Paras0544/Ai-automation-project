@@ -33,7 +33,7 @@
     "jacket": 2499,
     "hoodie": 1999,
     "sweatshirt": 1499,
-    "sweater": 2499,
+    "sweater": 2999,
     "shacket": 2499,
     "flannel": 1299,
     "overshirt-linen": 1299,
@@ -44,19 +44,21 @@
     "jeans": 1799,
     "trouser": 1299,
     "sneaker": 2499,
-    "loafer": 2499,
+    "loafer": 2999,
     "co-ord": 1999
   },
   "typeBoost": {
-    "_note": "Seasonal nudges (multiplies the chance of a type). December-February in north India: winter layers.",
+    "_note": "Seasonal nudges (multiplies the chance of a type). December-February in north India: winter layers. Dec 2026 refresh: sweaters/knits and jackets up (peak cold from mid-Dec), linen and co-ords down.",
     "jacket": 1.6,
     "hoodie": 1.5,
     "sweatshirt": 1.4,
-    "sweater": 1.4,
+    "sweater": 1.5,
     "shacket": 1.3,
     "flannel": 1.2,
     "overshirt-linen": 0.4,
-    "co-ord": 0.6
+    "co-ord": 0.6,
+    "polo": 0.8,
+    "oversized-tee": 0.6
   },
   "noRepeatDays": 3,
   "experiments": {
@@ -70,7 +72,7 @@
     "hashtags": {
       "niche-3": 1,
       "mixed-5": 1,
-      "none": 0.5
+      "none": 1
     },
     "voiceover": {
       "off": 1,

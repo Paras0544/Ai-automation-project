@@ -68,6 +68,26 @@ function writeCaption(look) {
   console.log(`✓ ${dest}`);
 }
 
+// AI voiceover experiment: made before bundling so the clips are inside the bundle's public folder
+for (const file of files) {
+  const fp = path.join(looksDir, file);
+  const look = JSON.parse(fs.readFileSync(fp, "utf8"));
+  if (look.voiceover !== "on" || !look.kind || look.kind === "outfit") continue;
+  if (look.vo?.length && look.vo.every((v) => fs.existsSync(path.join(publicDir, v.src)))) continue;
+  try {
+    const { buildVoiceover } = await import("./lib/voiceover.mjs");
+    look.vo = await buildVoiceover(look, publicDir);
+    if (!look.vo) throw new Error("too few lines fit the reel");
+    console.log(`  voiceover: ${look.vo.length} lines`);
+  } catch (e) {
+    console.log(`  voiceover skipped, reel logged as voiceover off (${e.message.split("\n")[0]})`);
+    look.vo = undefined;
+    look.voiceover = "off";
+    look.voiceoverError = e.message.split("\n")[0].slice(0, 200);
+  }
+  fs.writeFileSync(fp, JSON.stringify(look, null, 2) + "\n");
+}
+
 console.log("Bundling…");
 const serveUrl = await bundle({ entryPoint: path.join(root, "src", "index.ts"), publicDir });
 

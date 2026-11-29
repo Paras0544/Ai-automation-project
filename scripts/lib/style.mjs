@@ -18,6 +18,8 @@ export function styleOf(c) {
   const out = [...hits(t, r.out.any), ...hits(t, r.out[cat])];
   if (out.length) return { verdict: "out", score: 0, why: out.join(", ") };
   const inn = [...new Set([...hits(t, r.in.any), ...hits(t, r.in[cat])])];
+  const demoted = [...hits(t, r.demote?.any), ...hits(t, r.demote?.[cat])];
+  if (demoted.length) return { verdict: "core", score: 0.4, why: `basic (${demoted.join(", ")})` };
   return inn.length ? { verdict: "in", score: Math.min(1, 0.6 + 0.15 * inn.length), why: inn.slice(0, 3).join(", ") } : { verdict: "core", score: 0.4, why: "" };
 }
 
