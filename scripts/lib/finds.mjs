@@ -31,9 +31,12 @@ function onePerStyle(list) {
   return list.filter((c) => {
     const k = styleKey(c);
     const img = (c.imageUrl || "").split("?")[0];
-    if (seen.has(k) || (img && seen.has(img))) return false;
+    // same style in another colour: Bear House handles are <style>[-<colour code>] (blend / blend-wh)
+    const base = "h:" + ((c.url || "").match(/\/products\/([^/?#]+)/)?.[1] || "").replace(/-[a-z]{1,3}\d?$/, "");
+    if (seen.has(k) || (img && seen.has(img)) || (base !== "h:" && seen.has(base))) return false;
     seen.add(k);
     if (img) seen.add(img);
+    if (base !== "h:") seen.add(base);
     return true;
   });
 }
@@ -44,6 +47,8 @@ export function findsCandidates(types, cap) {
   return onePerStyle(
     Object.values(readCache())
       .filter((c) => c.source === "shopify" && c.inStock !== false && (any || want.has(c.type)) && c.price && c.price <= cap && c.imageUrl)
+      // margin over the pre-post check (3 sizes): a product on its last 3 sizes often sells one before the reel goes out
+      .filter((c) => (c.sizesInStock ?? 9) >= 4)
       .map((c) => ({ ...c, style: styleOf(c) }))
       .filter((c) => c.style.verdict !== "out") // skinny fits, loud prints etc. never make a reel
       .sort((a, b) => b.style.score - a.style.score || (a.timesUsed || 0) - (b.timesUsed || 0) || a.price - b.price),
