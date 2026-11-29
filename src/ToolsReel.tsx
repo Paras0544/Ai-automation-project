@@ -107,9 +107,9 @@ const Hook: React.FC<{ p: ToolsReelProps; seg: ToolsSegment; frames: number }> =
   <AbsoluteFill style={{ alignItems: "center", padding: "300px 70px 0" }}>
     <Pop><Chip bg={C.yellow}>100% FREE · SAVE THIS 🔖</Chip></Pop>
     <div style={{ height: 50 }} />
-    <Pop delay={3}><Karaoke text={p.hook} frames={frames} size={124} /></Pop>
-    <div style={{ position: "absolute", bottom: 150, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
-      <Bit rms={seg.rms} size={640} />
+    <Pop delay={3}><Karaoke text={p.hook} frames={frames} size={p.hook.length > 44 ? 92 : p.hook.length > 32 ? 106 : 124} /></Pop>
+    <div style={{ position: "absolute", bottom: 110, left: 0, right: 0, display: "flex", justifyContent: "center" }}>
+      <Bit rms={seg.rms} size={560} />
     </div>
   </AbsoluteFill>
 );
