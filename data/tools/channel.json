@@ -4,7 +4,6 @@
   "handle": "@bit.tools",
   "keyword": "TOOLS",
   "voice": "Puck",
-  "voiceStyle": "Say this like an upbeat, friendly tech creator talking fast to a friend",
   "items": 5,
   "themes": [
     { "id": "claude-code", "angle": "free add-ons that make Claude Code / AI coding agents better", "q": "claude-code in:name,description,topics" },

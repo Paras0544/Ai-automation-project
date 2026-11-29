@@ -171,7 +171,7 @@ export async function speak(text, { voice = "Puck", style = "", fps = 30 } = {})
       method: "POST",
       headers: { "Content-Type": "application/json", "x-goog-api-key": key() },
       body: JSON.stringify({
-        contents: [{ role: "user", parts: [{ text: style ? `${style}: ${text}` : text }] }],
+        contents: [{ role: "user", parts: [{ text }] }],
         generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: voice } } } },
       }),
     }).catch((e) => ({ ok: false, status: "network", json: async () => ({ error: { message: e.message } }) }));
@@ -181,7 +181,7 @@ export async function speak(text, { voice = "Puck", style = "", fps = 30 } = {})
       if (!part) throw new Error("Gemini TTS returned no audio");
       const pcm = Buffer.from(part.inlineData.data, "base64");
       const rate = Number((part.inlineData.mimeType || "").match(/rate=(\d+)/)?.[1] || 24000);
-      return { wav: wavFromPcm(pcm, rate), seconds: pcm.length / 2 / rate, rms: rmsPerFrame(pcm, rate, fps) };
+      return { pcm, rate, wav: wavFromPcm(pcm, rate), seconds: pcm.length / 2 / rate, rms: rmsPerFrame(pcm, rate, fps) };
     }
     lastErr = new Error(`Gemini TTS ${res.status}: ${body?.error?.message || ""}`);
     if (res.status === 404) { ttsModel = null; process.env.GEMINI_TTS_MODEL = ""; }
@@ -210,4 +210,42 @@ function rmsPerFrame(pcm, rate, fps) {
   }
   const max = Math.max(0.0001, ...out);
   return out.map((v) => +(Math.min(1, v / max) ** 0.7).toFixed(3));
+}
+
+// Voice a whole script in ONE request (saves the small free TTS quota), then cut it into one clip per
+// segment at the pauses nearest to where each segment should end (by word count).
+export async function speakSegments(segments, { voice = "Puck", fps = 30 } = {}) {
+  const a = await speak(segments.join("\n\n"), { voice, fps });
+  return splitBySilence(a.pcm, a.rate, segments, fps);
+}
+
+export function splitBySilence(pcm, rate, segments, fps = 30) {
+  const n = Math.floor(pcm.length / 2);
+  const win = Math.floor(rate / 100); // 10 ms windows
+  const loud = [];
+  for (let s = 0; s + win <= n; s += win) { let m = 0; for (let j = s; j < s + win; j++) m = Math.max(m, Math.abs(pcm.readInt16LE(j * 2))); loud.push(m); }
+  const thr = Math.max(...loud) * 0.04;
+  const words = segments.map((t) => t.trim().split(/\s+/).length);
+  const total = words.reduce((x, y) => x + y, 0);
+  const cuts = [];
+  let cum = 0;
+  for (let k = 0; k < segments.length - 1; k++) {
+    cum += words[k];
+    const expect = Math.round((cum / total) * loud.length);
+    // longest quiet run within +-2s of the expected point
+    let best = null;
+    for (let i = Math.max(1, expect - 200); i < Math.min(loud.length - 1, expect + 200); i++) {
+      if (loud[i] >= thr) continue;
+      let j = i; while (j < loud.length && loud[j] < thr) j++;
+      const len = j - i, mid = Math.floor((i + j) / 2);
+      if (!best || len - Math.abs(mid - expect) / 50 > best.score) best = { score: len - Math.abs(mid - expect) / 50, mid };
+      i = j;
+    }
+    cuts.push(best && best.mid > (cuts[cuts.length - 1] || 0) ? best.mid : expect);
+  }
+  const bounds = [0, ...cuts.map((c) => c * win), n];
+  return segments.map((text, k) => {
+    const clip = pcm.subarray(bounds[k] * 2, bounds[k + 1] * 2);
+    return { text, wav: wavFromPcm(clip, rate), seconds: clip.length / 2 / rate, rms: rmsPerFrame(clip, rate, fps) };
+  });
 }

@@ -5,7 +5,7 @@
 // MOCK_AI=1 skips Gemini (silent placeholder audio) for local render tests.
 import fs from "node:fs";
 import path from "node:path";
-import { generateJson, speak } from "../lib/gemini.mjs";
+import { generateJson, speakSegments } from "../lib/gemini.mjs";
 
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), "../..");
 const ch = JSON.parse(fs.readFileSync(path.join(root, "data/tools/channel.json"), "utf8"));
@@ -71,9 +71,9 @@ Rules (accuracy is everything, tech audiences call out mistakes):
 - Describe each tool ONLY with facts in its own DESCRIPTION/README below. No invented features, numbers, comparisons or company claims.
 - "title": the tool's name as people say it (2-4 words max).
 - "line": on-screen text, max 10 words, what it does for the viewer.
-- "voice": spoken, 12-22 words, natural and punchy, starts with the tool name.
+- "voice": spoken, 9-14 words, natural and punchy like a friend talking, starts with the tool name. No filler ("delivers", "provides", "offers").
 - "hook": on-screen, max 8 words, specific and curiosity-driven (e.g. "${ch.items} free tools that replace paid AI apps"). No fake urgency, no "illegal", no lies.
-- "hookVoice": spoken version of the hook, max 16 words.
+- "hookVoice": spoken version of the hook, max 11 words.
 - "caption": 2-3 short lines + "Comment ${ch.keyword} and I'll DM you all ${ch.items} links."
 - "hashtags": 6-10 relevant, no #.
 - "repo" must be copied exactly from the list.
@@ -92,29 +92,27 @@ function check(p, cands) {
   for (const x of p.picks || []) {
     if (!byRepo.has(x.repo)) problems.push(`unknown repo ${x.repo}`);
     if (words(x.line) > 12) problems.push(`line too long: ${x.title}`);
-    if (words(x.voice) > 30) problems.push(`voice too long: ${x.title}`);
+    if (words(x.voice) > 17) problems.push(`voice too long: ${x.title}`);
   }
   if (words(p.hook) > 10) problems.push("hook too long");
+  if (words(p.hookVoice || "") > 14) problems.push("hookVoice too long");
   return problems;
 }
 
 async function voiceAll(id, segs) {
   const dir = path.join(root, "public/tools", id);
   fs.mkdirSync(dir, { recursive: true });
-  const out = [];
-  for (const [i, text] of segs.entries()) {
-    let seconds, rms;
-    if (MOCK) {
-      seconds = Math.max(1.6, words(text) * 0.33);
-      rms = Array.from({ length: Math.ceil(seconds * FPS) }, (_, f) => +(0.5 + 0.5 * Math.sin(f / 2)).toFixed(2));
-    } else {
-      const a = await speak(text, { voice: ch.voice, style: ch.voiceStyle, fps: FPS });
-      fs.writeFileSync(path.join(dir, `seg-${i}.wav`), a.wav);
-      seconds = a.seconds; rms = a.rms;
-    }
-    out.push({ text, audio: MOCK ? null : `tools/${id}/seg-${i}.wav`, seconds: +seconds.toFixed(2), rms });
+  if (MOCK) {
+    return segs.map((text) => {
+      const seconds = Math.max(1.6, words(text) * 0.36);
+      return { text, audio: null, seconds: +seconds.toFixed(2), rms: Array.from({ length: Math.ceil(seconds * FPS) }, (_, f) => +(0.5 + 0.5 * Math.sin(f / 2)).toFixed(2)) };
+    });
   }
-  return out;
+  const clips = await speakSegments(segs, { voice: ch.voice, fps: FPS });
+  return clips.map((c, i) => {
+    fs.writeFileSync(path.join(dir, `seg-${i}.wav`), c.wav);
+    return { text: c.text, audio: `tools/${id}/seg-${i}.wav`, seconds: +c.seconds.toFixed(2), rms: c.rms };
+  });
 }
 
 const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 50);
@@ -133,7 +131,7 @@ export async function makeOne(theme) {
   if (problems.length) throw new Error(`couldn't plan ${theme.id}: ${problems.join("; ")}`);
   const byRepo = new Map(cands.map((c) => [c.repo, c]));
   const id = `${today}-${slug(p.hook)}`;
-  const segs = [p.hookVoice, ...p.picks.map((x, i) => `Number ${i + 1}. ${x.voice}`), `Comment ${ch.keyword} and I'll DM you all ${ch.items} links. Follow for one more every day.`];
+  const segs = [p.hookVoice, ...p.picks.map((x, i) => `${["One", "Two", "Three", "Four", "Five", "Six"][i]}. ${x.voice}`), `Comment ${ch.keyword} and I'll send you all ${ch.items} links.`];
   const voice = await voiceAll(id, segs);
   const reel = {
     id, theme: theme.id, made: today, channel: { name: ch.name, handle: ch.handle, keyword: ch.keyword },

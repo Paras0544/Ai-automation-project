@@ -125,7 +125,7 @@ const Tool: React.FC<{ it: ToolsItem; n: number; total: number; seg: ToolsSegmen
         {it.card ? <Img src={it.card} style={{ width: 980, height: 490, objectFit: "cover" }} /> : <div style={{ width: 960, height: 480, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: FONT, fontWeight: 800, fontSize: 56, color: "#0A0E1C" }}>{it.repo}</div>}
       </div>
       <div style={{ height: 44 }} />
-      <Pop delay={4}><div style={{ fontFamily: FONT, fontWeight: 900, fontSize: 104, color: C.ink, textAlign: "center", letterSpacing: -2 }}>{it.title}</div></Pop>
+      <Pop delay={4}><div style={{ fontFamily: FONT, fontWeight: 900, fontSize: it.title.length > 18 ? 76 : it.title.length > 12 ? 90 : 104, color: C.ink, textAlign: "center", letterSpacing: -2 }}>{it.title}</div></Pop>
       <div style={{ height: 20 }} />
       <div style={{ width: 900 }}><Karaoke text={it.line} frames={frames} size={66} color={C.dim} hi={C.ink} /></div>
       <div style={{ height: 34 }} />
@@ -134,7 +134,7 @@ const Tool: React.FC<{ it: ToolsItem; n: number; total: number; seg: ToolsSegmen
         <Chip bg={C.card} fg={C.ink}>{it.license}</Chip>
         <Chip bg={C.mint}>FREE</Chip>
       </Pop>
-      <div style={{ position: "absolute", right: 40, bottom: 70 }}><Bit rms={seg.rms} size={400} /></div>
+      <div style={{ position: "absolute", right: 30, bottom: 20 }}><Bit rms={seg.rms} size={320} /></div>
     </AbsoluteFill>
   );
 };
