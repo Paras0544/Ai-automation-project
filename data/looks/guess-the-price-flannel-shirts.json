@@ -1,0 +1,103 @@
+{
+  "id": "guess-the-price-flannel-shirts",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: flannel shirts",
+  "type": "flannel",
+  "budget": 1299,
+  "hook": "Guess the price of these flannel shirts",
+  "subhook": "sahi guess karo",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Guess the price of these flannel shirts",
+  "hashtags": [
+    "flannelshirts",
+    "guesstheprice",
+    "wellpriced"
+  ],
+  "hookStyle": "number",
+  "hashtagStyle": "niche-3",
+  "voiceover": "off",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-11-30T14:35:17.968Z",
+  "createdAt": "2026-11-30T14:35:17.968Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-tally",
+      "name": "Men Slim Flannel Button-Down Casual Shirt",
+      "why": "Layer over a plain tee",
+      "store": "The Bear House",
+      "price": 899,
+      "image": "catalog/thebearhouse-tally.jpg",
+      "url": "https://thebearhouse.com/products/tally",
+      "productTitle": "Men Slim Flannel Button-Down Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-tennis",
+      "name": "Teal green slim flannel shirt",
+      "why": "Wear open with relaxed denim",
+      "store": "The Bear House",
+      "price": 999,
+      "image": "catalog/thebearhouse-tennis.jpg",
+      "url": "https://thebearhouse.com/products/tennis",
+      "productTitle": "Men Teal Green Cotton Checked Slim Flannel Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-izod",
+      "name": "MEN'S GREY FLANNEL CASUAL SHIRT",
+      "why": "Pair with wide trousers",
+      "store": "The Bear House",
+      "price": 999,
+      "image": "catalog/thebearhouse-izod.jpg",
+      "url": "https://thebearhouse.com/products/izod",
+      "productTitle": "MEN'S GREY FLANNEL CASUAL SHIRT",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-weir",
+      "name": "Teal checked flannel cotton shirt",
+      "why": "Style with straight chinos",
+      "store": "The Bear House",
+      "price": 999,
+      "image": "catalog/thebearhouse-weir.jpg",
+      "url": "https://thebearhouse.com/products/weir",
+      "productTitle": "Men Teal Checked Slim Fit Flannel Cotton Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 2495
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_ddf5bf9edf.mp3",
+  "coverSeconds": 15.23,
+  "qc": {
+    "pass": false,
+    "score": 4,
+    "issues": [
+      "Reel opens on a text-only hook screen violating the rule 'never open on a text-only screen'."
+    ],
+    "improvements": [
+      "Lead the very first frame with the main product photo full-screen with the hook text overlaid."
+    ],
+    "at": "2026-11-30T14:37:08.357Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts.cover.jpg",
+  "postCaption": "Guess the price of these flannel shirts\n\n1. Men Slim Flannel Button-Down Casual Shirt – ₹899 (The Bear House)\n2. Teal green slim flannel shirt – ₹999 (The Bear House)\n3. MEN'S GREY FLANNEL CASUAL SHIRT – ₹999 (The Bear House)\n4. Teal checked flannel cotton shirt – ₹999 (The Bear House)\nPrices checked 30 Nov; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#flannelshirts #guesstheprice #wellpriced",
+  "publishedAt": "2026-11-30T14:38:13.369Z"
+}

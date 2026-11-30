@@ -23,3 +23,5 @@ Sweaters under ₹2,999 | sweater | 2999 | finds  ->  sweaters-under-2-999
 Steal the look: office smart under ₹4,999 | office smart | 4999 | steal  ->  steal-the-look-office-smart-under-4-999
 Guess the price: cargos | cargo | 1499 | guess  ->  guess-the-price-cargos
 Steal the look: winter layers under ₹4,999 | winter layers | 4999 | steal  ->  steal-the-look-winter-layers-under-4-999
+Guess the price: flannel shirts | flannel | 1299 | guess  ->  guess-the-price-flannel-shirts
+Steal the look: date night under ₹4,999 | date night | 4999 | steal  ->  steal-the-look-date-night-under-4-999
