@@ -167,13 +167,24 @@ function safeLabel(label, title) {
 export const FORMATS = ["finds", "guess", "pricedrop", "steal"];
 export const minFor = (format) => (format === "guess" || format === "pricedrop" || format === "steal" ? 3 : MIN_FINDS);
 
+// keep the sort order within each product type but alternate types, so 10 slots aren't all flannels
+function byTypeRoundRobin(list) {
+  const groups = new Map();
+  for (const c of list) { const k = c.type || c.category; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); }
+  const out = [];
+  for (let i = 0; out.length < list.length; i++) for (const g of groups.values()) if (g[i]) out.push(g[i]);
+  return out;
+}
+
 export function candidatesFor(format, types, cap) {
   if (format === "pricedrop") return priceDrops().filter((c) => c.price <= cap).slice(0, 25);
   if (format === "steal") {
     // pieces that fit the aesthetic ("old money" → knits, pleated trousers, loafers); each piece gets what the
     // budget leaves after the cheapest possible other two pieces
     const cats = ["top", "bottom", "footwear"];
-    const every = findsCandidates("any", 2499).map((c) => ({ ...c, fit: aestheticFit(c, types) }));
+    // a jacket / sweater / hoodie (catalog "outerwear") is the look's top piece: without this, "winter layers"
+    // could only ever pick shirts (30 Nov 2026: a checked shirt under a "winter fit" hook)
+    const every = findsCandidates("any", 2499).map((c) => (c.category === "outerwear" ? { ...c, category: "top" } : c)).map((c) => ({ ...c, fit: aestheticFit(c, types) }));
     const pool = Object.fromEntries(cats.map((k) => {
       const inCat = every.filter((c) => c.category === k);
       const good = inCat.filter((c) => c.fit >= 1);
@@ -184,7 +195,7 @@ export function candidatesFor(format, types, cap) {
     const min = Object.fromEntries(cats.map((k) => [k, Math.min(...pool[k].map((c) => c.price))]));
     const floor = cats.reduce((t, k) => t + min[k], 0);
     if (floor > cap) throw new Error(`only 0 usable looks: the cheapest "${types}" top+bottom+shoes is ${inr(floor)}, over ${inr(cap)}`);
-    return cats.flatMap((k) => pool[k].filter((c) => c.price <= cap - (floor - min[k])).slice(0, 10));
+    return cats.flatMap((k) => byTypeRoundRobin(pool[k].filter((c) => c.price <= cap - (floor - min[k]))).slice(0, 10));
   }
   return findsCandidates(types, cap).slice(0, 25);
 }
