@@ -21,3 +21,5 @@ Trousers under ₹1,299 | trouser | 1299 | finds  ->  trousers-under-1-299
 Guess the price: oxford shirts | oxford | 1299 | guess  ->  guess-the-price-oxford-shirts
 Sweaters under ₹2,999 | sweater | 2999 | finds  ->  sweaters-under-2-999
 Steal the look: office smart under ₹4,999 | office smart | 4999 | steal  ->  steal-the-look-office-smart-under-4-999
+Guess the price: cargos | cargo | 1499 | guess  ->  guess-the-price-cargos
+Steal the look: winter layers under ₹4,999 | winter layers | 4999 | steal  ->  steal-the-look-winter-layers-under-4-999
