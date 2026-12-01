@@ -27,6 +27,10 @@
         "date night",
         "office smart"
       ]
+    },
+    "drop": {
+      "weight": 1.3,
+      "topic": "{Type} every man should have"
     }
   },
   "caps": {
@@ -67,7 +71,8 @@
       "question": 1,
       "bold-claim": 1,
       "pov": 1,
-      "number": 1
+      "number": 1,
+      "identity": 1
     },
     "hashtags": {
       "niche-3": 1,
@@ -78,10 +83,15 @@
       "off": 1,
       "on": 0
     },
-    "_voiceover_note": "'on' stays 0 until a free text-to-speech step is built and tested; the weekly review may build it (Gemini TTS) and then give it weight 0.5."
+    "_voiceover_note": "'on' stays 0 until a free text-to-speech step is built and tested; the weekly review may build it (Gemini TTS) and then give it weight 0.5.",
+    "price": {
+      "shown": 1,
+      "dm-only": 1
+    },
+    "_price_note": "'dm-only' hides prices on screen (revealed in the DM after a LINK comment), learned from @linen_alchemy (31.9K 'Link' comments on one reel). Only used when comment-to-DM is on, on finds + drop reels."
   },
   "rampPaused": false,
-  "_ramp": "Posting ramp: 1/day until 4 Dec, 2/day from 5 Dec (19:17 IST slot), 3/day from 12 Dec (14:17 IST slot). Set rampPaused true to hold at 1/day.",
+  "_ramp": "Capped at 2/day (09:17 and 19:17 IST) from 1 Dec 2026: a hit reel matters more than volume (@linen_alchemy: 65.8K followers from 71 posts). Set rampPaused true to hold at 1/day.",
   "dm": {
     "enabled": true,
     "keyword": "LINK",

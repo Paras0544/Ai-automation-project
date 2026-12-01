@@ -1,12 +1,11 @@
 # Extra Instagram posting slots, ramped up slowly so a new account doesn't look spammy.
 #   19:17 IST slot: from 2026-12-05  (2 reels/day total)
-#   14:17 IST slot: from 2026-12-12  (3 reels/day total)
+#   (14:17 IST third slot removed 1 Dec 2026: capped at 2/day, quality over volume)
 # Pause the ramp any time: set "rampPaused": true in data/strategy.json (the weekly review does this if Instagram flags the account).
 name: Extra posts
 on:
   schedule:
     - cron: "47 13 * * *"
-    - cron: "47 8 * * *"
   workflow_dispatch:
     inputs:
       instagram:

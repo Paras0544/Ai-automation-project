@@ -58,7 +58,7 @@ if (!token) {
     const look = readJson(lookFile, {});
     Object.assign(m, {
       format: look.kind || look.format, type: look.type, hookText: look.hook, cap: look.budget, items: look.items?.length,
-      music: look.music ? look.music.replace(/^music\//, "") : "none", hook: look.hookStyle, hashtags: look.hashtagStyle, voiceover: look.voiceover || "off",
+      music: look.music ? look.music.replace(/^music\//, "") : "none", hook: look.hookStyle, hashtags: look.hashtagStyle, voiceover: look.voiceover || "off", price: look.priceDisplay || "shown",
     });
     const snap = { at: new Date().toISOString(), ageH: Math.round(ageH), ...(await insights(ig.id)) };
     m.snapshots.push(snap);

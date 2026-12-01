@@ -40,7 +40,7 @@ export function updateArms() {
     };
     add(arms.formats, m.format);
     add(arms.types, m.type);
-    for (const dim of ["music", "hook", "hashtags", "voiceover"]) add((arms[dim] ||= {}), m[dim]);
+    for (const dim of ["music", "hook", "hashtags", "voiceover", "price"]) add((arms[dim] ||= {}), m[dim]);
   }
   fs.mkdirSync(path.dirname(file("learning/arms.json")), { recursive: true });
   fs.writeFileSync(file("learning/arms.json"), JSON.stringify(arms, null, 2) + "\n");

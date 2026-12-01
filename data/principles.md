@@ -45,6 +45,13 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Before turning on a new store: check the campaign isn't paused, social is allowed, and a test link lands on the exact product.
 - Queued stores with readable feeds (Snitch, Powerlook, Bonkers Corner, Urban Monkey, Rare Rabbit) sit in data/sources.json with enabled:false until a paying program approves us.
 
+## Lessons from top pages (1 Dec 2026: @linen_alchemy, 65.8K followers from 71 posts, reels at 1-6.7M views)
+- One category per reel, shown as a recognisable poster (our "drop" format: cream background, terracotta poster title, cut-out photos). Same template every time so the page is recognisable.
+- Curiosity drives comments: their reel had 31.9K "Link" comments with no prices on screen. We test prices on screen vs "price in DM" (experiments.price); the learning loop keeps whichever earns more comments, sends and clicks.
+- Hooks people send to a friend ("every man should have", "instantly upgrade your wardrobe") earn sends, the strongest reach signal.
+- Fewer, better posts: capped at 2 reels/day. A hit matters more than volume.
+- The profile should work as a shop: category Story Highlights (Tees, Shirts, Pants, Jackets, Shoes) and a bio that sells an identity, not just "budget". (Highlights need Paras in the app.)
+
 ## Reach and engagement
 - What Instagram ranks: watch time, sends (shares) per reach, likes per reach, originality. Optimise for those, not vanity.
 - Rotate formats (finds / guess the price / price drops, more as they prove out) and test hooks, hashtags, music, voiceover; let the numbers decide.

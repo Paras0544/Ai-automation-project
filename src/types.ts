@@ -14,10 +14,11 @@ export type Item = {
   wasPrice?: number; // price drops: highest price we recorded in the last 30 days
   wasDate?: string;
   dropPct?: number;
+  cutout?: string; // background-removed PNG in public/cutout (drop reels)
 };
 
 export type Look = {
-  kind?: "outfit" | "finds" | "guess" | "pricedrop" | "steal"; // non-outfit kinds: product-type reels, every item under `budget`
+  kind?: "outfit" | "finds" | "guess" | "pricedrop" | "steal" | "drop"; // non-outfit kinds: product-type reels, every item under `budget`
   id: string; // "office-day1" — also the output file name
   hook: string; // first 2 seconds, max ~8 words
   subhook?: string; // small line under the hook, e.g. "kitne ka fit?"
@@ -33,4 +34,7 @@ export type Look = {
   caption?: string; // goes into out/<id>.caption.txt
   hashtags?: string[];
   fitPrompt?: string; // prompt for your try-on / image tool
+  priceDisplay?: "shown" | "dm-only"; // dm-only: no prices on screen, revealed in the DM after a LINK comment
+  dmKeyword?: string;
+  type?: string;
 };

@@ -88,6 +88,37 @@ for (const file of files) {
   fs.writeFileSync(fp, JSON.stringify(look, null, 2) + "\n");
 }
 
+// "drop" poster reels: cut each photo out of its background (rembg via Python). If that isn't
+// available the reel still renders, with framed photos instead of cut-outs.
+{
+  const jobs = [];
+  const dropLooks = [];
+  for (const file of files) {
+    const fp = path.join(looksDir, file);
+    const look = JSON.parse(fs.readFileSync(fp, "utf8"));
+    if (look.kind !== "drop") continue;
+    dropLooks.push([fp, look]);
+    for (const it of look.items) {
+      const rel = `cutout/${path.basename(it.image).replace(/\.[a-z]+$/i, "")}.png`;
+      if (!fs.existsSync(path.join(publicDir, rel))) jobs.push([path.join(publicDir, it.image), path.join(publicDir, rel)]);
+    }
+  }
+  if (jobs.length) {
+    fs.mkdirSync(path.join(publicDir, "cutout"), { recursive: true });
+    const { spawnSync } = await import("node:child_process");
+    const r = spawnSync("python3", [path.join(root, "scripts", "cutout.py"), ...jobs.flat()], { encoding: "utf8", timeout: 600000 });
+    console.log(`  cut-outs: ${(r.stdout || "").split("\n").filter((l) => l.startsWith("cutout ok")).length}/${jobs.length}${r.status ? ` (${(r.stderr || "").trim().split("\n").pop()})` : ""}`);
+  }
+  for (const [fp, look] of dropLooks) {
+    let changed = false;
+    for (const it of look.items) {
+      const rel = `cutout/${path.basename(it.image).replace(/\.[a-z]+$/i, "")}.png`;
+      if (fs.existsSync(path.join(publicDir, rel)) && it.cutout !== rel) { it.cutout = rel; changed = true; }
+    }
+    if (changed) fs.writeFileSync(fp, JSON.stringify(look, null, 2) + "\n");
+  }
+}
+
 console.log("Bundling…");
 const serveUrl = await bundle({ entryPoint: path.join(root, "src", "index.ts"), publicDir });
 

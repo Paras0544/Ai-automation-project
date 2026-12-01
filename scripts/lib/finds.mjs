@@ -16,6 +16,7 @@ const HOOK_STYLE = {
   "bold-claim": "Write the hook as a bold, confident claim (true, no exaggeration).",
   pov: 'Write the hook as a "POV:" line the viewer relates to.',
   number: "Start the hook with the number of picks or the price cap.",
+  identity: 'Write the hook as an upgrade/identity promise a guy would send to a friend ("Jackets every man should have", "4 shirts that instantly upgrade your wardrobe"). No price in the hook.',
 };
 
 export const MIN_FINDS = 4;
@@ -98,6 +99,7 @@ const FORMAT_BRIEF = {
   finds: (topic, cap) => `Make ONE "finds" reel: "${topic}". Every product must cost at most ${inr(cap)}. The reel shows each product with its price, then all of them together.`,
   guess: (topic, cap) => `Make ONE "guess the price" reel: "${topic}". Each product appears with "guess the price?" before its real price is revealed. Pick products that LOOK more expensive than they are (clean, premium-looking), with DIFFERENT prices so guessing is fun. The hook should dare viewers to guess. Every product costs at most ${inr(cap)}.`,
   steal: (topic, cap) => `Make ONE "steal the look" reel: "${topic}". Build ONE complete outfit in that aesthetic from exactly 3 pieces: one top, one bottom, one pair of footwear. The pieces must go together (colours, vibe). Total of all pieces must be at most ${inr(cap)}: add up the prices before answering (check the sum). The hook should make the look feel aspirational and the price feel like a steal.`,
+  drop: (topic, cap) => `Make ONE "drop" reel: "${topic}". One clothing category, shown as a clean poster series. Pick 3 or 4 pieces that look premium and are clearly DIFFERENT from each other (colour, texture, cut) so the set feels curated. Every product costs at most ${inr(cap)}. The hook is about upgrading his style, not about price.`,
   pricedrop: (topic) => `Make ONE "price drop" reel: "${topic}". These products are cheaper today than the highest price we recorded in the last 30 days (shown as "was"). The hook should create urgency without exaggerating.`,
 };
 
@@ -105,7 +107,7 @@ function prompt(topic, cap, list, problem, format = "finds", hook = null) {
   return `You run "Well Priced" (@wellpriced.fit), an honest Indian menswear page for guys aged 18-28 on a budget. Promise: looks expensive, costs little.
 ${FORMAT_BRIEF[format](topic, cap)}${hook && HOOK_STYLE[hook] ? `\nHook style: ${HOOK_STYLE[hook]}` : ""}
 
-${format === "steal" ? "Pick EXACTLY 3 products — one [top], one [bottom], one [footwear] —" : format === "guess" ? "Pick 3 or 4 products" : `Pick ${MIN_FINDS} to ${MAX_FINDS} products`} ONLY from this list (id | name | price | sizes in stock | times used before):
+${format === "steal" ? "Pick EXACTLY 3 products — one [top], one [bottom], one [footwear] —" : format === "guess" || format === "drop" ? "Pick 3 or 4 products" : `Pick ${MIN_FINDS} to ${MAX_FINDS} products`} ONLY from this list (id | name | price | sizes in stock | times used before):
 ${list}
 
 Rules:
@@ -164,8 +166,8 @@ function safeLabel(label, title) {
   return !label || adds || tooLong ? shortName(title) : label.charAt(0).toUpperCase() + label.slice(1);
 }
 
-export const FORMATS = ["finds", "guess", "pricedrop", "steal"];
-export const minFor = (format) => (format === "guess" || format === "pricedrop" || format === "steal" ? 3 : MIN_FINDS);
+export const FORMATS = ["finds", "guess", "pricedrop", "steal", "drop"];
+export const minFor = (format) => (format === "guess" || format === "pricedrop" || format === "steal" || format === "drop" ? 3 : MIN_FINDS);
 
 // keep the sort order within each product type but alternate types, so 10 slots aren't all flannels
 function byTypeRoundRobin(list) {
@@ -209,7 +211,9 @@ export async function planFinds(topic, types, cap, format = "finds") {
   const byId = new Map(cands.map((c) => [c.id, c]));
   const list = cands.map((c) => `${c.id} | ${format === "steal" ? `[${c.category}] ` : ""}${c.style?.verdict === "in" ? "[in] " : ""}${c.title} | ${inr(c.price)}${c.wasPrice ? ` (was ${inr(c.wasPrice)}, -${c.dropPct}%)` : ""} | ${c.sizesInStock ?? "?"} sizes | used ${c.timesUsed || 0}x`).join("\n");
 
-  const hookStyle = pickVariant("hook");
+  const hookStyle = format === "drop" ? "identity" : pickVariant("hook");
+  // prices on screen vs only in the DM (curiosity drives "LINK" comments): tested on finds + drop reels
+  const priceDisplay = (format === "finds" || format === "drop") && (readStrategy().dm || {}).enabled ? process.env.FORCE_PRICE || pickVariant("price") || "shown" : "shown";
   const hashtagStyle = pickVariant("hashtags");
   const voiceover = process.env.FORCE_VOICEOVER || pickVariant("voiceover") || "off"; // FORCE_VOICEOVER: preview runs only
   let ai, problem = null;
@@ -246,7 +250,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
   if (problem) throw new Error(`couldn't plan "${topic}": ${problem}`);
 
   const items = [];
-  for (const p of ai.picks.slice(0, format === "guess" ? 4 : MAX_FINDS)) {
+  for (const p of ai.picks.slice(0, format === "guess" || format === "drop" ? 4 : MAX_FINDS)) {
     const c = byId.get(p.id);
     try {
       const image = await ensureImage(c);
@@ -278,7 +282,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
     ...(() => {
       const dm = readStrategy().dm || {};
       const kw = (dm.keyword || "LINK").toUpperCase();
-      if (dm.enabled) return { dmKeyword: kw, cta: format === "guess" ? `Guessed right? Comment ${kw} for every link` : `Comment ${kw} for every link` };
+      if (dm.enabled) return { dmKeyword: kw, cta: format === "guess" ? `Guessed right? Comment ${kw} for every link` : priceDisplay === "dm-only" ? `Comment ${kw} for prices + links` : `Comment ${kw} for every link` };
       return { cta: format === "guess" ? "How many did you guess right? 👇" : `Links in bio · ${stores.join(" & ")}` };
     })(),
     caption: ai.caption,
@@ -292,6 +296,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
     hookStyle,
     hashtagStyle,
     voiceover,
+    priceDisplay,
     mode: "board",
     fitImages: [],
     pricesCheckedAt: new Date().toISOString(),

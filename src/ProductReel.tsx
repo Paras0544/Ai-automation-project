@@ -79,7 +79,7 @@ const Hook: React.FC<{ look: Look }> = ({ look }) => {
   const a = useSpring(0);
   const b = useSpring(7);
   const hero = look.items[0];
-  const badge =
+  const badge = look.priceDisplay === "dm-only" ? `Comment ${look.dmKeyword || "LINK"} for prices 📩` :
     look.kind === "guess" ? "Guess the price 👇" : look.kind === "pricedrop" ? "Price drops · tracked daily" : look.kind === "steal" ? `Full look under ${inr(look.budget ?? 0)}` : `Each under ${inr(look.budget ?? 0)}`;
   return (
     <AbsoluteFill>
@@ -134,10 +134,12 @@ const Card: React.FC<{ look: Look; item: Item; index: number; runningTotal: numb
                 <Sticker text={inr(item.price)} scale={0.6 + 0.4 * Math.min(1.2, reveal)} />
               </div>
             </div>
+          ) : look.priceDisplay === "dm-only" ? (
+            <Sticker text="Price in DM 📩" scale={0.6 + 0.4 * reveal} />
           ) : (
             <Sticker text={inr(item.price)} scale={0.6 + 0.4 * reveal} />
           )}
-          {mrp && (!guess || frame > revealAt + 6) ? (
+          {mrp && look.priceDisplay !== "dm-only" && (!guess || frame > revealAt + 6) ? (
             <div style={{ opacity: guess ? 1 : meta, display: "flex", flexDirection: "column", gap: 8 }}>
               <span style={{ fontFamily: fonts.sans, fontSize: 44, color: "rgba(255,255,255,0.8)", textDecoration: "line-through" }}>{inr(mrp)}</span>
               <Chip bg="#fff" color={STICKER} style={{ fontSize: 34, padding: "8px 18px" }}>{look.kind === "pricedrop" ? `-${off}% vs our 30-day high` : `${off}% off`}</Chip>
@@ -160,7 +162,7 @@ const Grid: React.FC<{ look: Look }> = ({ look }) => {
   const items = look.items;
   const cols = items.length <= 4 ? 2 : 3;
   const total = items.reduce((s, i) => s + i.price, 0);
-  const title = look.kind === "steal" ? `Full look: ${inr(total)}` : look.kind === "guess" ? "The real prices" : look.kind === "pricedrop" ? "Dropped this week" : `Each under ${inr(look.budget ?? 0)}`;
+  const title = look.priceDisplay === "dm-only" ? "Which one's yours?" : look.kind === "steal" ? `Full look: ${inr(total)}` : look.kind === "guess" ? "The real prices" : look.kind === "pricedrop" ? "Dropped this week" : `Each under ${inr(look.budget ?? 0)}`;
   return (
     <AbsoluteFill style={{ background: DARK, padding: "150px 50px 120px", alignItems: "center" }}>
       <div style={{ opacity: head, transform: `scale(${0.85 + 0.15 * head})`, fontFamily: fonts.sans, fontWeight: 800, fontSize: 76, color: "#fff", textAlign: "center" }}>{title}</div>
@@ -173,7 +175,7 @@ const Grid: React.FC<{ look: Look }> = ({ look }) => {
           return (
             <div key={i} style={{ position: "relative", borderRadius: 20, overflow: "hidden", height: tall ? h * 2 + 20 : h, gridRow: tall ? "span 2" : undefined, opacity: s, transform: `scale(${0.9 + 0.1 * s})` }}>
               <Img src={staticFile(it.image)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 20%" }} />
-              <div style={{ position: "absolute", left: 12, bottom: 12, background: STICKER, color: "#fff", fontFamily: fonts.sans, fontWeight: 800, fontSize: cols === 2 ? 46 : 36, padding: "6px 16px", borderRadius: 12 }}>{inr(it.price)}</div>
+              <div style={{ position: "absolute", left: 12, bottom: 12, background: STICKER, color: "#fff", fontFamily: fonts.sans, fontWeight: 800, fontSize: cols === 2 ? 46 : 36, padding: "6px 16px", borderRadius: 12 }}>{look.priceDisplay === "dm-only" ? `#${i + 1}` : inr(it.price)}</div>
             </div>
           );
         })}

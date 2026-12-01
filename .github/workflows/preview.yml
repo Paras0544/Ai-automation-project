@@ -32,6 +32,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Background remover for "drop" poster reels (rembg; model cached)
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: u2net-isnet-general-use
+      - run: pip install --quiet "rembg[cpu]" pillow || echo "rembg unavailable: drop reels will use framed photos"
       - name: Optional ideas
         if: ${{ github.event.inputs.ideas != '' }}
         run: printf '%s\n' "${{ github.event.inputs.ideas }}" | sed 's/;;/\n/g' >> data/ideas.txt
@@ -51,7 +57,6 @@ jobs:
             b=$(basename "$v" .mp4)
             ffmpeg -loglevel error -y -i "$v" -vf "fps=1/1.6,scale=270:-1,tile=6x2" -frames:v 1 "preview/$b.sheet.jpg" || true
           done
-          rm -f preview/*.mp4
           cd preview && git init -q && git checkout -q -b preview
           git config user.name "well-priced-bot" && git config user.email "well-priced-bot@users.noreply.github.com"
           git add -A && git commit -qm "preview $(date -u +%F-%H%M)"

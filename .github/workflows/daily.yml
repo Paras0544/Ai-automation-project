@@ -31,14 +31,20 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Background remover for "drop" poster reels (rembg; model cached)
+        uses: actions/cache@v4
+        with:
+          path: ~/.u2net
+          key: u2net-isnet-general-use
+      - run: pip install --quiet "rembg[cpu]" pillow || echo "rembg unavailable: drop reels will use framed photos"
       - name: Check the Gemini key is set
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then echo "::error::Add GEMINI_API_KEY under Settings → Secrets and variables → Actions"; exit 1; fi
       - name: Plan and render new reels
         run: |
-          # make as many reels as get posted: 2/day, 3/day once the 14:17 slot opens (2026-12-12)
+          # make as many reels as get posted: 2/day (capped: hits beat volume, see data/principles.md)
           n="${{ github.event.inputs.reels || vars.REELS_PER_DAY }}"
-          if [ -z "$n" ]; then n=2; [ "$(date -u +%F)" \> "2026-12-11" ] && n=3; fi
+          if [ -z "$n" ]; then n=2; fi
           node scripts/auto.mjs "$n"
         env:
           CATALOG_ONLY: "1"

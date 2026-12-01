@@ -73,6 +73,7 @@ export async function importShopify({ log = console.log } = {}) {
   const cache = readCache();
   const seen = new Set();
   let added = 0, updated = 0;
+  const failed = new Set(); // "domain|type" feeds that couldn't be read this run: keep their products as they were
   const aff = affiliateConfig();
   for (const src of shopify) {
     // only stores whose links pay AND whose campaign allows social media (everything imported can end up in a reel)
@@ -90,7 +91,7 @@ export async function importShopify({ log = console.log } = {}) {
           await sleep(500);
         }
       } catch (e) {
-        if (!list.length) { log(`  ${src.store}/${handle}: couldn't read (${e.message})`); continue; }
+        if (!list.length) { log(`  ${src.store}/${handle}: couldn't read (${e.message})`); failed.add(`${src.domain}|${type}`); continue; }
       }
       let kept = 0;
       const maxPrice = src.maxPriceByType?.[type] || src.maxPrice || 99999; // pricier categories (loafers, knits) can get their own cap
@@ -134,7 +135,13 @@ export async function importShopify({ log = console.log } = {}) {
     }
   }
   // products that dropped out of every feed (sold out / delisted / now too pricey) stop being used
-  for (const c of Object.values(cache)) if (c.source === "shopify" && !seen.has(c.id)) c.inStock = false;
+  // (a feed that failed to load this run says nothing about stock, so its products are left alone)
+  for (const c of Object.values(cache)) {
+    if (c.source !== "shopify" || seen.has(c.id)) continue;
+    const domain = (c.url || "").match(/https:\/\/([^/]+)/)?.[1];
+    if (failed.has(`${domain}|${c.type}`)) continue;
+    c.inStock = false;
+  }
   writeCache(cache);
   return { added, updated, live: seen.size };
 }
