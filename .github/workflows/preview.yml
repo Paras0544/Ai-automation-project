@@ -37,7 +37,7 @@ jobs:
         with:
           path: ~/.u2net
           key: u2net-isnet-general-use
-      - run: pip install --quiet "rembg[cpu]" pillow || echo "rembg unavailable: drop reels will use framed photos"
+      - run: pip install --quiet "rembg[cpu]" pillow || echo "rembg unavailable, drop reels will use framed photos"
       - name: Optional ideas
         if: ${{ github.event.inputs.ideas != '' }}
         run: printf '%s\n' "${{ github.event.inputs.ideas }}" | sed 's/;;/\n/g' >> data/ideas.txt
