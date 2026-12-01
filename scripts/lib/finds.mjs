@@ -9,7 +9,7 @@ import { paths, slugify } from "./env.mjs";
 import { readCache, markUsed, readHistory } from "./catalog.mjs";
 import { rulesForPrompt } from "./learning.mjs";
 import { ensureImage, shortName } from "./shopify.mjs";
-import { pickVariant, readStrategy } from "./strategy.mjs";
+import { pickVariant, readStrategy, readInsights } from "./strategy.mjs";
 
 const HOOK_STYLE = {
   question: "Write the hook as a direct question to the viewer.",
@@ -105,7 +105,11 @@ const FORMAT_BRIEF = {
 
 function prompt(topic, cap, list, problem, format = "finds", hook = null) {
   return `You run "Well Priced" (@wellpriced.fit), an honest Indian menswear page for guys aged 18-28 on a budget. Promise: looks expensive, costs little.
-${FORMAT_BRIEF[format](topic, cap)}${hook && HOOK_STYLE[hook] ? `\nHook style: ${HOOK_STYLE[hook]}` : ""}
+${FORMAT_BRIEF[format](topic, cap)}${hook && HOOK_STYLE[hook] ? `\nHook style: ${HOOK_STYLE[hook]}` : ""}${(() => {
+    const ins = readInsights();
+    if (!ins.updated) return "";
+    return `\nWhat is winning on top Indian menswear pages right now (research ${ins.updated}, ${ins.sources?.join(", ")}): vibes ${(ins.vibes || []).join(", ")}; colours ${(ins.colours || []).join(", ")}. ${(ins.plannerNotes || []).join(" ")} Prefer picks that fit this.`;
+  })()}
 
 ${format === "steal" ? "Pick EXACTLY 3 products — one [top], one [bottom], one [footwear] —" : format === "guess" || format === "drop" ? "Pick 3 or 4 products" : `Pick ${MIN_FINDS} to ${MAX_FINDS} products`} ONLY from this list (id | name | price | sizes in stock | times used before):
 ${list}

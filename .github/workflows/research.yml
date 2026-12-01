@@ -1,0 +1,34 @@
+# Weekly competitor research: what is winning on top menswear pages (official Business Discovery API),
+# analysed by Gemini, written to data/research/insights.json, which the planner uses.
+name: Competitor research
+on:
+  schedule:
+    - cron: "23 2 * * 6"   # Saturdays ~07:53 IST, before the Sunday review
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-reels
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID || '17841461989685675' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: node scripts/research.mjs
+      - name: Save
+        run: |
+          git config user.name "well-priced-bot" && git config user.email "well-priced-bot@users.noreply.github.com"
+          git add data/research && git commit -m "research: competitor insights $(date -u +%F)" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

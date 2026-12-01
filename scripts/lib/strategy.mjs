@@ -118,7 +118,7 @@ export function nextIdeas(count = 1) {
         if (avoid.has(type) || ideas.some((i) => i.type === type)) continue;
         const n = candidatesFor(format, type, cap).length;
         if (n < minFor(format) + 1) continue; // need a little choice, not just the minimum
-        const boost = st.typeBoost?.[type] ?? 1;
+        const boost = (st.typeBoost?.[type] ?? 1) * (readInsights().typeBoost?.[type] ?? 1); // season x what's winning on top pages
         const explore = Math.random() < (st.explore ?? 0.3);
         const tScore = explore ? Math.random() : sample(arms.types[type]);
         options.push({ format, type, cap, score: fScore * fw * tScore * boost });
@@ -130,4 +130,13 @@ export function nextIdeas(count = 1) {
     ideas.push({ ...best, line: `${topic} | ${best.type} | ${best.cap} | ${best.format}` });
   }
   return ideas.map((i) => i.line);
+}
+
+// what's winning on top menswear pages (scripts/research.mjs, weekly); {} until the first run
+let insightsCache;
+export function readInsights() {
+  if (insightsCache) return insightsCache;
+  try { insightsCache = JSON.parse(fs.readFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), "../../data/research/insights.json"), "utf8")); }
+  catch { insightsCache = {}; }
+  return insightsCache;
 }
