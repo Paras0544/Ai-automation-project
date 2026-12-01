@@ -62,3 +62,10 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Faceless pages that work: fixed formats, 1-2 reels/day, weekly iteration, carousels for saves, money tied to transactions (affiliate) instead of shoutouts. Wishlink Engage (comment-to-DM) is the market standard: we already run our own.
 - Watchlist + @kinshukwearss (Wishlink menswear lookbook page).
 - Meta insights: Planoly's docs confirm analytics need the Instagram account linked to a **Facebook Page** (Instagram API with Facebook Login). Partner share into the app's portfolio failed a 3rd time ("try again later"), so the Page route is the real unblock.
+
+## 2026-12-01 13:22 — Meta: real blocker found
+- Instagram itself put @wellpriced.fit on a temporary action restriction ("You're temporarily restricted from taking this action to protect your profile"). This is the same cause behind every "Unable to add a partner – try again later" today.
+- The portfolio 2153849711936807 is Instagram-only (made via Instagram login), so it has no ad account and can't add partners or Pages. Not a ban.
+- Done: Facebook Page "Well Priced" (id 61597151158162, Apparel & clothing, site wellpriced.pages.dev) created under Dec Rice; Dec Rice + wellpriced.fit + the Page are in one Accounts Centre.
+- Left: Instagram → Edit profile → Page → Connect existing → Well Priced. Retry ONCE on 3 Dec (scheduled follow-up), not before; each retry can extend the restriction. Then use the Facebook-login token route on app 1197609799595445.
+- Until then the stats come from the cloud web fallback + Sunday review; posting and the DM bot are unaffected.
