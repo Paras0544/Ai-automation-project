@@ -16,6 +16,7 @@ const HOOK_STYLE = {
   "bold-claim": "Write the hook as a bold, confident claim (true, no exaggeration).",
   pov: 'Write the hook as a "POV:" line the viewer relates to.',
   number: "Start the hook with the number of picks or the price cap.",
+  banter: 'Write the hook as a short relationship/banter line a guy would send to friends (e.g. "She: you have zero knowledge about fashion" — then these pieces fix it). Playful, never insulting, no price in the hook.',
   identity: 'Write the hook as an upgrade/identity promise a guy would send to a friend ("Jackets every man should have", "4 shirts that instantly upgrade your wardrobe"). No price in the hook.',
 };
 

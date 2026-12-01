@@ -49,3 +49,8 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Live from today: format "drop" (weight 1.3), prices-in-DM experiment (experiments.price), identity hooks, ramp capped at 2/day.
 - Known gap: when a cut-out is rejected (broken pose), that piece shows its original photo, which can look out of place (dark studio shot among cream cut-outs). Next improvement: try the product's other Shopify images (/products/<handle>.js images[1..]) until one cuts out cleanly.
 - Watch in metrics: drop vs finds/guess, and price "dm-only" vs "shown" on comments, sends and DM clicks. Don't conclude before ~5 reels each.
+
+## 2026-12-01 Trend scout (manual, browser) — for the Sunday review
+- BUILD NEXT: "versus" format (two outfits side by side, "His Move / Counter", "Her Ex vs You"): @budgetfitzz gets 1.8M-2.3M views on these vs 106-223K on poster reels. Spec in data/research/insights.json formatIdeas[0]. Use cut-outs (scripts/cutout.py), both looks from the steal candidates, end on "which one? comment 1 or 2" + LINK CTA.
+- Banter hook style added (weight 1.5). Watch it.
+- Business Discovery API is blocked by the same Meta permission issue as insights; research runs via the browser scout until then.
