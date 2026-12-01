@@ -28,7 +28,7 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Keep Amazon Associates alive: 3 sales within 180 days of 28 Nov 2026.
 
 ## Desire and visuals (Paras, 28 Nov 2026)
-- Clean and classy isn't enough: every reel and page must make people think "that looks good, I want it". Lead with the product photo, big and full-screen, from the very first frame; never open on a text-only screen.
+- Clean and classy isn't enough: every reel and page must make people think "that looks good, I want it". Lead with the product from the very first frame; never open on a text-only screen. Two accepted openings: a full-screen product photo (finds / guess / steal / price-drop reels), or the "drop" poster (title + 3 large product cut-outs on cream, all visible from frame 0).
 - Show why it's a deal: big price sticker, the store's own MRP struck through with the % off, real "only N sizes left" when stock is low (only from live data).
 - Every reel gets a deliberate thumbnail (the grid frame with all products and prices), never Instagram's random frame.
 - The website must be visual too: the latest reel playing, photo tiles with prices that go straight to the store in one tap; no text-only lists.
