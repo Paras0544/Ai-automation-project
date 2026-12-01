@@ -15,7 +15,11 @@ const RED = colors.accent; // terracotta
 const INK = colors.ink;
 
 export const dropTiming = { poster: 2.6, per: 1.8, end: 3.2 };
-export const dropDurationInFrames = (look: Look) => Math.round((dropTiming.poster + dropTiming.per * look.items.length + dropTiming.end) * 30);
+export const dropScenes = (look: Look) => {
+  const base = [dropTiming.poster, ...look.items.map(() => dropTiming.per), dropTiming.end];
+  return look.sceneSeconds && look.sceneSeconds.length === base.length ? base.map((b, i) => Math.max(b, look.sceneSeconds![i])) : base;
+};
+export const dropDurationInFrames = (look: Look) => Math.round(dropScenes(look).reduce((a, b) => a + b, 0) * 30);
 
 const PLURAL: Record<string, string> = { "oversized-tee": "Oversized Tees", "overshirt-linen": "Linen Shirts", "co-ord": "Co-ord Sets", flannel: "Flannels", oxford: "Oxford Shirts", polo: "Polos", jeans: "Jeans", cargo: "Cargos", trousers: "Trousers", sneakers: "Sneakers", loafers: "Loafers", jacket: "Jackets", hoodie: "Hoodies", sweatshirt: "Sweatshirts", sweater: "Sweaters", shacket: "Shackets" };
 const clean = (name: string) => name.replace(/^(men'?s?|mens)\s+/i, "");
@@ -60,10 +64,10 @@ const Poster: React.FC<{ look: Look }> = ({ look }) => {
   );
 };
 
-const One: React.FC<{ look: Look; item: Item; n: number }> = ({ look, item, n }) => {
+const One: React.FC<{ look: Look; item: Item; n: number; secs?: number }> = ({ look, item, n, secs = dropTiming.per }) => {
   const f = useCurrentFrame();
   const s = useIn(0);
-  const zoom = interpolate(f, [0, dropTiming.per * 30], [1, 1.04]);
+  const zoom = interpolate(f, [0, secs * 30], [1, 1.04]);
   return (
     <AbsoluteFill style={{ background: CREAM, alignItems: "center" }}>
       <div style={{ position: "absolute", top: 70, left: 70, fontFamily: POSTER, fontSize: 150, color: RED, lineHeight: 1 }}>{String(n).padStart(2, "0")}</div>
@@ -109,16 +113,23 @@ const End: React.FC<{ look: Look }> = ({ look }) => {
 };
 
 export const DropReel: React.FC<Look> = (look) => {
-  const P = Math.round(dropTiming.poster * 30);
-  const per = Math.round(dropTiming.per * 30);
+  const f = (sec: number) => Math.round(sec * 30);
+  const sc = dropScenes(look);
+  const starts = sc.map((_, i) => sc.slice(0, i).reduce((a, b) => a + b, 0));
+  const last = sc.length - 1;
   return (
     <AbsoluteFill style={{ background: CREAM }}>
-      <Sequence durationInFrames={P}><Poster look={look} /></Sequence>
+      <Sequence durationInFrames={f(sc[0])}><Poster look={look} /></Sequence>
       {look.items.map((it, i) => (
-        <Sequence key={i} from={P + i * per} durationInFrames={per}><One look={look} item={it} n={i + 1} /></Sequence>
+        <Sequence key={i} from={f(starts[i + 1])} durationInFrames={f(sc[i + 1])}><One look={look} item={it} n={i + 1} secs={sc[i + 1]} /></Sequence>
       ))}
-      <Sequence from={P + look.items.length * per}><End look={look} /></Sequence>
-      {look.music ? <Audio src={staticFile(look.music)} volume={0.55} loop /> : null}
+      <Sequence from={f(starts[last])}><End look={look} /></Sequence>
+      {look.music ? <Audio src={staticFile(look.music)} volume={look.vo?.length ? 0.14 : 0.55} loop /> : null}
+      {(look.vo || []).map((v, i) => (
+        <Sequence key={`vo${i}`} from={f(v.from)} durationInFrames={Math.max(1, f(v.seconds + 0.2))}>
+          <Audio src={staticFile(v.src)} volume={1} />
+        </Sequence>
+      ))}
     </AbsoluteFill>
   );
 };

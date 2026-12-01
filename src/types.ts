@@ -34,7 +34,8 @@ export type Look = {
   caption?: string; // goes into out/<id>.caption.txt
   hashtags?: string[];
   fitPrompt?: string; // prompt for your try-on / image tool
-  priceDisplay?: "shown" | "dm-only"; // dm-only: no prices on screen, revealed in the DM after a LINK comment
+  priceDisplay?: "shown" | "dm-only";
+  sceneSeconds?: number[]; // with a voiceover: length of each scene (hook, each item, end), stretched to fit its line // dm-only: no prices on screen, revealed in the DM after a LINK comment
   dmKeyword?: string;
   type?: string;
 };

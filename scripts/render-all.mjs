@@ -82,6 +82,7 @@ for (const file of files) {
   } catch (e) {
     console.log(`  voiceover skipped, reel logged as voiceover off (${e.message.split("\n")[0]})`);
     look.vo = undefined;
+    look.sceneSeconds = undefined;
     look.voiceover = "off";
     look.voiceoverError = e.message.split("\n")[0].slice(0, 200);
   }

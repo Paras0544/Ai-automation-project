@@ -81,9 +81,9 @@
     },
     "voiceover": {
       "off": 1,
-      "on": 0
+      "on": 3
     },
-    "_voiceover_note": "'on' stays 0 until a free text-to-speech step is built and tested; the weekly review may build it (Gemini TTS) and then give it weight 0.5.",
+    "_voiceover_note": "Hindi/Hinglish voiceover (Gemini TTS, free): Paras pointed out the top menswear pages win with Hindi voiceovers (1 Dec 2026). Tilted 3:1 towards 'on'; the loop moves it by results. Scenes stretch to fit each line.",
     "price": {
       "shown": 1,
       "dm-only": 1
@@ -96,5 +96,7 @@
     "enabled": true,
     "keyword": "LINK",
     "_note": "Comment-to-DM (scripts/dm.mjs, hourly). Turn enabled on only after a real comment from a non-admin account got the DM; then reels and captions say 'Comment LINK'."
-  }
+  },
+  "voiceoverLang": "hi",
+  "voice": "Puck"
 }

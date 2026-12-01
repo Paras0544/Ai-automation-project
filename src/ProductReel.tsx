@@ -20,11 +20,14 @@ export const productTiming = {
   grid: 3.4,
 };
 
-export const productDurationInFrames = (look: Look) => {
+// scene lengths in seconds: hook, each item, grid (a voiceover can stretch them to fit its lines)
+export const productScenes = (look: Look) => {
   const t = productTiming;
   const per = look.kind === "guess" ? t.perGuess : look.kind === "steal" ? t.perSteal : t.per;
-  return Math.round((t.hook + look.items.length * per + t.grid) * timing.fps);
+  const base = [t.hook, ...look.items.map(() => per), t.grid];
+  return look.sceneSeconds && look.sceneSeconds.length === base.length ? base.map((b, i) => Math.max(b, look.sceneSeconds![i])) : base;
 };
+export const productDurationInFrames = (look: Look) => Math.round(productScenes(look).reduce((a, b) => a + b, 0) * timing.fps);
 
 const useSpring = (delay = 0, damping = 14) => {
   const frame = useCurrentFrame();
@@ -204,26 +207,25 @@ const Music: React.FC<{ src: string; duck?: boolean }> = ({ src, duck }) => {
 
 export const ProductReel: React.FC<Look> = (look) => {
   const f = (sec: number) => Math.round(sec * timing.fps);
-  const t = productTiming;
-  const per = look.kind === "guess" ? t.perGuess : look.kind === "steal" ? t.perSteal : t.per;
-  let at = t.hook;
+  const sc = productScenes(look);
+  let at = sc[0];
   let running = 0;
   return (
     <AbsoluteFill style={{ background: DARK }}>
-      <Sequence from={0} durationInFrames={f(t.hook)}>
+      <Sequence from={0} durationInFrames={f(sc[0])}>
         <Hook look={look} />
       </Sequence>
       {look.items.map((item, i) => {
         running += item.price;
         const from = f(at);
-        at += per;
+        at += sc[i + 1];
         return (
-          <Sequence key={i} from={from} durationInFrames={f(per)}>
+          <Sequence key={i} from={from} durationInFrames={f(sc[i + 1])}>
             <Card look={look} item={item} index={i} runningTotal={running} />
           </Sequence>
         );
       })}
-      <Sequence from={f(at)} durationInFrames={f(t.grid)}>
+      <Sequence from={f(at)} durationInFrames={f(sc[sc.length - 1])}>
         <Grid look={look} />
       </Sequence>
       {look.music ? <Music src={look.music} duck={!!look.vo?.length} /> : null}

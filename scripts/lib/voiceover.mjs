@@ -6,7 +6,8 @@
 // so the A/B numbers stay honest.
 import fs from "node:fs";
 import path from "node:path";
-import { speak } from "./gemini.mjs";
+import { speak, generateJson } from "./gemini.mjs";
+import { readStrategy } from "./strategy.mjs";
 
 // copy of productTiming in src/ProductReel.tsx (keep in sync)
 export const PRODUCT_TIMING = { hook: 1.7, per: 1.9, perGuess: 2.7, perSteal: 2.0, grid: 3.4 };
@@ -37,6 +38,26 @@ export function voiceLines(look) {
   );
   const end = look.dmKeyword ? `Comment ${look.dmKeyword} for every link.` : look.kind === "guess" ? "How many did you get right?" : "Links in bio.";
   return [sayHook(look.hook), ...items, end];
+}
+
+// Hinglish lines (Hindi in Devanagari so TTS pronounces it right, fashion words in English), one per scene.
+// Facts only from the reel's own data; no price spoken when the reel hides prices.
+export async function hindiLines(look) {
+  const hide = look.priceDisplay === "dm-only";
+  const kw = look.dmKeyword || "LINK";
+  const items = look.items.map((it, i) => `${i + 1}. ${short(it.name, 6)} | ₹${it.price}${it.mrp ? ` (MRP ₹${it.mrp})` : ""}`).join("\n");
+  const r = await generateJson(`You voice Indian menswear reels for "Well Priced" (guys 18-28). Write the voiceover in natural spoken Hinglish, like a confident Delhi creator talking to a friend: Hindi words in Devanagari, fashion/English words in English letters (jacket, oversized, look, premium). Short and punchy.
+Reel type: ${look.kind}. Hook on screen: "${look.hook}".
+Products:
+${items}
+Write exactly ${look.items.length + 2} lines:
+- line 1: the hook, max 12 words, makes him want to watch (no clickbait lies).
+- one line per product, max 10 words, in order${look.kind === "guess" ? ', ask him to guess the price (do NOT say the price)' : hide ? ", say why it looks good; do NOT mention any price (prices are sent in DM)" : ", say the price in Hindi words (e.g. ₹1,299 = बारह सौ निन्यानवे)"}.
+- last line: max 10 words, tell him to comment ${kw}${hide ? " for prices and links" : " for the links"}.
+Only use facts given (name, colour, price). No brand claims, no fake discounts.`, { type: "object", properties: { lines: { type: "array", items: { type: "string" } } }, required: ["lines"] }, { temperature: 0.8 });
+  const lines = (r.lines || []).map((l) => String(l).replace(/[*_#"]/g, "").trim()).filter(Boolean);
+  if (lines.length !== look.items.length + 2) throw new Error(`Hindi script had ${lines.length} lines, needed ${look.items.length + 2}`);
+  return lines;
 }
 
 // scene start times in seconds (must match src/ProductReel.tsx productTiming)
@@ -86,34 +107,41 @@ function wavHeader(pcm, rate) {
   return Buffer.concat([h, pcm]);
 }
 
-// Writes public/vo/<id>-<k>.wav and returns [{ src, from }] (seconds), or null on failure.
+// Writes public/vo/<id>-<k>.wav, sets look.sceneSeconds (each scene lasts at least as long as its line)
+// and returns [{ src, from, seconds, text }], or null on failure.
+export const DROP_TIMING = { poster: 2.6, per: 1.8, end: 3.2 }; // copy of dropTiming in src/DropReel.tsx
 export async function buildVoiceover(look, publicDir) {
   const t = PRODUCT_TIMING;
   const per = look.kind === "guess" ? t.perGuess : look.kind === "steal" ? t.perSteal : t.per;
-  const totalSeconds = t.hook + look.items.length * per + t.grid;
-  const lines = voiceLines(look);
+  const base = look.kind === "drop"
+    ? [DROP_TIMING.poster, ...look.items.map(() => DROP_TIMING.per), DROP_TIMING.end]
+    : [t.hook, ...look.items.map(() => per), t.grid];
+  const lang = process.env.VO_LANG || readStrategy().voiceoverLang || "hi";
+  let lines = lang === "hi" && process.env.MOCK_AI !== "1" ? await hindiLines(look).catch((e) => { console.log(`  Hindi script failed (${e.message}), using English`); return null; }) : null;
+  const usedLang = lines ? lang : "en";
+  if (!lines) lines = voiceLines(look);
   let clips;
   if (process.env.MOCK_AI === "1") clips = mockClips(lines);
   else {
-    const a = await speak(lines.join("\n\n"), { voice: process.env.WP_VOICE || "Puck" });
+    const a = await speak(lines.join("\n\n"), { voice: process.env.WP_VOICE || readStrategy().voice || "Puck" });
     clips = splitAtLongestPauses(a.pcm, a.rate, lines);
   }
-  // sanity: every line must have plausible length (~0.2-0.7 s per word), else don't use a garbled voiceover
-  const bad = clips.find((c) => { const w = c.text.split(/\s+/).length; return c.seconds < 0.15 * w || c.seconds > 0.9 * w + 0.8; });
+  // sanity: every line must have a plausible length, else don't use a garbled voiceover
+  const bad = clips.find((c) => { const w = c.text.split(/\s+/).length; return c.seconds < 0.12 * w || c.seconds > 1.0 * w + 1.0; });
   if (bad) throw new Error(`voice split looks wrong ("${bad.text}" got ${bad.seconds.toFixed(2)} s)`);
-  const starts = sceneStarts(look, t);
+  // scenes stretch to fit their line (plus a breath); the line starts 0.1 s into its scene
+  const secs = base.map((b, k) => Number(Math.max(b, (clips[k]?.seconds || 0) + 0.35).toFixed(2)));
   const dir = path.join(publicDir, "vo");
   fs.mkdirSync(dir, { recursive: true });
   const out = [];
-  let free = 0.15;
+  let at = 0;
   clips.forEach((c, k) => {
-    const from = Math.max(starts[k] + (k ? 0.15 : 0.1), free);
-    if (from + c.seconds > totalSeconds - 0.2) return; // no room left: skip the line rather than cut it mid-word
     const name = `vo/${look.id}-${k}.wav`;
     fs.writeFileSync(path.join(publicDir, name), c.wav);
-    out.push({ src: name, from: Number(from.toFixed(2)), seconds: Number(c.seconds.toFixed(2)), text: c.text });
-    free = from + c.seconds + 0.1;
+    out.push({ src: name, from: Number((at + 0.1).toFixed(2)), seconds: Number(c.seconds.toFixed(2)), text: c.text });
+    at += secs[k];
   });
-  return out.length >= 2 ? out : null;
+  look.sceneSeconds = secs;
+  look.voiceoverLang = usedLang;
+  return out;
 }
-

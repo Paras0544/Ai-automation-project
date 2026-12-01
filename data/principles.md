@@ -49,6 +49,7 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - One category per reel, shown as a recognisable poster (our "drop" format: cream background, terracotta poster title, cut-out photos). Same template every time so the page is recognisable.
 - Curiosity drives comments: their reel had 31.9K "Link" comments with no prices on screen. We test prices on screen vs "price in DM" (experiments.price); the learning loop keeps whichever earns more comments, sends and clicks.
 - Hooks people send to a friend ("every man should have", "instantly upgrade your wardrobe") earn sends, the strongest reach signal.
+- Voice: top Indian menswear pages use a Hindi/Hinglish voiceover (Paras, 1 Dec 2026). Our reels use a Hinglish Gemini voice (Hindi in Devanagari for pronunciation, fashion words in English), scenes stretched to fit the line; never a price spoken when prices are hidden.
 - Fewer, better posts: capped at 2 reels/day. A hit matters more than volume.
 - The profile should work as a shop: category Story Highlights (Tees, Shirts, Pants, Jackets, Shoes) and a bio that sells an identity, not just "budget". (Highlights need Paras in the app.)
 
