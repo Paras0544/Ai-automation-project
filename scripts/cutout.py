@@ -11,6 +11,19 @@ for src, dst in zip(args[::2], args[1::2]):
     try:
         img = Image.open(src).convert("RGB")
         out = remove(img, session=session, post_process_mask=True)
+        # broken cut-outs (complex poses, props) come out in pieces: keep the photo instead
+        import numpy as np
+        from scipy import ndimage
+        mask = np.array(out.getchannel("A")) > 128
+        labels, n = ndimage.label(mask)
+        if n > 1:
+            sizes = sorted(ndimage.sum(mask, labels, range(1, n + 1)), reverse=True)
+            if sizes[1] > 0.02 * sizes[0]:
+                print(f"cutout rejected {src}: {n} separate pieces")
+                continue
+        if mask.mean() < 0.08:
+            print(f"cutout rejected {src}: too little left")
+            continue
         box = out.getchannel("A").point(lambda a: 255 if a > 24 else 0).getbbox()
         if box:
             pad = 12

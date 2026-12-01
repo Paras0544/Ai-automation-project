@@ -18,6 +18,7 @@ export const dropTiming = { poster: 2.6, per: 1.8, end: 3.2 };
 export const dropDurationInFrames = (look: Look) => Math.round((dropTiming.poster + dropTiming.per * look.items.length + dropTiming.end) * 30);
 
 const PLURAL: Record<string, string> = { "oversized-tee": "Oversized Tees", "overshirt-linen": "Linen Shirts", "co-ord": "Co-ord Sets", flannel: "Flannels", oxford: "Oxford Shirts", polo: "Polos", jeans: "Jeans", cargo: "Cargos", trousers: "Trousers", sneakers: "Sneakers", loafers: "Loafers", jacket: "Jackets", hoodie: "Hoodies", sweatshirt: "Sweatshirts", sweater: "Sweaters", shacket: "Shackets" };
+const clean = (name: string) => name.replace(/^(men'?s?|mens)\s+/i, "");
 const titleFor = (look: Look) => (look.type && PLURAL[look.type]) || (look.type ? `${look.type[0].toUpperCase()}${look.type.slice(1)}s` : look.hook);
 
 const useIn = (delay = 0) => {
@@ -65,11 +66,11 @@ const One: React.FC<{ look: Look; item: Item; n: number }> = ({ look, item, n })
   const zoom = interpolate(f, [0, dropTiming.per * 30], [1, 1.04]);
   return (
     <AbsoluteFill style={{ background: CREAM, alignItems: "center" }}>
-      <div style={{ position: "absolute", top: 80, left: 60, fontFamily: POSTER, fontSize: 260, color: RED, opacity: 0.14, lineHeight: 1 }}>{String(n).padStart(2, "0")}</div>
-      <div style={{ marginTop: 200, transform: `scale(${zoom})` }}>
-        <Piece item={item} w={900} h={1150} />
+      <div style={{ position: "absolute", top: 70, left: 70, fontFamily: POSTER, fontSize: 150, color: RED, lineHeight: 1 }}>{String(n).padStart(2, "0")}</div>
+      <div style={{ marginTop: 260, transform: `scale(${zoom})` }}>
+        <Piece item={item} w={900} h={1100} />
       </div>
-      <div style={{ marginTop: 40, fontFamily: POSTER, fontSize: item.name.length > 22 ? 68 : 84, color: INK, textTransform: "uppercase", textAlign: "center", padding: "0 60px", lineHeight: 1.05, opacity: s, transform: `translateY(${(1 - s) * 30}px)` }}>{item.name}</div>
+      <div style={{ marginTop: 40, fontFamily: POSTER, fontSize: clean(item.name).length > 22 ? 68 : 84, color: INK, textTransform: "uppercase", textAlign: "center", padding: "0 60px", lineHeight: 1.05, opacity: s, transform: `translateY(${(1 - s) * 30}px)` }}>{clean(item.name)}</div>
       <div style={{ marginTop: 22, opacity: useIn(5) }}>
         <div style={{ background: RED, color: "#fff", fontFamily: fonts.sans, fontWeight: 800, fontSize: 46, padding: "12px 30px", borderRadius: 999 }}>
           {look.priceDisplay === "dm-only" ? "Price in DM 📩" : inr(item.price)}
