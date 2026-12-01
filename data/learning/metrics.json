@@ -58,6 +58,14 @@
         "comments": 2,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-01T22:10:06.872Z",
+        "ageH": 81,
+        "likes": 1,
+        "comments": 2,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
       }
     ],
     "format": "guess",
@@ -68,7 +76,8 @@
     "music": "audio_411cd6c8ff.mp3",
     "hook": "pov",
     "hashtags": "niche-3",
-    "voiceover": "off"
+    "voiceover": "off",
+    "price": "shown"
   },
   "trousers-under-1-299": {
     "mediaId": "17914934457665607",
@@ -113,6 +122,14 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-01T22:10:07.941Z",
+        "ageH": 65,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
       }
     ],
     "format": "finds",
@@ -123,7 +140,8 @@
     "music": "audio_f164ee3ae5.mp3",
     "hook": "question",
     "hashtags": "mixed-5",
-    "voiceover": "off"
+    "voiceover": "off",
+    "price": "shown"
   },
   "steal-the-look-winter-layers-under-4-999": {
     "mediaId": "18135888844763598",
@@ -152,6 +170,14 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-01T22:10:08.993Z",
+        "ageH": 42,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
       }
     ],
     "format": "steal",
@@ -162,7 +188,8 @@
     "music": "audio_4a9b44e9d2.mp3",
     "hook": "question",
     "hashtags": "none",
-    "voiceover": "off"
+    "voiceover": "off",
+    "price": "shown"
   },
   "steal-the-look-old-money-under-4-999": {
     "mediaId": "18091535843297886",
@@ -171,6 +198,14 @@
       {
         "at": "2026-12-01T03:53:47.802Z",
         "ageH": 0,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-01T22:10:10.032Z",
+        "ageH": 18,
         "likes": 0,
         "comments": 0,
         "_limited": true,
@@ -185,6 +220,31 @@
     "music": "audio_6e481a0b9e.mp3",
     "hook": "question",
     "hashtags": "none",
-    "voiceover": "off"
+    "voiceover": "off",
+    "price": "shown"
+  },
+  "sweaters-under-2-999": {
+    "mediaId": "18114184649268856",
+    "postedAt": "2026-12-01T22:10:01.721Z",
+    "snapshots": [
+      {
+        "at": "2026-12-01T22:10:11.152Z",
+        "ageH": 0,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
+      }
+    ],
+    "format": "finds",
+    "type": "sweater",
+    "hookText": "Looking for sweaters under ₹2,999?",
+    "cap": 2999,
+    "items": 4,
+    "music": "audio_66bec2a500.mp3",
+    "hook": "question",
+    "hashtags": "niche-3",
+    "voiceover": "off",
+    "price": "shown"
   }
 }

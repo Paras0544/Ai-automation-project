@@ -1,24 +1,196 @@
 {
   "guess-the-price-polos": {
     "comments": [],
-    "checkedAt": "2026-12-01T03:53:40.865Z",
+    "checkedAt": "2026-12-01T22:10:05.430Z",
     "source": "weekly review manual spot-check of live product pages",
-    "changes": []
+    "changes": [
+      {
+        "name": "Off White Textured Regular Fit Polo",
+        "was": 999,
+        "now": 1424
+      },
+      {
+        "name": "Green Knitted Regular Fit Polo",
+        "was": 999,
+        "now": 1819
+      },
+      {
+        "name": "White Textured Knit Polo",
+        "was": 999,
+        "now": 1359
+      },
+      {
+        "name": "Textured Olive Zip Polo",
+        "was": 999,
+        "now": 1424
+      }
+    ],
+    "history": [
+      {
+        "at": "2026-12-01T22:10:05.430Z",
+        "key": "[[\"Off White Textured Regular Fit Polo\",1424],[\"Green Knitted Regular Fit Polo\",1819],[\"White Textured Knit Polo\",1359],[\"Textured Olive Zip Polo\",1424]]",
+        "changes": [
+          {
+            "name": "Off White Textured Regular Fit Polo",
+            "was": 999,
+            "now": 1424
+          },
+          {
+            "name": "Green Knitted Regular Fit Polo",
+            "was": 999,
+            "now": 1819
+          },
+          {
+            "name": "White Textured Knit Polo",
+            "was": 999,
+            "now": 1359
+          },
+          {
+            "name": "Textured Olive Zip Polo",
+            "was": 999,
+            "now": 1424
+          }
+        ]
+      }
+    ]
   },
   "trousers-under-1-299": {
     "comments": [],
-    "checkedAt": "2026-12-01T03:53:41.344Z",
+    "checkedAt": "2026-12-01T22:10:05.867Z",
     "source": "weekly review manual spot-check of live product pages",
-    "changes": []
+    "changes": [
+      {
+        "name": "Olive Solid Loose Fit Trouser",
+        "was": 1299,
+        "now": 1689
+      },
+      {
+        "name": "Navy Textured Stripe Casual Trousers",
+        "was": 1299,
+        "now": 1494
+      },
+      {
+        "name": "Brown Solid Relax Fit Trousers",
+        "was": 1299,
+        "now": 1689
+      },
+      {
+        "name": "Black Textured Relax Fit Trousers",
+        "was": 1299,
+        "now": 1689
+      }
+    ],
+    "history": [
+      {
+        "at": "2026-12-01T22:10:05.867Z",
+        "key": "[[\"Olive Solid Loose Fit Trouser\",1689],[\"Navy Textured Stripe Casual Trousers\",1494],[\"Brown Solid Relax Fit Trousers\",1689],[\"Black Textured Relax Fit Trousers\",1689]]",
+        "changes": [
+          {
+            "name": "Olive Solid Loose Fit Trouser",
+            "was": 1299,
+            "now": 1689
+          },
+          {
+            "name": "Navy Textured Stripe Casual Trousers",
+            "was": 1299,
+            "now": 1494
+          },
+          {
+            "name": "Brown Solid Relax Fit Trousers",
+            "was": 1299,
+            "now": 1689
+          },
+          {
+            "name": "Black Textured Relax Fit Trousers",
+            "was": 1299,
+            "now": 1689
+          }
+        ]
+      }
+    ]
   },
   "steal-the-look-winter-layers-under-4-999": {
     "comments": [],
-    "checkedAt": "2026-12-01T03:53:41.708Z",
-    "changes": []
+    "checkedAt": "2026-12-01T22:10:06.158Z",
+    "changes": [
+      {
+        "name": "Black Straight Fit Casual Trousers",
+        "was": 1299,
+        "now": 1494
+      },
+      {
+        "name": "Black Leather Suede Sneakers",
+        "was": 2474,
+        "now": 3149
+      }
+    ],
+    "history": [
+      {
+        "at": "2026-12-01T22:10:06.158Z",
+        "key": "[[\"Black Straight Fit Casual Trousers\",1494],[\"Black Leather Suede Sneakers\",3149]]",
+        "changes": [
+          {
+            "name": "Black Straight Fit Casual Trousers",
+            "was": 1299,
+            "now": 1494
+          },
+          {
+            "name": "Black Leather Suede Sneakers",
+            "was": 2474,
+            "now": 3149
+          }
+        ]
+      }
+    ]
   },
   "steal-the-look-old-money-under-4-999": {
     "comments": [],
-    "checkedAt": "2026-12-01T03:53:42.041Z",
-    "changes": []
+    "checkedAt": "2026-12-01T22:10:06.496Z",
+    "changes": [
+      {
+        "name": "Off White Textured Regular Polo",
+        "was": 999,
+        "now": 1424
+      },
+      {
+        "name": "Navy Regular Pleated Casual Trousers",
+        "was": 1299,
+        "now": 2079
+      },
+      {
+        "name": "Blue suede lace-up sneakers",
+        "was": 2279,
+        "now": 2799
+      }
+    ],
+    "history": [
+      {
+        "at": "2026-12-01T22:10:06.496Z",
+        "key": "[[\"Off White Textured Regular Polo\",1424],[\"Navy Regular Pleated Casual Trousers\",2079],[\"Blue suede lace-up sneakers\",2799]]",
+        "changes": [
+          {
+            "name": "Off White Textured Regular Polo",
+            "was": 999,
+            "now": 1424
+          },
+          {
+            "name": "Navy Regular Pleated Casual Trousers",
+            "was": 1299,
+            "now": 2079
+          },
+          {
+            "name": "Blue suede lace-up sneakers",
+            "was": 2279,
+            "now": 2799
+          }
+        ]
+      }
+    ]
+  },
+  "sweaters-under-2-999": {
+    "comments": [],
+    "checkedAt": "2026-12-01T22:10:06.811Z",
+    "changes": [],
+    "history": []
   }
 }
