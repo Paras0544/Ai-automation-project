@@ -82,5 +82,19 @@
     "Pick pieces that read as premium and minimal (old money / korean minimal) or baggy streetwear; avoid loud prints.",
     "Hooks: identity or banter beats price ('Her Ex vs You', 'every man should have'); keep price out of the hook.",
     "Make the set feel curated: different colours and textures, same vibe."
+  ],
+  "businessIdeas": [
+    "Myntra rolled out native affiliate product tags in Instagram Reels (Oct 2026, 1M+ sign-ups, 3x payouts in Big Fashion Festival). Once Glam Clan approves us, tag Myntra products in reels: a tap-to-buy tag beats comment-to-DM friction. Tagging is in the Instagram app, so it needs a 30-second manual step per reel until an API exists.",
+    "Affiliate-tagged reels enter Instagram's Partnership Ads hub, so brands can boost them under our handle. That's free reach plus a path to paid deals.",
+    "Successful faceless pages win on fixed formats + consistent cadence (1-2 reels/day) + weekly iteration; keep 2 reels/day and change one variable at a time (our bandit already does this).",
+    "Add carousels (saves/shares) next to reels: a 'versus' or '5 pieces under X' carousel reuses the same cut-outs and costs nothing extra.",
+    "Monetisation tied to a transaction (affiliate) beats shoutouts for faceless pages; Wishlink Engage is the market-standard comment-to-DM, which we already run ourselves."
+  ],
+  "avoid": [
+    "skinny jeans",
+    "graphic slogan tees",
+    "neon/loud prints",
+    "ripped skinny denim",
+    "shiny party shirts"
   ]
 }

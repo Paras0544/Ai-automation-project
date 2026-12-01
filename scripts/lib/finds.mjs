@@ -109,7 +109,7 @@ function prompt(topic, cap, list, problem, format = "finds", hook = null) {
 ${FORMAT_BRIEF[format](topic, cap)}${hook && HOOK_STYLE[hook] ? `\nHook style: ${HOOK_STYLE[hook]}` : ""}${(() => {
     const ins = readInsights();
     if (!ins.updated) return "";
-    return `\nWhat is winning on top Indian menswear pages right now (research ${ins.updated}, ${ins.sources?.join(", ")}): vibes ${(ins.vibes || []).join(", ")}; colours ${(ins.colours || []).join(", ")}. ${(ins.plannerNotes || []).join(" ")} Prefer picks that fit this.`;
+    return `\nWhat is winning on top Indian menswear pages right now (research ${ins.updated}, ${ins.method?.includes("web") ? "web" : ins.sources?.join(", ")}): vibes ${(ins.vibes || []).join(", ")}; colours ${(ins.colours || []).join(", ")}. ${(ins.plannerNotes || []).join(" ")}${ins.avoid?.length ? ` Looks dated now, avoid: ${ins.avoid.join(", ")}.` : ""} Prefer picks that fit this.`;
   })()}
 
 ${format === "steal" ? "Pick EXACTLY 3 products — one [top], one [bottom], one [footwear] —" : format === "guess" || format === "drop" ? "Pick 3 or 4 products" : `Pick ${MIN_FINDS} to ${MAX_FINDS} products`} ONLY from this list (id | name | price | sizes in stock | times used before):

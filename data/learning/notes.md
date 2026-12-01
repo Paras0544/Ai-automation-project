@@ -54,3 +54,11 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - BUILD NEXT: "versus" format (two outfits side by side, "His Move / Counter", "Her Ex vs You"): @budgetfitzz gets 1.8M-2.3M views on these vs 106-223K on poster reels. Spec in data/research/insights.json formatIdeas[0]. Use cut-outs (scripts/cutout.py), both looks from the steal candidates, end on "which one? comment 1 or 2" + LINK CTA.
 - Banter hook style added (weight 1.5). Watch it.
 - Business Discovery API is blocked by the same Meta permission issue as insights; research runs via the browser scout until then.
+
+## 2026-12-01 — Web research: automated / faceless fashion pages (by Claude, cloud fallback built)
+- Cloud fallback now live: `scripts/research-web.mjs` runs in research.yml (Wed + Sat) whenever the Instagram route gives nothing fresh. Gemini + Google Search; if search isn't on the key's tier it writes `data/research/needs-web-research.json` and the Sunday cloud review does it with web search.
+- Biggest finding: Myntra's native Instagram affiliate product tags went live in India in Oct 2026 (1M+ sign-ups; 3x payouts during Big Fashion Festival). Glam Clan approval is the unlock: then tag products directly in reels.
+- Affiliate-tagged reels go into Meta's Partnership Ads hub, so brands can boost them under our handle.
+- Faceless pages that work: fixed formats, 1-2 reels/day, weekly iteration, carousels for saves, money tied to transactions (affiliate) instead of shoutouts. Wishlink Engage (comment-to-DM) is the market standard: we already run our own.
+- Watchlist + @kinshukwearss (Wishlink menswear lookbook page).
+- Meta insights: Planoly's docs confirm analytics need the Instagram account linked to a **Facebook Page** (Instagram API with Facebook Login). Partner share into the app's portfolio failed a 3rd time ("try again later"), so the Page route is the real unblock.

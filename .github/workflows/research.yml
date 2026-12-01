@@ -1,9 +1,10 @@
 # Weekly competitor research: what is winning on top menswear pages (official Business Discovery API),
 # analysed by Gemini, written to data/research/insights.json, which the planner uses.
+# If that route is blocked (Meta permission) the cloud fallback researches the live web instead.
 name: Competitor research
 on:
   schedule:
-    - cron: "23 2 * * 6"   # Saturdays ~07:53 IST, before the Sunday review
+    - cron: "23 2 * * 3,6"   # Wed + Sat ~07:53 IST (cloud twin of the laptop trend scout)
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,7 +27,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node scripts/research.mjs
+      - name: Instagram route (Business Discovery)
+        continue-on-error: true
+        run: node scripts/research.mjs
+      - name: Cloud fallback (web research, runs only if Instagram gave nothing fresh)
+        continue-on-error: true
+        run: node scripts/research-web.mjs
       - name: Save
         run: |
           git config user.name "well-priced-bot" && git config user.email "well-priced-bot@users.noreply.github.com"
