@@ -201,3 +201,9 @@ The site publishes `/prices/` (biggest drops) and one history page per product, 
 Daily workflow posts 1 reel (`IG_POSTS_PER_RUN`) via the Instagram API with Instagram Login.
 Secrets: `IG_ACCESS_TOKEN` (Meta app → Instagram → API setup with Instagram login → Generate token) and optional
 `GH_SECRETS_TOKEN` (fine-grained GitHub token with "Secrets: read and write" on this repo) so the 60-day token renews itself.
+
+## Weekly review: standing extra steps (added 1 Dec 2026)
+The Sunday review reads this file first. In addition to its own steps, every week:
+1. **Research freshness (cloud fallback for the laptop trend scout).** If `data/research/insights.json` "updated" is older than 8 days (the laptop scout couldn't run), do the research yourself: web-search this month's Indian menswear trends and what top Indian menswear Instagram pages are posting (articles and influencer-analytics pages that list reel views), and try `node scripts/research.mjs` (works once the Instagram token has Business Discovery permission). Rewrite `insights.json` in the same format (typeBoost 0.85–1.4 for our product types, concrete plannerNotes, "method" saying how it was gathered) and append to `data/research/history.jsonl`.
+2. **Build the clearest queued format** from `data/learning/notes.md` / `insights.formatIdeas` if the laptop scout hasn't (first in line: "versus" — two outfits side by side, "His Move / Counter"), test with a mock run and the "Preview reels" workflow, and update `data/principles.md` so QC accepts it.
+3. **New experiments to judge** (once ~5 reels each): hook styles identity / banter, prices shown vs dm-only, Hindi voiceover on vs off, format drop vs others. Move weights in `data/strategy.json` by results.
