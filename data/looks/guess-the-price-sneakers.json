@@ -1,0 +1,102 @@
+{
+  "id": "guess-the-price-sneakers",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: sneakers",
+  "type": "sneaker",
+  "budget": 2499,
+  "hook": "Under ₹2,499 sneakers: can you guess prices",
+  "subhook": "kitne ka lagta hai batao",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Clean minimalistic sneakers that look super expensive",
+  "hashtags": [
+    "mensneakers",
+    "sneakersindia",
+    "streetwearindia"
+  ],
+  "hookStyle": "number",
+  "hashtagStyle": "niche-3",
+  "voiceover": "off",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-01T03:49:14.049Z",
+  "createdAt": "2026-12-01T03:49:14.049Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-kyofu",
+      "name": "Blue Modern Minimalistic Sneaker",
+      "why": "Pairs great with wide jeans",
+      "store": "The Bear House",
+      "price": 2099,
+      "image": "catalog/thebearhouse-kyofu.jpg",
+      "url": "https://thebearhouse.com/products/kyofu",
+      "productTitle": "Men's Blue Modern Minimalistic Sneaker with Suede Panels",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 4,
+      "mrp": 5999
+    },
+    {
+      "catalogId": "thebearhouse-vinson",
+      "name": "Blue suede lace-up sneakers",
+      "why": "Style with beige relaxed chinos",
+      "store": "The Bear House",
+      "price": 2279,
+      "image": "catalog/thebearhouse-vinson.jpg",
+      "url": "https://thebearhouse.com/products/vinson",
+      "productTitle": "Blue Suede Lace-Up Sneakers with Contrast Brown Leather Detail",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 4,
+      "mrp": 3999
+    },
+    {
+      "catalogId": "thebearhouse-spire",
+      "name": "Grey and white suede lace-up sneakers",
+      "why": "Looks clean with straight denim",
+      "store": "The Bear House",
+      "price": 2279,
+      "image": "catalog/thebearhouse-spire.jpg",
+      "url": "https://thebearhouse.com/products/spire",
+      "productTitle": "Grey and White Suede Lace-Up Sneakers with Contrast Green Heel Detail",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 5,
+      "mrp": 3999
+    },
+    {
+      "catalogId": "thebearhouse-tholow",
+      "name": "White & Red Suede Sneakers",
+      "why": "Style with relaxed cargo pants",
+      "store": "The Bear House",
+      "price": 2474,
+      "image": "catalog/thebearhouse-tholow.jpg",
+      "url": "https://thebearhouse.com/products/tholow",
+      "productTitle": "White & Red Leather & Suede Lace-Up Sneakers with TPR Sole",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 5,
+      "mrp": 4499
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_411cd6c8ff.mp3",
+  "coverSeconds": 15.23,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Consider adding a quick 2-second pause indicator or interactive sticker area on screen 1 to encourage active comments before revealing the answers.",
+      "Make the brand names on the summary grid slightly more prominent so viewers can quickly spot their favorite brand."
+    ],
+    "at": "2026-12-01T03:52:56.027Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-sneakers.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-sneakers.cover.jpg",
+  "postCaption": "Clean minimalistic sneakers that look super expensive\n\n1. Blue Modern Minimalistic Sneaker – ₹2,099 (The Bear House)\n2. Blue suede lace-up sneakers – ₹2,279 (The Bear House)\n3. Grey and white suede lace-up sneakers – ₹2,279 (The Bear House)\n4. White & Red Suede Sneakers – ₹2,474 (The Bear House)\nPrices checked 1 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensneakers #sneakersindia #streetwearindia",
+  "publishedAt": "2026-12-01T03:52:58.105Z"
+}

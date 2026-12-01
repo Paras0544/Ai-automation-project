@@ -50,6 +50,14 @@
         "comments": 2,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-01T03:53:42.083Z",
+        "ageH": 62,
+        "likes": 1,
+        "comments": 2,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
       }
     ],
     "format": "guess",
@@ -97,6 +105,14 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-01T03:53:44.246Z",
+        "ageH": 47,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
       }
     ],
     "format": "finds",
@@ -128,6 +144,14 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-01T03:53:46.520Z",
+        "ageH": 24,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
       }
     ],
     "format": "steal",
@@ -136,6 +160,29 @@
     "cap": 4999,
     "items": 3,
     "music": "audio_4a9b44e9d2.mp3",
+    "hook": "question",
+    "hashtags": "none",
+    "voiceover": "off"
+  },
+  "steal-the-look-old-money-under-4-999": {
+    "mediaId": "18091535843297886",
+    "postedAt": "2026-12-01T03:53:37.929Z",
+    "snapshots": [
+      {
+        "at": "2026-12-01T03:53:47.802Z",
+        "ageH": 0,
+        "likes": 0,
+        "comments": 0,
+        "_limited": true,
+        "_error": "(#10) Application does not have permission for this action"
+      }
+    ],
+    "format": "steal",
+    "type": "old money",
+    "hookText": "Want this old money look under ₹4,999?",
+    "cap": 4999,
+    "items": 3,
+    "music": "audio_6e481a0b9e.mp3",
     "hook": "question",
     "hashtags": "none",
     "voiceover": "off"

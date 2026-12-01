@@ -25,3 +25,5 @@ Guess the price: cargos | cargo | 1499 | guess  ->  guess-the-price-cargos
 Steal the look: winter layers under ₹4,999 | winter layers | 4999 | steal  ->  steal-the-look-winter-layers-under-4-999
 Guess the price: flannel shirts | flannel | 1299 | guess  ->  guess-the-price-flannel-shirts
 Steal the look: date night under ₹4,999 | date night | 4999 | steal  ->  steal-the-look-date-night-under-4-999
+Steal the look: old money under ₹4,999 | old money | 4999 | steal  ->  steal-the-look-old-money-under-4-999
+Guess the price: sneakers | sneaker | 2499 | guess  ->  guess-the-price-sneakers
