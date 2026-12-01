@@ -32,8 +32,9 @@ const useIn = (delay = 0) => {
 };
 
 // cut-out sits on the tile's floor; without a cut-out the photo fills the tile
-const Piece: React.FC<{ item: Item; w: number; h: number; delay?: number; tile?: boolean }> = ({ item, w, h, delay = 0, tile = true }) => {
-  const s = useIn(delay);
+const Piece: React.FC<{ item: Item; w: number; h: number; delay?: number; tile?: boolean; instant?: boolean }> = ({ item, w, h, delay = 0, tile = true, instant = false }) => {
+  const s0 = useIn(delay);
+  const s = instant ? 1 : s0; // poster pieces are on screen from frame 0 (the first frame must already show product)
   const src = item.cutout || item.image;
   return (
     <div style={{ width: w, height: h, position: "relative", borderRadius: 28, overflow: "hidden", background: tile ? TILE : "transparent", opacity: Math.min(1, s * 1.3), transform: `translateY(${(1 - s) * 60}px)` }}>
@@ -51,12 +52,12 @@ const Poster: React.FC<{ look: Look }> = ({ look }) => {
   const items = look.items;
   return (
     <AbsoluteFill style={{ background: CREAM, alignItems: "center", paddingTop: 150 }}>
-      <div style={{ fontFamily: POSTER, fontSize: titleFor(look).length > 11 ? 150 : 190, lineHeight: 0.95, color: RED, textTransform: "uppercase", letterSpacing: 2, transform: `scale(${0.8 + 0.2 * t})`, opacity: t, textAlign: "center" }}>{titleFor(look)}</div>
-      <div style={{ marginTop: 18, fontFamily: fonts.sans, fontWeight: 700, fontSize: 44, color: INK, opacity: useIn(6), textAlign: "center", padding: "0 80px" }}>{look.hook}</div>
+      <div style={{ fontFamily: POSTER, fontSize: titleFor(look).length > 11 ? 150 : 190, lineHeight: 0.95, color: RED, textTransform: "uppercase", letterSpacing: 2, transform: `scale(${0.92 + 0.08 * t})`, textAlign: "center" }}>{titleFor(look)}</div>
+      <div style={{ marginTop: 18, fontFamily: fonts.sans, fontWeight: 700, fontSize: 44, color: INK, textAlign: "center", padding: "0 80px" }}>{look.hook}</div>
       <div style={{ marginTop: 56, display: "flex", flexDirection: "column", alignItems: "center", gap: 24 }}>
-        <Piece item={items[0]} w={620} h={700} delay={8} />
+        <Piece item={items[0]} w={620} h={700} instant />
         <div style={{ display: "flex", gap: 24 }}>
-          {items.slice(1, 3).map((it, i) => <Piece key={i} item={it} w={items.length > 2 ? 470 : 620} h={470} delay={12 + i * 4} />)}
+          {items.slice(1, 3).map((it, i) => <Piece key={i} item={it} w={items.length > 2 ? 470 : 620} h={470} instant />)}
         </div>
       </div>
       <Handle />

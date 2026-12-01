@@ -46,15 +46,20 @@ export async function hindiLines(look) {
   const hide = look.priceDisplay === "dm-only";
   const kw = look.dmKeyword || "LINK";
   const items = look.items.map((it, i) => `${i + 1}. ${short(it.name, 6)} | ₹${it.price}${it.mrp ? ` (MRP ₹${it.mrp})` : ""}`).join("\n");
-  const r = await generateJson(`You voice Indian menswear reels for "Well Priced" (guys 18-28). Write the voiceover in natural spoken Hinglish, like a confident Delhi creator talking to a friend: Hindi words in Devanagari, fashion/English words in English letters (jacket, oversized, look, premium). Short and punchy.
+  const samePrice = new Set(look.items.map((i) => i.price)).size === 1;
+  const r = await generateJson(`You voice Indian menswear reels for "Well Priced" (guys 18-28). Write the voiceover in natural spoken Hinglish, like a confident Delhi creator talking fast to a friend.
+SCRIPT: write Hindi words in Devanagari (so the voice pronounces them right) and fashion/English words in English letters. Example style:
+"सर्दियों में ये चार flannels तुम्हारा पूरा look बदल देंगे."
+"ये green वाला? Jeans के ऊपर एकदम premium लगता है."
+"Cream वाला office में भी चलेगा."
 Reel type: ${look.kind}. Hook on screen: "${look.hook}".
-Products:
+Products (in order):
 ${items}
 Write exactly ${look.items.length + 2} lines:
-- line 1: the hook, max 12 words, makes him want to watch (no clickbait lies).
-- one line per product, max 10 words, in order${look.kind === "guess" ? ', ask him to guess the price (do NOT say the price)' : hide ? ", say why it looks good; do NOT mention any price (prices are sent in DM)" : ", say the price in Hindi words (e.g. ₹1,299 = बारह सौ निन्यानवे)"}.
-- last line: max 10 words, tell him to comment ${kw}${hide ? " for prices and links" : " for the links"}.
-Only use facts given (name, colour, price). No brand claims, no fake discounts.`, { type: "object", properties: { lines: { type: "array", items: { type: "string" } } }, required: ["lines"] }, { temperature: 0.8 });
+- line 1: the hook, max 10 words, makes him want to watch (no clickbait lies).
+- one line per product, max 8 words: call it by a 1-3 word nickname (its colour or pattern, e.g. "ये green वाला"), NOT the full product name, and give one reason it looks good or when to wear it. Every line must start differently; never repeat the same sentence pattern.${look.kind === "guess" ? " Ask him to guess its price (do NOT say the price)." : hide ? " Do NOT mention any price (prices are sent in DM)." : samePrice ? ` All cost the same: say the price ONCE, in the hook or first product line, in Hindi words (₹${look.items[0].price}).` : " Say each price in Hindi words (e.g. ₹1,299 = बारह सौ निन्यानवे)."}
+- last line: max 9 words, tell him to comment ${kw}${hide ? " for prices and links" : " for the links"}.
+Only use facts given (colour, type, price). No brand claims, no fake discounts.`, { type: "object", properties: { lines: { type: "array", items: { type: "string" } } }, required: ["lines"] }, { temperature: 0.9 });
   const lines = (r.lines || []).map((l) => String(l).replace(/[*_#"]/g, "").trim()).filter(Boolean);
   if (lines.length !== look.items.length + 2) throw new Error(`Hindi script had ${lines.length} lines, needed ${look.items.length + 2}`);
   return lines;
