@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "23 2 * * 3,6"   # Wed + Sat ~07:53 IST (cloud twin of the laptop trend scout)
   workflow_dispatch:
+    inputs:
+      force:
+        description: Run the web fallback even if insights are fresh
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -32,7 +37,7 @@ jobs:
         run: node scripts/research.mjs
       - name: Cloud fallback (web research, runs only if Instagram gave nothing fresh)
         continue-on-error: true
-        run: node scripts/research-web.mjs
+        run: node scripts/research-web.mjs ${{ inputs.force && '--force' || '' }}
       - name: Save
         run: |
           git config user.name "well-priced-bot" && git config user.email "well-priced-bot@users.noreply.github.com"
