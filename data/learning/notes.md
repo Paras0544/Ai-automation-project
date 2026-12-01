@@ -44,3 +44,8 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Spot-check (catalog refreshed live 03:47 UTC, price-watch 03:53 UTC no changes): rail-ow polo ₹999, zimb-ny trousers ₹1,299, vinson sneakers ₹2,279, photos match names. QC note: the sneaker photo shows acid-wash jeans, off-theme for "old money". Weekly review: for footwear in steal looks consider a shoe-only image (later image in the product gallery) when one exists.
 - Done: price-watch keeps a capped history per reel (rises and recoveries), so the weekly review sees swings even after prices go back.
 - Still open: insights permission (#10) — metrics are likes only. No new emails from Cuelinks/vCommission/Myntra.
+
+## 2026-12-01 Drop poster format (from @linen_alchemy study)
+- Live from today: format "drop" (weight 1.3), prices-in-DM experiment (experiments.price), identity hooks, ramp capped at 2/day.
+- Known gap: when a cut-out is rejected (broken pose), that piece shows its original photo, which can look out of place (dark studio shot among cream cut-outs). Next improvement: try the product's other Shopify images (/products/<handle>.js images[1..]) until one cuts out cleanly.
+- Watch in metrics: drop vs finds/guess, and price "dm-only" vs "shown" on comments, sends and DM clicks. Don't conclude before ~5 reels each.
