@@ -25,6 +25,7 @@ for (const [id, p] of Object.entries(posted)) {
   const look = readJson(path.join(paths.looks, `${id}.json`), null);
   if (!look?.items?.length) continue;
   const changes = [];
+  let failed = 0;
   for (const it of look.items) {
     if (!it.url || !/\/products\//.test(it.url)) continue;
     try {
@@ -32,6 +33,7 @@ for (const [id, p] of Object.entries(posted)) {
       if (!live.sizesInStock) changes.push({ name: it.name, was: it.price, now: null });
       else if (live.price && live.price > it.price) changes.push({ name: it.name, was: it.price, now: live.price });
     } catch (e) {
+      failed++;
       console.log(`  ${id}: couldn't check ${it.url} (${e.message})`);
     }
   }
@@ -39,6 +41,12 @@ for (const [id, p] of Object.entries(posted)) {
   const entry = (log[id] ||= { comments: [] });
   entry.checkedAt = new Date().toISOString();
   entry.changes = changes;
+  // keep a history (first time each distinct set of changes was seen) so the weekly review can see
+  // price swings even after they recover; capped so the file stays small
+  const hist = (entry.history ||= []);
+  if (changes.length && hist.at(-1)?.key !== key) hist.push({ at: entry.checkedAt, key, changes });
+  else if (!changes.length && !failed && hist.length && hist.at(-1).key !== "[]") hist.push({ at: entry.checkedAt, key: "[]", changes: [] });
+  if (hist.length > 20) hist.splice(0, hist.length - 20);
   if (!changes.length || entry.lastKey === key) continue;
   const day = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
   const text = [`Price update ${day}: the store changed these since this reel 👇`, ...changes.map((c) => `• ${c.name}: ${c.now ? `now ${inr(c.now)} (was ${inr(c.was)})` : "sold out"}`), "Comment LINK and the DM shows today's prices."].join("\n").slice(0, 2000);

@@ -38,3 +38,9 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Budget squeeze for steal: the cheapest sneakers are ₹2,099+, leaving ≤ ₹1,601 for the top under the ₹4,999 cap, so sweaters/most jackets can't fit a winter look. Weekly review: consider a ₹5,499 cap for "winter layers" only, or cheaper footwear (no Bear House shoes under ₹2,099 in stock now).
 - Catalogue for the 5 Dec ramp (2/day): deep types are flannel, trouser, sweater (40 each), sneaker 12, cargo 11, sweatshirt 7; thin: shacket 2, loafer 4, hoodie 4, jacket/jeans 5, co-ord 0. The planner already skips types below the minimum, so the ramp is covered for the next 7 days, but finds reels will keep landing on the same few deep types.
 - The 29 Nov price-watch "changes" (polos/trousers up after Black Friday) are back to the reel prices in today's live feed; price-watch overwrote them with []. Fine (prices recovered), but the log doesn't keep history: weekly review could append instead of overwrite.
+
+## 2026-12-01 daily check
+- Scheduler: Daily reels started 03:47 UTC (09:17 IST) by our chain dispatch, posted steal-the-look-old-money 03:53 UTC (QC 9/10) + Telegram; no backstop needed. Extra posts fired by schedule 04:16 UTC (on time-ish, idle before the 5 Dec ramp). Comment-to-DM chain alive (dispatch 02:09 UTC, running).
+- Spot-check (catalog refreshed live 03:47 UTC, price-watch 03:53 UTC no changes): rail-ow polo ₹999, zimb-ny trousers ₹1,299, vinson sneakers ₹2,279, photos match names. QC note: the sneaker photo shows acid-wash jeans, off-theme for "old money". Weekly review: for footwear in steal looks consider a shoe-only image (later image in the product gallery) when one exists.
+- Done: price-watch keeps a capped history per reel (rises and recoveries), so the weekly review sees swings even after prices go back.
+- Still open: insights permission (#10) — metrics are likes only. No new emails from Cuelinks/vCommission/Myntra.
