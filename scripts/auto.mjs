@@ -90,7 +90,7 @@ const ideas = [...manual];
     const finds = parts.length >= 3;
     const [occasion, budgetRaw = "4000"] = finds ? [parts[0], parts[2]] : parts;
     const budget = Number(budgetRaw.replace(/[^\d]/g, "")) || 4000;
-    console.log(`\n=== ${occasion} (${finds ? (parts[3] === "steal" ? "total under " : "each under ") : ""}₹${budget}) ===`);
+    console.log(`\n=== ${occasion} (${finds ? (parts[3] === "steal" ? "total under " : parts[3] === "versus" ? "per fit under " : "each under ") : ""}₹${budget}) ===`);
     let id;
     try {
       const look = finds ? await planFinds(occasion, parts[1], budget, parts[3] || "finds") : await planLook(occasion, budget);
@@ -188,7 +188,7 @@ function qualityCheck(id) {
   const exists = (it) => fs.existsSync(path.join(paths.public, it.image));
   const good = look.items.filter(exists);
   const dropped = look.items.filter((it) => !exists(it));
-  if (dropped.length && good.length >= MIN_ITEMS) {
+  if (dropped.length && good.length >= MIN_ITEMS && look.kind !== "versus") { // versus: both fits must stay complete
     look.items = good;
     flags.push(`dropped ${dropped.map((d) => d.name).join(", ")} (no real product found)`);
   }
@@ -204,7 +204,8 @@ function qualityCheck(id) {
   const product = look.kind && look.kind !== "outfit";
   if (product) {
     // every single item must be under the cap shown on screen
-    const over = look.kind === "steal" ? (total > look.budget ? look.items : []) : look.items.filter((i) => i.price > look.budget);
+    const fitOver = (fit) => (fit.reduce((s, i) => s + (i.price || 0), 0) > look.budget ? fit : []);
+    const over = look.kind === "versus" ? [...fitOver(look.items.slice(0, 3)), ...fitOver(look.items.slice(3))] : look.kind === "steal" ? (total > look.budget ? look.items : []) : look.items.filter((i) => i.price > look.budget);
     overBudget = over.length > 0;
     if (overBudget) flags.push(`over ₹${look.budget}: ${over.map((i) => `${i.name} ₹${i.price}`).join(", ")}`);
   } else {

@@ -109,6 +109,18 @@ export function nextIdeas(count = 1) {
         }
         continue;
       }
+      if (format === "versus") {
+        // two full fits side by side: needs 2+ pieces in every category of the aesthetic
+        const f = st.formats.versus;
+        const aesthetics = f.aesthetics || st.formats.steal?.aesthetics || [];
+        for (const a of aesthetics) {
+          if (ideas.some((i) => i.type === a) || avoid.has(a)) continue;
+          let c = [];
+          try { c = candidatesFor("versus", a, f.cap || 5499); } catch { c = []; }
+          if (["top", "bottom", "footwear"].every((k) => c.filter((x) => x.category === k).length >= 2)) options.push({ format, type: a, cap: f.cap || 5499, score: fScore * fw * sample(arms.types[a]) * (st.typeBoost?.[a] ?? 1) });
+        }
+        continue;
+      }
       if (format === "pricedrop") {
         const n = candidatesFor("pricedrop", "any", 99999).length;
         if (n >= minFor("pricedrop") + 1) options.push({ format, type: "any", cap: 99999, score: fScore * fw * 1.2 });
@@ -126,7 +138,7 @@ export function nextIdeas(count = 1) {
     }
     if (!options.length) break;
     const best = options.sort((a, b) => b.score - a.score)[0];
-    const topic = fill(st.formats[best.format]?.topic || "{Type} under {cap}", best.type, best.cap, best.format === "steal");
+    const topic = fill(st.formats[best.format]?.topic || "{Type} under {cap}", best.type, best.cap, best.format === "steal" || best.format === "versus");
     ideas.push({ ...best, line: `${topic} | ${best.type} | ${best.cap} | ${best.format}` });
   }
   return ideas.map((i) => i.line);

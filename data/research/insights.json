@@ -1,17 +1,18 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "sources": [
-    "@linen_alchemy",
-    "@budgetfitzz"
+    "@budgetfitzz (browser, 2 Dec 2026; session hit an Instagram security check after 2 pages, scout stopped)",
+    "@linen_alchemy (1 Dec)",
+    "web: Apparel Resources \"long, loose, loud\" denim 2026; Tata Neu / Nobero parachute pants; Esquire India / Underrated Club 2026 trends"
   ],
-  "method": "manual scout in the browser (Business Discovery API blocked by the Meta permission issue)",
-  "outliersAnalysed": 9,
+  "method": "manual scout in the built-in browser (stopped early: Instagram challenged the session) + web search",
+  "outliersAnalysed": 12,
   "typeBoost": {
     "jacket": 1.3,
     "sweater": 1.25,
     "oversized-tee": 1.0,
-    "cargo": 1.1,
-    "jeans": 1.2,
+    "cargo": 1.2,
+    "jeans": 1.25,
     "shacket": 1.15,
     "flannel": 1.05,
     "overshirt-linen": 1.1,
@@ -24,23 +25,23 @@
     },
     {
       "type": "sweater",
-      "strength": 0.8
+      "strength": 0.75
     },
     {
       "type": "jeans",
-      "strength": 0.7
+      "strength": 0.75
+    },
+    {
+      "type": "cargo",
+      "strength": 0.6
     },
     {
       "type": "polo",
-      "strength": 0.55
+      "strength": 0.5
     },
     {
       "type": "shacket",
       "strength": 0.5
-    },
-    {
-      "type": "cargo",
-      "strength": 0.45
     }
   ],
   "colours": [
@@ -58,27 +59,30 @@
     "baggy streetwear"
   ],
   "hooks": [
-    "She: You have zero knowledge about fashion! (then the fix)",
     "Her Ex vs You",
     "His Move / Counter",
+    "She: You have zero knowledge about fashion! (then the fix)",
     "<items> every man should have",
     "<items> that instantly upgrade your wardrobe"
   ],
   "presentation": [
+    "Side-by-side two-outfit 'versus' reels are the top non-pinned posts again: @budgetfitzz 'Her Ex vs You' 2.4M (new, late Nov) and 154K, 'His Move/Counter' 1.8M; single-category posters 60-235K",
+    "Split-panel single-item poster (dark left / cream right, one big cut-out, small red label) did 1.2M on parachute pants: one hero item per reel can also break out",
     "One category per reel on a consistent poster (cream background, big condensed title, garment cut-outs)",
-    "Side-by-side two-outfit 'versus' comparisons get the most views (1.8M-2.3M at @budgetfitzz)",
-    "Banter/relationship hooks drive the biggest reach (68.6M on a 'She: you have zero knowledge about fashion' reel)",
+    "Faceless: cut-outs or headless/face-cropped model shots; no talking head on the big reels",
     "No prices on screen on the big reels; links and prices come through DM/Wishlink",
-    "Baggy/wide fits (baggy jeans, wide trousers) dominate the outfits; oversized tops"
+    "Baggy/wide fits (baggy jeans, parachute/wide pants) dominate the outfits; oversized or boxy tops"
   ],
   "pricesOnScreen": "Winners mostly hide prices on screen and send links/prices in DM (comment 'Link').",
   "formatIdeas": [
-    "VERSUS reel: two complete outfits side by side from our catalogue ('His Move' vs 'Counter', or 'Her Ex vs You'), ask 'which one?' in comments; build as src/VersusReel.tsx using cut-outs, both looks under the steal cap",
+    "BUILT 2 Dec 2026: VERSUS reel (src/VersusReel.tsx, format 'versus', weight 1.2): two full fits side by side, 'Which fit wins? comment 1 or 2'. Next: watch comments/sends vs drop; add voiceover once it has 4-scene lines",
+    "HERO ITEM poster: one standout piece (parachute pants, a clasp jacket) on a split dark/cream panel, 2-3 angles, then 'comment LINK' (1.2M on parachute pants at @budgetfitzz)",
     "BANTER hook series: 'She: you have zero knowledge about fashion' then 3-4 pieces that fix it (drop/finds layout)",
     "Brand-vibe lists ('looks like Ralph Lauren, costs ₹999') only if it stays truthful and avoids using other brands' logos"
   ],
   "plannerNotes": [
-    "Favour jackets, sweaters, baggy/relaxed jeans, polos and shackets in black, brown, tan, cream, navy.",
+    "Favour jackets, sweaters, baggy/relaxed jeans, wide or parachute-style pants and cargos, polos and shackets in black, brown, tan, cream, navy, charcoal.",
+    "Versus reels: make the two fits clearly different (light vs dark, layered vs clean) but both wearable; side names come from the hook ('Her Ex' / 'You'), never insulting.",
     "Pick pieces that read as premium and minimal (old money / korean minimal) or baggy streetwear; avoid loud prints.",
     "Hooks: identity or banter beats price ('Her Ex vs You', 'every man should have'); keep price out of the hook.",
     "Make the set feel curated: different colours and textures, same vibe."

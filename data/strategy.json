@@ -31,6 +31,19 @@
     "drop": {
       "weight": 1.3,
       "topic": "{Type} every man should have"
+    },
+    "versus": {
+      "weight": 1.2,
+      "topic": "Which fit wins: {type}",
+      "cap": 5499,
+      "aesthetics": [
+        "clean casual",
+        "winter layers",
+        "streetwear",
+        "date night",
+        "old money"
+      ],
+      "_why": "Trend scout 1-2 Dec 2026: side-by-side outfit 'vs' reels are the top non-pinned reels on @budgetfitzz (Her Ex vs You 2.4M, His Move/Counter 1.8M) vs 60-235K for single-category posters. Cap is per fit. Modest weight until our own numbers come in."
     }
   },
   "_capsWhy": "2 Dec 2026 daily check: The Bear House ended its Black Friday sale (tees 999->1,049-1,199, flannels 899->1,329+, polos 999->1,359+, cargos 1,299->1,689). With the old caps only sweaters had enough products, so no reel could be planned. Caps raised to where the store now sells (still at/below its MRP). Weekly review: lower them again when a sale returns or a cheaper paying store is added. Steal cap 4,999 -> 5,499 for the same reason: cheapest Bear House sneakers went 2,279 -> 2,799, so no look fit under 4,999.",

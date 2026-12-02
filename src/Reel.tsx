@@ -1,6 +1,7 @@
 import React from "react";
 import { ProductReel, productDurationInFrames } from "./ProductReel";
 import { DropReel, dropDurationInFrames } from "./DropReel";
+import { VersusReel, versusDurationInFrames } from "./VersusReel";
 import {
   AbsoluteFill,
   Audio,
@@ -440,6 +441,7 @@ const Music: React.FC<{ src: string }> = ({ src }) => {
 export const reelDurationInFrames = (look: Look) => {
   const s = timing;
   if (look.kind === "drop") return dropDurationInFrames(look);
+  if (look.kind === "versus") return versusDurationInFrames();
   if (look.kind && look.kind !== "outfit") return productDurationInFrames(look);
   const fits = look.fitImages?.length || 0;
   const visual = fits > 0 ? fits * s.perFitImage : s.board;
@@ -449,6 +451,7 @@ export const reelDurationInFrames = (look: Look) => {
 
 export const Reel: React.FC<Look> = (look) => {
   if (look.kind === "drop") return <DropReel {...look} />;
+  if (look.kind === "versus") return <VersusReel {...look} />;
   if (look.kind && look.kind !== "outfit") return <ProductReel {...look} />;
   const f = (sec: number) => Math.round(sec * timing.fps);
   let t = 0;

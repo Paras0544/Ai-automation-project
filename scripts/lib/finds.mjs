@@ -17,6 +17,7 @@ const HOOK_STYLE = {
   pov: 'Write the hook as a "POV:" line the viewer relates to.',
   number: "Start the hook with the number of picks or the price cap.",
   banter: 'Write the hook as a short relationship/banter line a guy would send to friends (e.g. "She: you have zero knowledge about fashion" — then these pieces fix it). Playful, never insulting, no price in the hook.',
+  versus: 'Write the hook as a playful two-sided banter line that sets the two fits against each other ("Her Ex vs You", "His Move vs Your Counter", "Bro A vs Bro B"). Max 6 words, never insulting, no price, no occasion.',
   identity: 'Write the hook as an upgrade/identity promise a guy would send to a friend ("Jackets every man should have", "4 shirts that instantly upgrade your wardrobe"). No price in the hook.',
 };
 
@@ -86,17 +87,19 @@ const schema = S("OBJECT", {
     hook: S("STRING", { description: "On-screen hook, max 8 words. Specific and confident. No numbers except the price cap." }),
     subhook: S("STRING", { description: "Short Hinglish line, lowercase, max 6 words" }),
     caption: S("STRING", { description: "1 short line, Hinglish ok, no prices, no hashtags" }),
+    sides: S("ARRAY", { items: S("STRING"), description: "Versus reels only: the two fit names that match the hook, max 3 words each (e.g. [\"Her Ex\", \"You\"])" }),
     hashtags: S("ARRAY", { items: S("STRING"), description: "5 hashtags without #" }),
     picks: S("ARRAY", {
       // 3 = the smallest format minimum (guess/drop/pricedrop/steal); validate() enforces each format's own.
       // minItems 4 with only 3 price drops made Gemini repeat a product until the reel was skipped (1-2 Dec 2026)
       minItems: 3,
-      maxItems: MAX_FINDS,
+      maxItems: 6, // versus = 2 fits x 3 pieces; other formats are cut to their own maximum below
       items: S("OBJECT", {
         properties: {
           id: S("STRING", { description: "Product id copied exactly from the list" }),
           label: S("STRING", { description: "Display name, max 5 words, made ONLY from words in the product's name (shorten it; never add colours, fabrics or features)" }),
           why: S("STRING", { description: "Max 5 words on how to wear it or why it looks good. Styling only: never claim fabric, warmth, quality, fit or features." }),
+          side: S("INTEGER", { description: "Versus reels only: 1 or 2, which fit this piece belongs to" }),
         },
         required: ["id", "label", "why"],
       }),
@@ -110,6 +113,7 @@ const FORMAT_BRIEF = {
   guess: (topic, cap) => `Make ONE "guess the price" reel: "${topic}". Each product appears with "guess the price?" before its real price is revealed. Pick products that LOOK more expensive than they are (clean, premium-looking), with DIFFERENT prices so guessing is fun. The hook should dare viewers to guess. Every product costs at most ${inr(cap)}.`,
   steal: (topic, cap) => `Make ONE "steal the look" reel: "${topic}". Build ONE complete outfit in that aesthetic from exactly 3 pieces: one top, one bottom, one pair of footwear. The pieces must go together (colours, vibe). Total of all pieces must be at most ${inr(cap)}: add up the prices before answering (check the sum). The hook should make the look feel aspirational and the price feel like a steal.`,
   drop: (topic, cap) => `Make ONE "drop" reel: "${topic}". One clothing category, shown as a clean poster series. Pick 3 or 4 pieces that look premium and are clearly DIFFERENT from each other (colour, texture, cut) so the set feels curated. Every product costs at most ${inr(cap)}. The hook is about upgrading his style, not about price.`,
+  versus: (topic, cap) => `Make ONE "versus" reel: "${topic}". Build TWO complete outfits in that aesthetic that viewers will argue about: fit 1 and fit 2, each exactly 3 pieces (one top, one bottom, one pair of footwear), shown side by side. The two fits must look clearly DIFFERENT from each other (colour story, layer, cut) while both looking good, so "which one?" is a real choice. Each fit's total must be at most ${inr(cap)} (add up the prices). Never use the same product in both fits. Give each pick side 1 or 2, and name the sides in "sides" to match the hook.`,
   pricedrop: (topic) => `Make ONE "price drop" reel: "${topic}". These products are cheaper today than the highest price we recorded in the last 30 days (shown as "was"). The hook should create urgency without exaggerating.`,
 };
 
@@ -121,7 +125,7 @@ ${FORMAT_BRIEF[format](topic, cap)}${hook && HOOK_STYLE[hook] ? `\nHook style: $
     return `\nWhat is winning on top Indian menswear pages right now (research ${ins.updated}, ${ins.method?.includes("web") ? "web" : ins.sources?.join(", ")}): vibes ${(ins.vibes || []).join(", ")}; colours ${(ins.colours || []).join(", ")}. ${(ins.plannerNotes || []).join(" ")}${ins.avoid?.length ? ` Looks dated now, avoid: ${ins.avoid.join(", ")}.` : ""} Prefer picks that fit this.`;
   })()}
 
-${format === "steal" ? "Pick EXACTLY 3 products — one [top], one [bottom], one [footwear] —" : format === "guess" || format === "drop" ? "Pick 3 or 4 products" : `Pick ${MIN_FINDS} to ${MAX_FINDS} products`} ONLY from this list (id | name | price | sizes in stock | times used before):
+${format === "steal" ? "Pick EXACTLY 3 products — one [top], one [bottom], one [footwear] —" : format === "versus" ? "Pick EXACTLY 6 products — for EACH side one [top], one [bottom], one [footwear] —" : format === "guess" || format === "drop" ? "Pick 3 or 4 products" : `Pick ${MIN_FINDS} to ${MAX_FINDS} products`} ONLY from this list (id | name | price | sizes in stock | times used before):
 ${list}
 
 Rules:
@@ -148,6 +152,25 @@ function validate(ai, byId, cap, need = MIN_FINDS, format = "finds", topic = "")
   const hp = hookProblem(ai?.hook, topic);
   if (hp) return hp;
   if (picks.length < need) return `pick at least ${need} products`;
+  if (format === "versus") {
+    const fits = [1, 2].map((side) => {
+      const seenCat = new Set();
+      return picks.filter((p) => Number(p.side) === side).filter((p) => {
+        const k = byId.get(p.id)?.category;
+        if (!k || !["top", "bottom", "footwear"].includes(k) || seenCat.has(k)) return false;
+        seenCat.add(k);
+        return true;
+      });
+    });
+    for (const [i, fit] of fits.entries()) {
+      if (fit.length !== 3) return `fit ${i + 1} needs exactly one top, one bottom and one footwear (side ${i + 1})`;
+      const total = fit.reduce((s, p) => s + (byId.get(p.id)?.price || 0), 0);
+      if (total > cap) return `fit ${i + 1} adds up to ${inr(total)}, over ${inr(cap)}`;
+    }
+    const order = { top: 0, bottom: 1, footwear: 2 };
+    ai.picks = fits.flatMap((fit) => fit.sort((a, b) => order[byId.get(a.id).category] - order[byId.get(b.id).category]));
+    return null;
+  }
   if (format === "steal") {
     const seenCat = new Set();
     ai.picks = picks.filter((p) => {
@@ -183,8 +206,8 @@ function safeLabel(label, title) {
   return !label || adds || tooLong ? shortName(title) : label.charAt(0).toUpperCase() + label.slice(1);
 }
 
-export const FORMATS = ["finds", "guess", "pricedrop", "steal", "drop"];
-export const minFor = (format) => (format === "guess" || format === "pricedrop" || format === "steal" || format === "drop" ? 3 : MIN_FINDS);
+export const FORMATS = ["finds", "guess", "pricedrop", "steal", "drop", "versus"];
+export const minFor = (format) => (format === "versus" ? 6 : format === "guess" || format === "pricedrop" || format === "steal" || format === "drop" ? 3 : MIN_FINDS);
 
 // keep the sort order within each product type but alternate types, so 10 slots aren't all flannels
 function byTypeRoundRobin(list) {
@@ -197,7 +220,7 @@ function byTypeRoundRobin(list) {
 
 export function candidatesFor(format, types, cap) {
   if (format === "pricedrop") return priceDrops().filter((c) => c.price <= cap).slice(0, 25);
-  if (format === "steal") {
+  if (format === "steal" || format === "versus") {
     // pieces that fit the aesthetic ("old money" → knits, pleated trousers, loafers); each piece gets what the
     // budget leaves after the cheapest possible other two pieces
     const cats = ["top", "bottom", "footwear"];
@@ -226,17 +249,17 @@ export async function planFinds(topic, types, cap, format = "finds") {
   const cands = candidatesFor(format, types, cap);
   if (cands.length < need) throw new Error(`only ${cands.length} usable products for ${format} "${types}" under ${inr(cap)} right now`);
   const byId = new Map(cands.map((c) => [c.id, c]));
-  const list = cands.map((c) => `${c.id} | ${format === "steal" ? `[${c.category}] ` : ""}${c.style?.verdict === "in" ? "[in] " : ""}${c.title} | ${inr(c.price)}${c.wasPrice ? ` (was ${inr(c.wasPrice)}, -${c.dropPct}%)` : ""} | ${c.sizesInStock ?? "?"} sizes | used ${c.timesUsed || 0}x`).join("\n");
+  const list = cands.map((c) => `${c.id} | ${format === "steal" || format === "versus" ? `[${c.category}] ` : ""}${c.style?.verdict === "in" ? "[in] " : ""}${c.title} | ${inr(c.price)}${c.wasPrice ? ` (was ${inr(c.wasPrice)}, -${c.dropPct}%)` : ""} | ${c.sizesInStock ?? "?"} sizes | used ${c.timesUsed || 0}x`).join("\n");
 
-  const hookStyle = format === "drop" ? "identity" : pickVariant("hook");
+  const hookStyle = format === "drop" ? "identity" : format === "versus" ? "versus" : pickVariant("hook");
   // prices on screen vs only in the DM (curiosity drives "LINK" comments): tested on finds + drop reels
-  const priceDisplay = (format === "finds" || format === "drop") && (readStrategy().dm || {}).enabled ? process.env.FORCE_PRICE || pickVariant("price") || "shown" : "shown";
+  const priceDisplay = (format === "finds" || format === "drop" || format === "versus") && (readStrategy().dm || {}).enabled ? process.env.FORCE_PRICE || pickVariant("price") || "shown" : "shown";
   const hashtagStyle = pickVariant("hashtags");
-  const voiceover = process.env.FORCE_VOICEOVER || pickVariant("voiceover") || "off"; // FORCE_VOICEOVER: preview runs only
+  const voiceover = format === "versus" ? "off" : process.env.FORCE_VOICEOVER || pickVariant("voiceover") || "off"; // versus has 4 scenes, not one per item: no voiceover yet // FORCE_VOICEOVER: preview runs only
   let ai, problem = null;
   for (let attempt = 0; attempt < 3; attempt++) {
     ai = process.env.MOCK_AI === "1"
-      ? { hook: `${topic}.`, subhook: "sab budget mein", caption: "Save karo, baad mein kaam aayega.", hashtags: ["mensfashion", "budgetfashion", "indianmen", "winterfashion", "outfitideas"], picks: (format === "steal" ? ["top", "bottom", "footwear"].map((k) => cands.find((c) => c.category === k)).filter(Boolean) : cands.slice(0, format === "guess" ? 4 : 5)).map((c) => ({ id: c.id, label: c.name, why: "Layer it over a tee" })) }
+      ? { hook: `${topic}.`, subhook: "sab budget mein", caption: "Save karo, baad mein kaam aayega.", hashtags: ["mensfashion", "budgetfashion", "indianmen", "winterfashion", "outfitideas"], sides: ["Fit 1", "Fit 2"], picks: (format === "versus" ? [0, 1].flatMap((n) => ["top", "bottom", "footwear"].map((k) => ({ ...cands.filter((c) => c.category === k)[n], side: n + 1 }))).filter((c) => c.id) : format === "steal" ? ["top", "bottom", "footwear"].map((k) => cands.find((c) => c.category === k)).filter(Boolean) : cands.slice(0, format === "guess" ? 4 : 5)).map((c) => ({ id: c.id, label: c.name, why: "Layer it over a tee", side: c.side })) }
       : await generateJson(prompt(topic, cap, list, problem, format, hookStyle), schema, { temperature: 0.7 });
     problem = validate(ai, byId, cap, need, format, topic);
     if (!problem) break;
@@ -259,6 +282,18 @@ export async function planFinds(topic, types, cap, format = "finds") {
       console.log("  steal: repaired the look to fit the budget");
     }
   }
+  if (problem && format === "versus" && !hookProblem(ai?.hook, topic)) {
+    // keep the AI's hook and side names, rebuild both fits from the cheapest pieces of each category
+    // (cheapest -> fit 1, second cheapest -> fit 2) so the format doesn't skip a day over a few rupees
+    const byPrice = (k) => cands.filter((c) => c.category === k).sort((a, b) => a.price - b.price);
+    const fits = [0, 1].map((n) => ["top", "bottom", "footwear"].map((k) => byPrice(k)[n]));
+    if (fits.every((fit) => fit.every(Boolean) && fit.reduce((t, c) => t + c.price, 0) <= cap)) {
+      ai = { ...(ai || {}), picks: fits.flatMap((fit, n) => fit.map((c) => ({ id: c.id, label: c.name, why: "", side: n + 1 }))) };
+      ai.hook ||= topic; ai.subhook ||= ""; ai.caption ||= topic; ai.hashtags ||= ["mensfashion", "budgetfashion", "outfitideas"];
+      problem = null;
+      console.log("  versus: repaired both fits to fit the budget");
+    }
+  }
   // only the hook is still wrong: use the topic as the hook rather than drop the reel
   if (problem && ai?.hook && hookProblem(ai.hook, topic) && !validate({ ...ai, hook: topic }, byId, cap, need, format, topic)) {
     ai.hook = topic;
@@ -267,7 +302,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
   if (problem) throw new Error(`couldn't plan "${topic}": ${problem}`);
 
   const items = [];
-  for (const p of ai.picks.slice(0, format === "guess" || format === "drop" ? 4 : MAX_FINDS)) {
+  for (const p of ai.picks.slice(0, format === "versus" ? 6 : format === "guess" || format === "drop" ? 4 : MAX_FINDS)) {
     const c = byId.get(p.id);
     try {
       const image = await ensureImage(c);
@@ -296,10 +331,11 @@ export async function planFinds(topic, types, cap, format = "finds") {
     budget: cap, // per-item cap
     hook: ai.hook,
     subhook: ai.subhook,
+    ...(format === "versus" ? { sides: (ai.sides?.length === 2 && ai.sides.every((s) => s && String(s).split(/\s+/).length <= 3) ? ai.sides.map(String) : ["Fit 1", "Fit 2"]) } : {}),
     ...(() => {
       const dm = readStrategy().dm || {};
       const kw = (dm.keyword || "LINK").toUpperCase();
-      if (dm.enabled) return { dmKeyword: kw, cta: format === "guess" ? `Guessed right? Comment ${kw} for every link` : priceDisplay === "dm-only" ? `Comment ${kw} for prices + links` : `Comment ${kw} for every link` };
+      if (dm.enabled) return { dmKeyword: kw, cta: format === "versus" ? `Comment 1 or 2 · ${kw} for every link` : format === "guess" ? `Guessed right? Comment ${kw} for every link` : priceDisplay === "dm-only" ? `Comment ${kw} for prices + links` : `Comment ${kw} for every link` };
       return { cta: format === "guess" ? "How many did you guess right? 👇" : `Links in bio · ${stores.join(" & ")}` };
     })(),
     caption: ai.caption,

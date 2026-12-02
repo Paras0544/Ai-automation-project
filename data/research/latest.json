@@ -1,41 +1,83 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
+  "method": "built-in browser (read-only) + web search",
+  "stoppedEarly": "Instagram showed 'Try another device to continue' (account-recovery check) when a single reel page was opened; scouting stopped, nothing clicked, Paras notified",
   "pages": [
     {
-      "username": "linen_alchemy",
-      "error": "(#10) Application does not have permission for this action"
-    },
-    {
       "username": "budgetfitzz",
-      "error": "(#10) Application does not have permission for this action"
+      "followers": "550K",
+      "posts": 665,
+      "reels": [
+        {
+          "id": "DgRiPpEzigz",
+          "views": "2.4M",
+          "hook": "Her Ex vs You",
+          "presentation": "two headless model fits side by side, dark left / cream right panels, 'vs' in red; brown jacket+wide jeans vs grey/blue-ombre jacket+black wide jeans"
+        },
+        {
+          "id": "DgaJRXwzrnU",
+          "views": "1.2M",
+          "hook": "Parachute",
+          "presentation": "single item: cream parachute pants cut-out on split dark/cream panel, small red label top-left, no price"
+        },
+        {
+          "id": "DfthSnmxjGa",
+          "views": "1.8M",
+          "hook": "His Move / Counter",
+          "presentation": "versus outfits (from 1 Dec scout)"
+        },
+        {
+          "id": "DgFmFFVxzZQ",
+          "views": "235K",
+          "hook": "Overshirt rotation",
+          "presentation": "real photo, black overshirt on hanger, white text overlay"
+        },
+        {
+          "id": "DgUHNBkxhcY",
+          "views": "154K",
+          "hook": "Her Ex vs You",
+          "presentation": "versus, maroon/cream jacket fits"
+        },
+        {
+          "id": "DgP2Ce-TUgz",
+          "views": "122K",
+          "hook": "Bomber Jacket",
+          "presentation": "poster: 3 bomber cut-outs on cream, maroon condensed title"
+        },
+        {
+          "id": "DgXkcAjzbvj",
+          "views": "95.3K",
+          "hook": "Myntra Pinterest outfit combo",
+          "presentation": "packaged polo held to camera + small outfit inset"
+        },
+        {
+          "id": "Df8-yYMzGCB",
+          "views": "79.8K",
+          "hook": "(not read)"
+        },
+        {
+          "id": "DgcmxdJxOiM",
+          "views": "59.7K",
+          "hook": "Clasp",
+          "presentation": "single jacket cut-out, split panel"
+        },
+        {
+          "id": "DgC9mPsxS1Y",
+          "views": "44.3K",
+          "hook": "Axe Midnight Oak under ₹1000",
+          "presentation": "paid fragrance promo with creator"
+        }
+      ]
     },
     {
-      "username": "mens__fashion_vibes",
-      "error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "username": "streetstyleforgents",
-      "error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "username": "tiptopgents",
-      "error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "username": "theformaledit",
-      "error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "username": "vishalkalra_",
-      "error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "username": "aftabkasmani_",
-      "error": "(#10) Application does not have permission for this action"
-    },
-    {
-      "username": "kinshukwearss",
-      "error": "(#10) Application does not have permission for this action"
+      "username": "(others)",
+      "note": "not visited this run (stopped after the security check)"
     }
+  ],
+  "web": [
+    "Apparel Resources: 'long, loose, loud' is denim's biggest 2026 trend",
+    "Tata Neu / Nobero / Bewakoof: parachute and baggy pants still pushed for 2026",
+    "Apparel Resources: pink as menswear accent colour fall 2026 (single source, not adopted)",
+    "Esquire India / Elle India winter 2026: overshirts, knits, quiet luxury (matches style.json)"
   ]
 }

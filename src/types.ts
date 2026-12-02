@@ -18,7 +18,7 @@ export type Item = {
 };
 
 export type Look = {
-  kind?: "outfit" | "finds" | "guess" | "pricedrop" | "steal" | "drop"; // non-outfit kinds: product-type reels, every item under `budget`
+  kind?: "outfit" | "finds" | "guess" | "pricedrop" | "steal" | "drop" | "versus"; // non-outfit kinds: product-type reels, every item under `budget`
   id: string; // "office-day1" — also the output file name
   hook: string; // first 2 seconds, max ~8 words
   subhook?: string; // small line under the hook, e.g. "kitne ka fit?"
@@ -37,5 +37,6 @@ export type Look = {
   priceDisplay?: "shown" | "dm-only";
   sceneSeconds?: number[]; // with a voiceover: length of each scene (hook, each item, end), stretched to fit its line // dm-only: no prices on screen, revealed in the DM after a LINK comment
   dmKeyword?: string;
+  sides?: string[]; // versus reels: the two fit names ("Her Ex" / "You"); default "Fit 1" / "Fit 2"
   type?: string;
 };

@@ -6,6 +6,7 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Indian guys ~18–28 on a budget. Promise: looks expensive, costs little.
 - Single trendy items (jackets, sweatshirts, hoodies, shirts, cargos, sneakers…), never expensive full outfits. Nobody buys a ₹10k outfit.
 - Exception, approved by Paras: the "Steal the look" series shows one cheap 3-piece look (top + bottom + shoes, total under the cap) where each piece is linked on its own. Don't fail it for being an outfit; do fail it if the pieces don't match the aesthetic in the hook.
+- The "Which fit wins?" (versus) series shows two cheap 3-piece fits side by side (each fit's total under the cap), each piece linked on its own; it opens on both fits (product from frame 0) and asks "comment 1 or 2". Don't fail it for being outfits; do fail it if a fit is missing a piece or a fit's total shown is over the cap. Side names come from a playful banter hook ("Her Ex vs You"), never insulting.
 - Budget-friendly per item. Nothing that breaks the "well priced" promise (no ₹2.5k sunglasses).
 - Variety: different styles and colours in one reel; never the same design in 4 colours; don't repeat a product type within ~3 days.
 
@@ -32,7 +33,7 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Show why it's a deal: big price sticker, the store's own MRP struck through with the % off, real "only N sizes left" when stock is low (only from live data).
 - Every reel gets a deliberate thumbnail (the grid frame with all products and prices), never Instagram's random frame.
 - The website must be visual too: the latest reel playing, photo tiles with prices that go straight to the store in one tap; no text-only lists.
-- Keep named series people can follow: Guess the price, Steal the look, Finds, Price drops. Add series that fit; drop ones that the numbers say don't work.
+- Keep named series people can follow: Guess the price, Steal the look, Finds, Price drops, Which fit wins (versus). Add series that fit; drop ones that the numbers say don't work.
 - Every channel funnels into the others: captions, the reel end card, the website, DMs and Telegram all point at each other (Telegram join is on every page).
 
 ## Links (Paras, 28 Nov 2026: long links look ugly and land on the homepage)

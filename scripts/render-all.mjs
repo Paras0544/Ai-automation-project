@@ -54,7 +54,7 @@ function writeCaption(look) {
     look.caption || look.hook,
     "",
     ...look.items.map((i, n) => `${finds ? `${n + 1}.` : "•"} ${i.name} – ₹${i.price.toLocaleString("en-IN")}${i.wasPrice ? ` (was ₹${i.wasPrice.toLocaleString("en-IN")} on ${i.wasDate})` : ""} (${i.store})`),
-    look.kind === "steal" ? `Full look: ₹${total.toLocaleString("en-IN")} · prices checked ${checked}` : finds ? `Prices checked ${checked}; they can change.` : `Total: ₹${total.toLocaleString("en-IN")}`,
+    look.kind === "versus" ? `Fit 1: ₹${look.items.slice(0, 3).reduce((s, i) => s + i.price, 0).toLocaleString("en-IN")} · Fit 2: ₹${look.items.slice(3).reduce((s, i) => s + i.price, 0).toLocaleString("en-IN")} · prices checked ${checked}` : look.kind === "steal" ? `Full look: ₹${total.toLocaleString("en-IN")} · prices checked ${checked}` : finds ? `Prices checked ${checked}; they can change.` : `Total: ₹${total.toLocaleString("en-IN")}`,
     "",
     look.cta,
     "🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)",
@@ -72,7 +72,7 @@ function writeCaption(look) {
 for (const file of files) {
   const fp = path.join(looksDir, file);
   const look = JSON.parse(fs.readFileSync(fp, "utf8"));
-  if (look.voiceover !== "on" || !look.kind || look.kind === "outfit") continue;
+  if (look.voiceover !== "on" || !look.kind || look.kind === "outfit" || look.kind === "versus") continue; // versus: no voiceover yet
   if (look.vo?.length && look.vo.every((v) => fs.existsSync(path.join(publicDir, v.src)))) continue;
   try {
     const { buildVoiceover } = await import("./lib/voiceover.mjs");
@@ -97,7 +97,7 @@ for (const file of files) {
   for (const file of files) {
     const fp = path.join(looksDir, file);
     const look = JSON.parse(fs.readFileSync(fp, "utf8"));
-    if (look.kind !== "drop") continue;
+    if (look.kind !== "drop" && look.kind !== "versus") continue;
     dropLooks.push([fp, look]);
     for (const it of look.items) {
       const rel = `cutout/${path.basename(it.image).replace(/\.[a-z]+$/i, "")}.png`;
