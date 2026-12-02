@@ -18,7 +18,7 @@
     "steal": {
       "weight": 1.0,
       "topic": "Steal the look: {type} under {cap}",
-      "cap": 4999,
+      "cap": 5499,
       "aesthetics": [
         "old money",
         "clean casual",
@@ -33,20 +33,21 @@
       "topic": "{Type} every man should have"
     }
   },
+  "_capsWhy": "2 Dec 2026 daily check: The Bear House ended its Black Friday sale (tees 999->1,049-1,199, flannels 899->1,329+, polos 999->1,359+, cargos 1,299->1,689). With the old caps only sweaters had enough products, so no reel could be planned. Caps raised to where the store now sells (still at/below its MRP). Weekly review: lower them again when a sale returns or a cheaper paying store is added. Steal cap 4,999 -> 5,499 for the same reason: cheapest Bear House sneakers went 2,279 -> 2,799, so no look fit under 4,999.",
   "caps": {
     "jacket": 2499,
     "hoodie": 1999,
-    "sweatshirt": 1499,
+    "sweatshirt": 2499,
     "sweater": 2999,
     "shacket": 2499,
-    "flannel": 1299,
-    "overshirt-linen": 1299,
-    "oxford": 1299,
-    "polo": 1299,
-    "oversized-tee": 799,
-    "cargo": 1499,
-    "jeans": 1799,
-    "trouser": 1299,
+    "flannel": 1999,
+    "overshirt-linen": 1999,
+    "oxford": 1999,
+    "polo": 1999,
+    "oversized-tee": 1499,
+    "cargo": 1999,
+    "jeans": 1999,
+    "trouser": 1999,
     "sneaker": 2499,
     "loafer": 2999,
     "co-ord": 1999

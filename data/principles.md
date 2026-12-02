@@ -64,4 +64,6 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Think ahead about consequences before he has to ask: if a change affects volume, catalogue depth, account safety, accuracy, compliance or cost, handle it in the same change.
 - Never rely on GitHub's cron timing: our own scheduler (Comment-to-DM loop + scripts/tick.sh) starts runs, and posting has a per-day ramp guard so a duplicate trigger can't over-post.
 - Every failure gets logged with its cause and fixed at the root; never silently drop work.
+- No posts between 00:00 and 08:00 IST: a late trigger renders, the reel waits for the next daytime run (2 Dec 2026: a reel went out at 03:40 IST).
+- Price caps follow what the paying store actually charges today. When a sale ends and a type empties out, adjust caps the same day so posting never stops, then pull them back down when prices fall (2 Dec 2026: Bear House's post-Black-Friday rise left 0 plannable reels).
 - Zero spend unless Paras approves it (he's open to a ₹500/month cap once the page earns).

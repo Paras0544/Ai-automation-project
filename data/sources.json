@@ -26,9 +26,10 @@
         "co-ord": "co-ords"
       },
       "maxPriceByType": {
-        "_why": "29 Nov 2026: Bear House sweaters and loafers had 0 items under ₹2,499 with enough sizes; knits and loafers are core winter trends, ₹2,999 still undercuts mall brands.",
+        "_why": "29 Nov 2026: Bear House sweaters and loafers had 0 items under ₹2,499 with enough sizes; knits and loafers are core winter trends, ₹2,999 still undercuts mall brands. 2 Dec 2026: sneakers too (all Bear House sneakers now over ₹2,499, which left steal-the-look with no footwear).",
         "sweater": 2999,
-        "loafer": 2999
+        "loafer": 2999,
+        "sneaker": 2999
       }
     },
     {

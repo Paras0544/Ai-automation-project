@@ -111,7 +111,7 @@ export function nextIdeas(count = 1) {
       }
       if (format === "pricedrop") {
         const n = candidatesFor("pricedrop", "any", 99999).length;
-        if (n >= minFor("pricedrop")) options.push({ format, type: "any", cap: 99999, score: fScore * fw * 1.2 });
+        if (n >= minFor("pricedrop") + 1) options.push({ format, type: "any", cap: 99999, score: fScore * fw * 1.2 });
         continue;
       }
       for (const [type, cap] of Object.entries(st.caps || {})) {

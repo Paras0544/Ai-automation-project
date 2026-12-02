@@ -70,6 +70,9 @@ async function ig(method, url, params) {
 // never post more than the ramp allows per IST day, and keep posts at least MIN_GAP_H apart.
 const RAMP = [["2026-12-12", 3], ["2026-12-05", 2], ["0000", 1]];
 const MIN_GAP_H = 3;
+// no posts in the dead of night (IST): 2 Dec 2026 a GitHub cron 18 h late posted a reel at 03:40 IST, when the
+// audience is asleep and the first-hour signals Instagram ranks on are weakest. The reel waits for the next run.
+const QUIET_IST = [0, 8]; // [from, to) hours
 export function rampAllowance(posted, strategy = {}, now = new Date()) {
   const istDay = (t) => new Date(Date.parse(t) + 5.5 * 36e5).toISOString().slice(0, 10);
   const today = istDay(now.toISOString());
@@ -77,8 +80,10 @@ export function rampAllowance(posted, strategy = {}, now = new Date()) {
   const cap = strategy.rampPaused ? 1 : RAMP.find(([from]) => today >= from)[1];
   const todayCount = times.filter((t) => istDay(t) === today).length;
   const gapH = times.length ? (now - Math.max(...times.map(Date.parse))) / 36e5 : Infinity;
-  const left = gapH < MIN_GAP_H ? 0 : Math.max(0, cap - todayCount);
-  return { left, cap, todayCount, gapH };
+  const istHour = new Date(now.getTime() + 5.5 * 36e5).getUTCHours();
+  const quiet = istHour >= QUIET_IST[0] && istHour < QUIET_IST[1];
+  const left = gapH < MIN_GAP_H || quiet ? 0 : Math.max(0, cap - todayCount);
+  return { left, cap, todayCount, gapH, quiet };
 }
 
 export async function postNext() {
@@ -88,6 +93,7 @@ export async function postNext() {
   try { strategy = JSON.parse(fs.readFileSync(path.join(paths.root, "data", "strategy.json"), "utf8")); } catch {}
   const ramp = rampAllowance(posted, strategy);
   if (!ramp.left && process.env.IG_IGNORE_RAMP !== "1") {
+    if (ramp.quiet) return console.log(`Instagram: quiet hours (${QUIET_IST[0]}:00-${QUIET_IST[1]}:00 IST), not posting now; the reel waits for the next run.`);
     return console.log(`Instagram: ramp guard: ${ramp.todayCount}/${ramp.cap} posted today (IST), last ${ramp.gapH.toFixed(1)} h ago (min ${MIN_GAP_H} h). Not posting.`);
   }
   const queue = fs

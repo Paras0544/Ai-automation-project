@@ -70,7 +70,14 @@ export function priceDrops(minPct = 10, days = 30) {
     const pct = Math.round(((top[1] - c.price) / top[1]) * 100);
     if (pct >= minPct && top[1] > c.price) out.push({ ...c, wasPrice: top[1], wasDate: top[0], dropPct: pct, trackedSince: pts[0][0] });
   }
-  return onePerStyle(out.sort((a, b) => b.dropPct - a.dropPct));
+  // same style rules as finds (2 Dec 2026: the only "drops" were 3 slim-fit formal trousers, which are out)
+  return onePerStyle(
+    out
+      .filter((c) => (c.sizesInStock ?? 9) >= 4)
+      .map((c) => ({ ...c, style: styleOf(c) }))
+      .filter((c) => c.style.verdict !== "out")
+      .sort((a, b) => b.dropPct - a.dropPct),
+  );
 }
 
 const S = (type, extra = {}) => ({ type, ...extra });
@@ -81,7 +88,9 @@ const schema = S("OBJECT", {
     caption: S("STRING", { description: "1 short line, Hinglish ok, no prices, no hashtags" }),
     hashtags: S("ARRAY", { items: S("STRING"), description: "5 hashtags without #" }),
     picks: S("ARRAY", {
-      minItems: MIN_FINDS,
+      // 3 = the smallest format minimum (guess/drop/pricedrop/steal); validate() enforces each format's own.
+      // minItems 4 with only 3 price drops made Gemini repeat a product until the reel was skipped (1-2 Dec 2026)
+      minItems: 3,
       maxItems: MAX_FINDS,
       items: S("OBJECT", {
         properties: {
@@ -132,6 +141,9 @@ export function hookProblem(hook = "", topic = "") {
 }
 
 function validate(ai, byId, cap, need = MIN_FINDS, format = "finds", topic = "") {
+  // a repeated id is dropped rather than failing the whole reel; the count check below still applies
+  const once = new Set();
+  if (ai?.picks) ai.picks = ai.picks.filter((p) => (once.has(p?.id) ? false : once.add(p?.id)));
   const picks = ai?.picks || [];
   const hp = hookProblem(ai?.hook, topic);
   if (hp) return hp;
@@ -191,7 +203,7 @@ export function candidatesFor(format, types, cap) {
     const cats = ["top", "bottom", "footwear"];
     // a jacket / sweater / hoodie (catalog "outerwear") is the look's top piece: without this, "winter layers"
     // could only ever pick shirts (30 Nov 2026: a checked shirt under a "winter fit" hook)
-    const every = findsCandidates("any", 2499).map((c) => (c.category === "outerwear" ? { ...c, category: "top" } : c)).map((c) => ({ ...c, fit: aestheticFit(c, types) }));
+    const every = findsCandidates("any", 2999).map((c) => (c.category === "outerwear" ? { ...c, category: "top" } : c)).map((c) => ({ ...c, fit: aestheticFit(c, types) }));
     const pool = Object.fromEntries(cats.map((k) => {
       const inCat = every.filter((c) => c.category === k);
       const good = inCat.filter((c) => c.fit >= 1);
