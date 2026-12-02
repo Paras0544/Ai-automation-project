@@ -1,0 +1,129 @@
+{
+  "id": "guess-the-price-oversized-tees",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: oversized tees",
+  "type": "oversized-tee",
+  "budget": 1499,
+  "hook": "She: your oversized tees look super cheap",
+  "subhook": "guess the prices right now",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Guess the price of these oversized tees under ₹1,499",
+  "hashtags": [
+    "streetwear",
+    "oversizedtee",
+    "budgetfit"
+  ],
+  "hookStyle": "banter",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-02T05:24:48.506Z",
+  "createdAt": "2026-12-02T05:24:48.506Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-bril-cr",
+      "name": "Cream Relax Fit Crew Neck T-Shirt",
+      "why": "Pair with relaxed trousers",
+      "store": "The Bear House",
+      "price": 1499,
+      "image": "catalog/thebearhouse-bril-cr.jpg",
+      "url": "https://thebearhouse.com/products/bril-cr",
+      "productTitle": "Cream Relax Fit Crew Neck T-Shirt with Embroidered Floral & “Le Soleil” Detail",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1999
+    },
+    {
+      "catalogId": "thebearhouse-palix-bk",
+      "name": "Black Oversized Crew Neck T-Shirt",
+      "why": "Layer with dark denim",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-palix-bk.jpg",
+      "url": "https://thebearhouse.com/products/palix-bk",
+      "productTitle": "Black Oversized Crew Neck T-Shirt with Tonal Embroidered",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 2299
+    },
+    {
+      "catalogId": "thebearhouse-spire-bk",
+      "name": "Grey Oversized Acid Wash T-Shirt",
+      "why": "Style with cargo pants",
+      "store": "The Bear House",
+      "price": 1499,
+      "image": "catalog/thebearhouse-spire-bk.jpg",
+      "url": "https://thebearhouse.com/products/spire-bk",
+      "productTitle": "Grey Oversized Acid Wash T-Shirt with “Bear Amore” Chenille Patch",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 1999
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.9,
+    3.94,
+    3.77,
+    3.53,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/guess-the-price-oversized-tees-0.wav",
+      "from": 0.1,
+      "seconds": 2.55,
+      "text": "She: your oversized tees look super cheap."
+    },
+    {
+      "src": "vo/guess-the-price-oversized-tees-1.wav",
+      "from": 3,
+      "seconds": 3.59,
+      "text": "Cream वाला basic tee simple पर एकदम clean लगता है, guess the price."
+    },
+    {
+      "src": "vo/guess-the-price-oversized-tees-2.wav",
+      "from": 6.94,
+      "seconds": 3.42,
+      "text": "Black oversized tee casual hangout के लिए perfect है, price batao."
+    },
+    {
+      "src": "vo/guess-the-price-oversized-tees-3.wav",
+      "from": 10.71,
+      "seconds": 3.18,
+      "text": "Grey acid wash वाला vibe एकदम अलग देता है, guess karo price."
+    },
+    {
+      "src": "vo/guess-the-price-oversized-tees-4.wav",
+      "from": 14.24,
+      "seconds": 2.69,
+      "text": "Comment LINK aur saare tees grab karlo jaldi."
+    }
+  ],
+  "music": "music/audio_66bec2a500.mp3",
+  "coverSeconds": 16.87,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the final grid image maintains high contrast on mobile screens for price tags.",
+      "Verify affiliate link redirection timing before publication to maximize conversion."
+    ],
+    "at": "2026-12-02T05:33:12.718Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-oversized-tees.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-oversized-tees.cover.jpg",
+  "postCaption": "Guess the price of these oversized tees under ₹1,499\n\n1. Cream Relax Fit Crew Neck T-Shirt – ₹1,499 (The Bear House)\n2. Black Oversized Crew Neck T-Shirt – ₹1,494 (The Bear House)\n3. Grey Oversized Acid Wash T-Shirt – ₹1,499 (The Bear House)\nPrices checked 2 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#streetwear #oversizedtee #budgetfit",
+  "publishedAt": "2026-12-02T05:33:14.677Z"
+}

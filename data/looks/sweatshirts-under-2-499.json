@@ -1,0 +1,151 @@
+{
+  "id": "sweatshirts-under-2-499",
+  "kind": "finds",
+  "format": "finds",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweatshirts under ₹2,499",
+  "type": "sweatshirt",
+  "budget": 2499,
+  "hook": "She: you have zero fashion sense",
+  "subhook": "ye sweatshirts sab badal dengi",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "minimalist and trendy sweatshirts for men",
+  "hashtags": [
+    "menswear",
+    "sweatshirts",
+    "streetstyle",
+    "winterfashion",
+    "mensfashion"
+  ],
+  "hookStyle": "banter",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-02T05:24:21.319Z",
+  "createdAt": "2026-12-02T05:24:21.319Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-pharoh",
+      "name": "Black High-Neck Knitted Sweatshirt",
+      "why": "pair with relaxed charcoal denim",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-pharoh.jpg",
+      "url": "https://thebearhouse.com/products/pharoh",
+      "productTitle": "Black Relaxed Fit High-Neck Knitted Sweatshirt with Classic Stripe Design",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 5,
+      "mrp": 1999
+    },
+    {
+      "catalogId": "thebearhouse-philis-dkbr",
+      "name": "Dark Brown Graphic Crew-Neck Sweatshirt",
+      "why": "style with cream wide trousers",
+      "store": "The Bear House",
+      "price": 2499,
+      "image": "catalog/thebearhouse-philis-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/philis-dkbr",
+      "productTitle": "Dark Brown Relaxed Fit Graphic Crew-Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 5
+    },
+    {
+      "catalogId": "thebearhouse-briz",
+      "name": "Olive High Neck Sweatshirt",
+      "why": "layer with a plain tee",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-briz.jpg",
+      "url": "https://thebearhouse.com/products/briz",
+      "productTitle": "Olive Solid Relax Fit High Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-blend",
+      "name": "White Printed Relaxed Fit Hoodie",
+      "why": "pair with baggy blue jeans",
+      "store": "The Bear House",
+      "price": 2099,
+      "image": "catalog/thebearhouse-blend.jpg",
+      "url": "https://thebearhouse.com/products/blend",
+      "productTitle": "Men White Printed Relaxed Fit Hoodie",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "mrp": 2999
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.66,
+    2.31,
+    3.05,
+    2.76,
+    3.17,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweatshirts-under-2-499-0.wav",
+      "from": 0.1,
+      "seconds": 3.31,
+      "text": "जब वो कहे zero fashion sense, try करो ये outfits."
+    },
+    {
+      "src": "vo/sweatshirts-under-2-499-1.wav",
+      "from": 3.76,
+      "seconds": 1.96,
+      "text": "ये black high neck तुम्हें sharp look देगा."
+    },
+    {
+      "src": "vo/sweatshirts-under-2-499-2.wav",
+      "from": 6.07,
+      "seconds": 2.7,
+      "text": "Dark brown graphic वाला casual outings पर best है."
+    },
+    {
+      "src": "vo/sweatshirts-under-2-499-3.wav",
+      "from": 9.12,
+      "seconds": 2.41,
+      "text": "Winter layering में olive high neck कमाल लगेगा."
+    },
+    {
+      "src": "vo/sweatshirts-under-2-499-4.wav",
+      "from": 11.88,
+      "seconds": 2.82,
+      "text": "White printed hoodie पहनकर ultimate relaxed vibe मिलेगी."
+    },
+    {
+      "src": "vo/sweatshirts-under-2-499-5.wav",
+      "from": 15.05,
+      "seconds": 2.43,
+      "text": "Prices और links के लिए comment में LINK लिखो."
+    }
+  ],
+  "music": "music/audio_6e481a0b9e.mp3",
+  "coverSeconds": 17.67,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure prices and exact links are verified and ready for DM delivery to maintain momentum from the high comment engagement.",
+      "Monitor audience retention on the hook frame to confirm the text overlay drives sufficient watch time before the product cutouts appear."
+    ],
+    "at": "2026-12-02T05:31:34.171Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-under-2-499.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-under-2-499.cover.jpg",
+  "postCaption": "minimalist and trendy sweatshirts for men\n\n1. Black High-Neck Knitted Sweatshirt – ₹1,299 (The Bear House)\n2. Dark Brown Graphic Crew-Neck Sweatshirt – ₹2,499 (The Bear House)\n3. Olive High Neck Sweatshirt – ₹1,819 (The Bear House)\n4. White Printed Relaxed Fit Hoodie – ₹2,099 (The Bear House)\nPrices checked 2 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#menswear #sweatshirts #streetstyle #winterfashion #mensfashion",
+  "publishedAt": "2026-12-02T05:33:15.750Z"
+}

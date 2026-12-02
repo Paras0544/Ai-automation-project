@@ -27,3 +27,5 @@ Guess the price: flannel shirts | flannel | 1299 | guess  ->  guess-the-price-fl
 Steal the look: date night under ₹4,999 | date night | 4999 | steal  ->  steal-the-look-date-night-under-4-999
 Steal the look: old money under ₹4,999 | old money | 4999 | steal  ->  steal-the-look-old-money-under-4-999
 Guess the price: sneakers | sneaker | 2499 | guess  ->  guess-the-price-sneakers
+Sweatshirts under ₹2,499 | sweatshirt | 2499 | finds  ->  sweatshirts-under-2-499
+Guess the price: oversized tees | oversized-tee | 1499 | guess  ->  guess-the-price-oversized-tees
