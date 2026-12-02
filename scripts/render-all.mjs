@@ -110,6 +110,55 @@ for (const file of files) {
     const r = spawnSync("python3", [path.join(root, "scripts", "cutout.py"), ...jobs.flat()], { encoding: "utf8", timeout: 600000 });
     console.log(`  cut-outs: ${(r.stdout || "").split("\n").filter((l) => l.startsWith("cutout ok")).length}/${jobs.length}${r.status ? ` (${(r.stderr || "").trim().split("\n").pop()})` : ""}`);
   }
+  // versus: a shoe tile must show shoes. Store galleries often open on a full-body shot, so the "loafers"
+  // tile showed jeans (2 Dec 2026 preview). When the footwear cut-out is missing or taller than wide, try the
+  // product's other photos (Shopify /products/<handle>.js) until one cuts out as a wide shoe shot.
+  for (const [fp, look] of dropLooks) {
+    if (look.kind !== "versus") continue;
+    const sharp = (await import("sharp")).default;
+    const { download } = await import("./lib/scrape.mjs");
+    const { spawnSync } = await import("node:child_process");
+    const isWide = async (rel) => {
+      if (!rel || !fs.existsSync(path.join(publicDir, rel))) return false;
+      const m = await sharp(path.join(publicDir, rel)).metadata();
+      return m.width >= m.height * 1.1;
+    };
+    const own = (it) => `cutout/${path.basename(it.image).replace(/\.[a-z]+$/i, "")}.png`;
+    let changed = false;
+    for (const it of look.items) {
+      if (it.category !== "footwear" || !it.url || (await isWide(own(it)))) continue;
+      let gallery = [];
+      try {
+        const u = new URL(it.url);
+        const res = await fetch(`${u.origin}${u.pathname.replace(/\/$/, "")}.js`);
+        gallery = ((await res.json()).images || []).map((s) => (s.startsWith("//") ? "https:" + s : s)).slice(1, 7);
+      } catch (e) {
+        console.log(`  shoe photo: couldn't read gallery for ${it.name} (${e.message})`);
+      }
+      for (const [k, src] of gallery.entries()) {
+        const base = `${path.basename(it.image).replace(/\.[a-z]+$/i, "")}-g${k + 1}`;
+        const jpg = path.join(publicDir, "catalog", `${base}.jpg`);
+        try {
+          if (!fs.existsSync(jpg)) {
+            await download(src, jpg + ".src");
+            await sharp(jpg + ".src").resize({ width: 900, withoutEnlargement: true }).flatten({ background: "#ffffff" }).jpeg({ quality: 84 }).toFile(jpg);
+            fs.rmSync(jpg + ".src", { force: true });
+          }
+          const rel = `cutout/${base}.png`;
+          if (!fs.existsSync(path.join(publicDir, rel))) spawnSync("python3", [path.join(root, "scripts", "cutout.py"), jpg, path.join(publicDir, rel)], { encoding: "utf8", timeout: 120000 });
+          if (await isWide(rel)) {
+            it.image = `catalog/${base}.jpg`;
+            changed = true;
+            console.log(`  shoe photo: ${it.name} -> gallery image ${k + 2}`);
+            break;
+          }
+        } catch (e) {
+          console.log(`  shoe photo: gallery image ${k + 2} failed (${e.message.split("\n")[0]})`);
+        }
+      }
+    }
+    if (changed) fs.writeFileSync(fp, JSON.stringify(look, null, 2) + "\n");
+  }
   for (const [fp, look] of dropLooks) {
     let changed = false;
     for (const it of look.items) {
