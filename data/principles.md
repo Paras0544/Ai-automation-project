@@ -58,7 +58,8 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - What Instagram ranks: watch time, sends (shares) per reach, likes per reach, originality. Optimise for those, not vanity.
 - Rotate formats (finds / guess the price / price drops, more as they prove out) and test hooks, hashtags, music, voiceover; let the numbers decide.
 - Background music only if licensed for commercial social use; never copyrighted songs. Instagram's trending audio can't be added via the API.
-- Account safety first: the account is new and was flagged once. Ramp posting slowly (1 → 2 → 3/day), no follow/unfollow tricks, no ads. Pause the ramp if flagged.
+- Account safety first: the account is new and was restricted (1 Dec 2026) then locked by a security check (2 Dec 2026, right after the browser scout opened a reel page). Don't browse Instagram with the business account from automation; research uses web sources and grids at most. When the API can't load the account, stop retrying fast, pause the ramp and tell Paras the same day.
+- Ramp posting slowly (1 → 2 → 3/day), no follow/unfollow tricks, no ads. Pause the ramp if flagged.
 
 ## Running the system
 - Paras's time is the scarcest resource. Ask him only for things only he can do (logins, legal agreements, payouts) and batch them.

@@ -105,8 +105,8 @@
     },
     "_price_note": "'dm-only' hides prices on screen (revealed in the DM after a LINK comment), learned from @linen_alchemy (31.9K 'Link' comments on one reel). Only used when comment-to-DM is on, on finds + drop reels."
   },
-  "rampPaused": false,
-  "_ramp": "Capped at 2/day (09:17 and 19:17 IST) from 1 Dec 2026: a hit reel matters more than volume (@linen_alchemy: 65.8K followers from 71 posts). Set rampPaused true to hold at 1/day.",
+  "rampPaused": true,
+  "_ramp": "PAUSED 3 Dec 2026: Instagram locked the account with a security check on 2 Dec (API returns does-not-exist for the account and every reel). Unpause only after a week of normal posting once Paras clears it. Capped at 2/day (09:17 and 19:17 IST) from 1 Dec 2026: a hit reel matters more than volume (@linen_alchemy: 65.8K followers from 71 posts). Set rampPaused true to hold at 1/day.",
   "dm": {
     "enabled": true,
     "keyword": "LINK",

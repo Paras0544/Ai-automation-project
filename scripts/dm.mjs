@@ -4,6 +4,7 @@
 // State: data/learning/dm.json (comments already handled, counts per reel for the learning loop).
 import fs from "node:fs";
 import path from "node:path";
+import os from "node:os";
 import { paths } from "./lib/env.mjs";
 import { affiliateUrl, affiliateConfig } from "./lib/affiliate.mjs";
 import { bestLink } from "./lib/shortlinks.mjs";
@@ -60,17 +61,25 @@ if (!token || !IG_USER) {
   const posted = readJson(postedFile, {});
   const cfg = affiliateConfig();
   const weekAgo = Date.now() - 7 * 864e5;
-  let sent = 0, seen = 0;
-  for (const [lookId, p] of Object.entries(posted)) {
+  let sent = 0, seen = 0, reads = 0, gone = 0;
+  // When Instagram locks the account (security check, 2 Dec 2026) every media read fails with "does not exist".
+  // Hammering a locked account every 3 min looks like a bot, so back off to one probe per 30 min until it's back.
+  const probeFile = path.join(os.tmpdir(), "wellpriced-dm-probe");
+  const lastProbe = Number(readJson(probeFile, 0)) || 0;
+  const skip = state.accountBlocked && Date.now() - lastProbe < 30 * 60e3;
+  if (skip) console.log(`DM: Instagram account unavailable since ${state.accountBlocked.since}; next probe within 30 min.`);
+  for (const [lookId, p] of skip ? [] : Object.entries(posted)) {
     const mediaId = p.instagram?.id;
     if (!mediaId || Date.parse(p.instagram.at) < weekAgo) continue; // private replies only allowed for 7 days
     const lookFile = path.join(paths.looks, `${lookId}.json`);
     if (!fs.existsSync(lookFile)) continue;
     const look = readJson(lookFile, null);
     let comments = [];
+    reads++;
     try {
       comments = (await ig("GET", `${API}/${mediaId}/comments`, { fields: "id,text,timestamp,username,from", limit: 50 })).data || [];
     } catch (e) {
+      if (/does not exist|cannot be loaded/i.test(e.message)) gone++;
       console.log(`  ${lookId}: couldn't read comments (${e.message})`);
       continue;
     }
@@ -93,6 +102,16 @@ if (!token || !IG_USER) {
         state.errors = [...(state.errors || []), { at: new Date().toISOString(), error: e.message.slice(0, 200) }].slice(-20);
         console.log(`✗ DM failed on ${lookId}: ${e.message}`);
       }
+    }
+  }
+  if (!skip && reads) {
+    if (gone === reads) {
+      state.accountBlocked ||= { since: new Date().toISOString() };
+      fs.writeFileSync(probeFile, String(Date.now()));
+      console.log("::warning::Instagram can't load any of our reels: the account is likely locked by a security check (open the Instagram app to clear it).");
+    } else if (state.accountBlocked) {
+      console.log(`DM: Instagram account reachable again (was blocked since ${state.accountBlocked.since}).`);
+      delete state.accountBlocked;
     }
   }
   fs.mkdirSync(path.dirname(stateFile), { recursive: true });
