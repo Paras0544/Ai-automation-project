@@ -1,0 +1,125 @@
+{
+  "id": "steal-the-look-streetwear-under-5-499",
+  "kind": "steal",
+  "format": "steal",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Steal the look: streetwear under ₹5,499",
+  "type": "streetwear",
+  "budget": 5499,
+  "hook": "Streetwear fit under ₹5,499",
+  "subhook": "clean korean minimal vibe",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Complete streetwear look for everyday wear.",
+  "hashtags": [],
+  "hookStyle": "identity",
+  "hashtagStyle": "none",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-03T03:26:37.483Z",
+  "createdAt": "2026-12-03T03:26:37.483Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-bril-cr",
+      "name": "Cream Relax Fit Crew Neck",
+      "why": "Layer under an open jacket",
+      "store": "The Bear House",
+      "price": 1499,
+      "image": "catalog/thebearhouse-bril-cr.jpg",
+      "url": "https://thebearhouse.com/products/bril-cr",
+      "productTitle": "Cream Relax Fit Crew Neck T-Shirt with Embroidered Floral & “Le Soleil” Detail",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1999
+    },
+    {
+      "catalogId": "thebearhouse-car-sara",
+      "name": "Grey Textured Waffle Cargo Pants",
+      "why": "Pair with relaxed tees",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-car-sara.jpg",
+      "url": "https://thebearhouse.com/products/car-sara",
+      "productTitle": "Grey Textured Waffle Weave Straight Fit Cargo Pants with Flap Pockets",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699
+    },
+    {
+      "catalogId": "thebearhouse-beardrift-ow",
+      "name": "Off White Canvas Sneakers",
+      "why": "Style with neutral cargos",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-beardrift-ow.jpg",
+      "url": "https://thebearhouse.com/products/beardrift-ow",
+      "productTitle": "Off White Lace-Up Canvas Casual Panels Sneakers with TPR Gum Sole",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    5.4,
+    2.65,
+    2.8,
+    3.05,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-499-0.wav",
+      "from": 0.1,
+      "seconds": 5.05,
+      "text": "Streetwear fit under ₹5,499 जो सच में vibe देगा."
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-499-1.wav",
+      "from": 5.5,
+      "seconds": 2.3,
+      "text": "Cream वाला crew neck चौदह सौ निनानवे का है."
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-499-2.wav",
+      "from": 8.15,
+      "seconds": 2.45,
+      "text": "Grey cargo pants तेरह सौ उनसठ की पड़ेंगी."
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-499-3.wav",
+      "from": 10.95,
+      "seconds": 2.7,
+      "text": "Off-white sneakers पच्चीस सौ निनानवे में मिल जाएंगे."
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-499-4.wav",
+      "from": 14,
+      "seconds": 2.49,
+      "text": "COMMENT link लिखो अगर ये outfits चाहिए ब्रो."
+    }
+  ],
+  "music": "music/audio_9b5def363d.mp3",
+  "coverSeconds": 16.63,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the final grid layout aligns seamlessly with the aesthetic of the first frame.",
+      "Verify that the total price on screen matches the exact sum of individual product prices.",
+      "Maintain high engagement by testing similar high-contrast hooks in upcoming reels."
+    ],
+    "at": "2026-12-03T03:29:54.512Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-streetwear-under-5-499.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-streetwear-under-5-499.cover.jpg",
+  "postCaption": "Complete streetwear look for everyday wear.\n\n1. Cream Relax Fit Crew Neck – ₹1,499 (The Bear House)\n2. Grey Textured Waffle Cargo Pants – ₹1,359 (The Bear House)\n3. Off White Canvas Sneakers – ₹2,599 (The Bear House)\nFull look: ₹5,457 · prices checked 3 Dec\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.",
+  "publishedAt": "2026-12-03T03:29:58.316Z"
+}

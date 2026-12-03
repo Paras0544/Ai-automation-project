@@ -82,6 +82,11 @@
         "comments": 2,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-03T03:30:01.837Z",
+        "ageH": 110,
+        "_error": "Unsupported get request. Object with ID '18143962642725440' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "guess",
@@ -93,7 +98,8 @@
     "hook": "pov",
     "hashtags": "niche-3",
     "voiceover": "off",
-    "price": "shown"
+    "price": "shown",
+    "score": 0
   },
   "trousers-under-1-299": {
     "mediaId": "17914934457665607",
@@ -162,6 +168,11 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-03T03:30:02.819Z",
+        "ageH": 95,
+        "_error": "Unsupported get request. Object with ID '17914934457665607' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "finds",
@@ -173,7 +184,8 @@
     "hook": "question",
     "hashtags": "mixed-5",
     "voiceover": "off",
-    "price": "shown"
+    "price": "shown",
+    "score": 0
   },
   "steal-the-look-winter-layers-under-4-999": {
     "mediaId": "18135888844763598",
@@ -226,6 +238,11 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-03T03:30:03.883Z",
+        "ageH": 72,
+        "_error": "Unsupported get request. Object with ID '18135888844763598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -237,7 +254,8 @@
     "hook": "question",
     "hashtags": "none",
     "voiceover": "off",
-    "price": "shown"
+    "price": "shown",
+    "score": 0
   },
   "steal-the-look-old-money-under-4-999": {
     "mediaId": "18091535843297886",
@@ -274,6 +292,11 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-03T03:30:04.812Z",
+        "ageH": 48,
+        "_error": "Unsupported get request. Object with ID '18091535843297886' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -314,6 +337,11 @@
         "comments": 0,
         "_limited": true,
         "_error": "(#10) Application does not have permission for this action"
+      },
+      {
+        "at": "2026-12-03T03:30:05.856Z",
+        "ageH": 29,
+        "_error": "Unsupported get request. Object with ID '18114184649268856' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "finds",

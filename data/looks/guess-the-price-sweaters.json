@@ -1,0 +1,87 @@
+{
+  "id": "guess-the-price-sweaters",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: sweaters",
+  "type": "sweater",
+  "budget": 2999,
+  "hook": "Bet you cannot guess these sweater prices",
+  "subhook": "pehle guess karo fir dekho",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Sahi price guess kiya ya nahi comment karo",
+  "hashtags": [
+    "sweaters",
+    "winterwear",
+    "streetwearindia"
+  ],
+  "hookStyle": "bold-claim",
+  "hashtagStyle": "niche-3",
+  "voiceover": "off",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-03T03:20:52.944Z",
+  "createdAt": "2026-12-03T03:20:52.944Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-vicente-bk",
+      "name": "Black Oversized Ribbed Sweater",
+      "why": "Pair with black baggy jeans",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-vicente-bk.jpg",
+      "url": "https://thebearhouse.com/products/vicente-bk",
+      "productTitle": "Black Elevated Oversized Ribbed Sweater with Half-Zip High Neck",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 4
+    },
+    {
+      "catalogId": "thebearhouse-sharru-bg",
+      "name": "Beige Off White Oversized Sweater",
+      "why": "Style with dark grey trousers",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-sharru-bg.jpg",
+      "url": "https://thebearhouse.com/products/sharru-bg",
+      "productTitle": "Beige & Off White Oversized Drop Shoulder Sweater with Colorblock Argyle Pattern",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6
+    },
+    {
+      "catalogId": "thebearhouse-narmer-dsbl",
+      "name": "Dusky Blue Flat Knit Sweater",
+      "why": "Match with white relaxed pants",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-narmer-dsbl.jpg",
+      "url": "https://thebearhouse.com/products/narmer-dsbl",
+      "productTitle": "Dusky Blue Regular Fit Half-Zip Fit Flat Knit Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6
+    }
+  ],
+  "flags": [],
+  "voiceoverError": "voice split looks wrong (\"Beige off-white piece, casual hangouts पर smart लगेगा, guess करो price?\" got 0.77 s)",
+  "music": "music/audio_9b5def363d.mp3",
+  "coverSeconds": 12.53,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the final pricing grid font size matches the rest of the brand aesthetic",
+      "Keep testing whether hiding prices drives higher DM engagement compared to showing them upfront"
+    ],
+    "at": "2026-12-03T03:28:20.806Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-sweaters.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-sweaters.cover.jpg",
+  "postCaption": "Sahi price guess kiya ya nahi comment karo\n\n1. Black Oversized Ribbed Sweater – ₹2,799 (The Bear House)\n2. Beige Off White Oversized Sweater – ₹2,599 (The Bear House)\n3. Dusky Blue Flat Knit Sweater – ₹2,599 (The Bear House)\nPrices checked 3 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#sweaters #winterwear #streetwearindia",
+  "publishedAt": "2026-12-03T03:29:56.931Z"
+}

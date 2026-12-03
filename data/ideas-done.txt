@@ -29,3 +29,5 @@ Steal the look: old money under ₹4,999 | old money | 4999 | steal  ->  steal-t
 Guess the price: sneakers | sneaker | 2499 | guess  ->  guess-the-price-sneakers
 Sweatshirts under ₹2,499 | sweatshirt | 2499 | finds  ->  sweatshirts-under-2-499
 Guess the price: oversized tees | oversized-tee | 1499 | guess  ->  guess-the-price-oversized-tees
+Guess the price: sweaters | sweater | 2999 | guess  ->  guess-the-price-sweaters
+Steal the look: streetwear under ₹5,499 | streetwear | 5499 | steal  ->  steal-the-look-streetwear-under-5-499
