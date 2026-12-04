@@ -36,7 +36,9 @@ FAIL the reel (pass=false) if ANY of these is true:
 - a label's colour or garment type clearly doesn't match its photo
 - a price shown on screen is above the price cap, or prices/labels are missing
 - it looks cheap, cluttered or spammy, or breaks the brand standards below
-Otherwise pass=true. Be strict but don't invent problems you can't see.
+${look.priceDisplay === "dm-only" ? `This reel is in the "prices in DM" experiment: prices are deliberately replaced by "Price in DM" / "Comment" labels. Do NOT fail it for missing prices; product names must still be readable.
+` : ""}${look.kind === "versus" ? `This is a "Which fit wins?" reel: two complete 3-piece outfits by design (see brand standards); judge each fit against the hook's aesthetic.
+` : ""}Otherwise pass=true. Be strict but don't invent problems you can't see.
 
 Brand standards:
 ${principles.slice(0, 8000)}`;

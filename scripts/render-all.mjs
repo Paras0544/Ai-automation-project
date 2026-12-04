@@ -212,7 +212,9 @@ for (const file of files) {
       const f = (sec) => Math.round(sec * composition.fps);
       const frames = [
         [f(1.0), path.join(outDir, `${look.id}.qc-hook.jpg`)],
-        [f(1.7 + (look.kind === "guess" ? 2.2 : 1.4)), path.join(outDir, `${look.id}.qc-card.jpg`)],
+        // first product card, sampled once its entrance animation has settled (versus/drop scenes start with a
+        // spring-in, so sampling 0.1 s into the scene showed a blank panel and failed both versus reels, 3-4 Dec)
+        [f(look.kind === "versus" ? 3.0 + 1.6 : look.kind === "drop" ? 2.6 + 1.0 : 1.7 + (look.kind === "guess" ? 2.2 : 1.4)), path.join(outDir, `${look.id}.qc-card.jpg`)],
       ];
       for (const [frame, output] of frames) await renderStill({ composition, serveUrl, inputProps: look, output, frame, imageFormat: "jpeg", jpegQuality: 70, browserExecutable });
       const qc = await qcReel(look, [...frames.map(([, o]) => o), path.join(outDir, `${look.id}.cover.jpg`)]);
