@@ -33,3 +33,5 @@ Guess the price: sweaters | sweater | 2999 | guess  ->  guess-the-price-sweaters
 Steal the look: streetwear under ₹5,499 | streetwear | 5499 | steal  ->  steal-the-look-streetwear-under-5-499
 Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual
 Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have
+Which fit wins: date night | date night | 5499 | versus  ->  which-fit-wins-date-night
+Steal the look: office smart under ₹5,499 | office smart | 5499 | steal  ->  steal-the-look-office-smart-under-5-499

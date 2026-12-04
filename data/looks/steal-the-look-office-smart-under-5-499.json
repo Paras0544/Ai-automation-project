@@ -1,0 +1,131 @@
+{
+  "id": "steal-the-look-office-smart-under-5-499",
+  "kind": "steal",
+  "format": "steal",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Steal the look: office smart under ₹5,499",
+  "type": "office smart",
+  "budget": 5499,
+  "hook": "Steal this office smart fit under ₹5,499",
+  "subhook": "minimal office drip on budget",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "pleated trousers flannel shirt and tassel loafers combo",
+  "hashtags": [
+    "officewear",
+    "smartcasual",
+    "mensfit"
+  ],
+  "hookStyle": "bold-claim",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-04T04:54:01.331Z",
+  "createdAt": "2026-12-04T04:54:01.331Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-uber",
+      "name": "Men Slim Flannel Casual Shirt",
+      "why": "tuck in for clean look",
+      "store": "The Bear House",
+      "price": 1199,
+      "image": "catalog/thebearhouse-uber.jpg",
+      "url": "https://thebearhouse.com/products/uber",
+      "productTitle": "Men Slim Flannel Button-Down Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-rehan-bk",
+      "name": "Black White Pleated Formal Trousers",
+      "why": "pairs well with casual shirts",
+      "store": "The Bear House",
+      "price": 1424,
+      "image": "catalog/thebearhouse-rehan-bk.jpg",
+      "url": "https://thebearhouse.com/products/rehan-bk",
+      "productTitle": "Black & White Woven Check Regular Fit Pleated Formal Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1899
+    },
+    {
+      "catalogId": "thebearhouse-krolo-gy",
+      "name": "Grey Suede Slip-On Loafers",
+      "why": "completes smart office vibe",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-krolo-gy.jpg",
+      "url": "https://thebearhouse.com/products/krolo-gy",
+      "productTitle": "Grey Suede Slip-On Loafers with Tassel Accent",
+      "type": "loafer",
+      "category": "footwear",
+      "sizesInStock": 6
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.17,
+    3.16,
+    3.67,
+    2.92,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-499-0.wav",
+      "from": 0.1,
+      "seconds": 2.82,
+      "text": "साढ़े पांच हजार के अंदर ये office fit steal करो."
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-499-1.wav",
+      "from": 3.27,
+      "seconds": 2.81,
+      "text": "ये slim flannel ग्यारह सौ निन्यानवे में sharp लगेगी."
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-499-2.wav",
+      "from": 6.43,
+      "seconds": 3.32,
+      "text": "चौदह सौ चौबीस में black white pleated trousers classy दिखेंगे."
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-499-3.wav",
+      "from": 10.1,
+      "seconds": 2.57,
+      "text": "grey suede loafers पच्चीस सौ निन्यानवे में best लगेंगे."
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-499-4.wav",
+      "from": 13.02,
+      "seconds": 2.32,
+      "text": "direct links के लिए अभी LINK comment करो."
+    }
+  ],
+  "music": "music/audio_61e89c3339.mp3",
+  "coverSeconds": 15.67,
+  "qc": {
+    "pass": false,
+    "score": 3,
+    "issues": [
+      "The image for the ₹2,599 item is badly cropped for shoes, focusing mostly on blue quilted trousers instead of the footwear.",
+      "Casual plaid flannel and blue quilted wide pants do not match the promised 'office smart fit' aesthetic."
+    ],
+    "improvements": [
+      "Crop shoe images to highlight the footwear clearly rather than showing mostly trousers.",
+      "Ensure all pieces fit the titled aesthetic (use clean dress shirts, solid oxfords, or tailored trousers for office fits instead of flannels and quilted pants)."
+    ],
+    "at": "2026-12-04T04:58:26.773Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-office-smart-under-5-499.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-office-smart-under-5-499.cover.jpg",
+  "postCaption": "pleated trousers flannel shirt and tassel loafers combo\n\n1. Men Slim Flannel Casual Shirt – ₹1,199 (The Bear House)\n2. Black White Pleated Formal Trousers – ₹1,424 (The Bear House)\n3. Grey Suede Slip-On Loafers – ₹2,599 (The Bear House)\nFull look: ₹5,222 · prices checked 4 Dec\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#officewear #smartcasual #mensfit",
+  "publishedAt": "2026-12-04T04:58:29.256Z"
+}
