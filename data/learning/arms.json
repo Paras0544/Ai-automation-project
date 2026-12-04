@@ -9,18 +9,20 @@
       "mean": 0
     },
     "finds": {
-      "n": 1,
+      "n": 2,
       "sum": 0,
       "reels": [
-        "trousers-under-1-299"
+        "trousers-under-1-299",
+        "sweaters-under-2-999"
       ],
       "mean": 0
     },
     "steal": {
-      "n": 1,
+      "n": 2,
       "sum": 0,
       "reels": [
-        "steal-the-look-winter-layers-under-4-999"
+        "steal-the-look-winter-layers-under-4-999",
+        "steal-the-look-old-money-under-4-999"
       ],
       "mean": 0
     }
@@ -49,9 +51,25 @@
         "steal-the-look-winter-layers-under-4-999"
       ],
       "mean": 0
+    },
+    "old money": {
+      "n": 1,
+      "sum": 0,
+      "reels": [
+        "steal-the-look-old-money-under-4-999"
+      ],
+      "mean": 0
+    },
+    "sweater": {
+      "n": 1,
+      "sum": 0,
+      "reels": [
+        "sweaters-under-2-999"
+      ],
+      "mean": 0
     }
   },
-  "updatedAt": "2026-12-03T03:30:06.925Z",
+  "updatedAt": "2026-12-04T03:54:57.375Z",
   "music": {
     "audio_411cd6c8ff.mp3": {
       "n": 1,
@@ -76,6 +94,22 @@
         "steal-the-look-winter-layers-under-4-999"
       ],
       "mean": 0
+    },
+    "audio_6e481a0b9e.mp3": {
+      "n": 1,
+      "sum": 0,
+      "reels": [
+        "steal-the-look-old-money-under-4-999"
+      ],
+      "mean": 0
+    },
+    "audio_66bec2a500.mp3": {
+      "n": 1,
+      "sum": 0,
+      "reels": [
+        "sweaters-under-2-999"
+      ],
+      "mean": 0
     }
   },
   "hook": {
@@ -88,21 +122,24 @@
       "mean": 0
     },
     "question": {
-      "n": 2,
+      "n": 4,
       "sum": 0,
       "reels": [
         "trousers-under-1-299",
-        "steal-the-look-winter-layers-under-4-999"
+        "steal-the-look-winter-layers-under-4-999",
+        "steal-the-look-old-money-under-4-999",
+        "sweaters-under-2-999"
       ],
       "mean": 0
     }
   },
   "hashtags": {
     "niche-3": {
-      "n": 1,
+      "n": 2,
       "sum": 0,
       "reels": [
-        "guess-the-price-polos"
+        "guess-the-price-polos",
+        "sweaters-under-2-999"
       ],
       "mean": 0
     },
@@ -115,34 +152,39 @@
       "mean": 0
     },
     "none": {
-      "n": 1,
+      "n": 2,
       "sum": 0,
       "reels": [
-        "steal-the-look-winter-layers-under-4-999"
+        "steal-the-look-winter-layers-under-4-999",
+        "steal-the-look-old-money-under-4-999"
       ],
       "mean": 0
     }
   },
   "voiceover": {
     "off": {
-      "n": 3,
+      "n": 5,
       "sum": 0,
       "reels": [
         "guess-the-price-polos",
         "trousers-under-1-299",
-        "steal-the-look-winter-layers-under-4-999"
+        "steal-the-look-winter-layers-under-4-999",
+        "steal-the-look-old-money-under-4-999",
+        "sweaters-under-2-999"
       ],
       "mean": 0
     }
   },
   "price": {
     "shown": {
-      "n": 3,
+      "n": 5,
       "sum": 0,
       "reels": [
         "guess-the-price-polos",
         "trousers-under-1-299",
-        "steal-the-look-winter-layers-under-4-999"
+        "steal-the-look-winter-layers-under-4-999",
+        "steal-the-look-old-money-under-4-999",
+        "sweaters-under-2-999"
       ],
       "mean": 0
     }

@@ -1,0 +1,136 @@
+{
+  "id": "flannel-shirts-every-man-should-have",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Flannel shirts every man should have",
+  "type": "flannel",
+  "budget": 1999,
+  "hook": "Flannel shirts every man should have",
+  "subhook": "apne winter style ko upgrade karo",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "essential flannel shirts to elevate your everyday layering game",
+  "hashtags": [
+    "mensfashion",
+    "flannelshirt",
+    "winterstyle",
+    "mensoutfit",
+    "streetwear"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-04T03:50:36.288Z",
+  "createdAt": "2026-12-04T03:50:36.288Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-parto-gr",
+      "name": "Dark Green Checked Flannel Shirt",
+      "why": "layer over a white tee",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-parto-gr.jpg",
+      "url": "https://thebearhouse.com/products/parto-gr",
+      "productTitle": "Dark Green Checked Regular Fit Flannel Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 1899,
+      "cutout": "cutout/thebearhouse-parto-gr.png"
+    },
+    {
+      "catalogId": "thebearhouse-uber",
+      "name": "Men Slim Flannel Casual Shirt",
+      "why": "pair with grey relaxed denim",
+      "store": "The Bear House",
+      "price": 1199,
+      "image": "catalog/thebearhouse-uber.jpg",
+      "url": "https://thebearhouse.com/products/uber",
+      "productTitle": "Men Slim Flannel Button-Down Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-isprava",
+      "name": "Men Maroon Flannel Cotton Shirt",
+      "why": "style with dark wash jeans",
+      "store": "The Bear House",
+      "price": 1497,
+      "image": "catalog/thebearhouse-isprava.jpg",
+      "url": "https://thebearhouse.com/products/isprava",
+      "productTitle": "Men Maroon Slim Fit Flannel Cotton Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2495,
+      "cutout": "cutout/thebearhouse-isprava.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.22,
+    2.63,
+    2.92,
+    2.78,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-0.wav",
+      "from": 0.1,
+      "seconds": 2.87,
+      "text": "सर्दियों के लिए ये तीन flannels मस्त options हैं।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-1.wav",
+      "from": 3.32,
+      "seconds": 2.28,
+      "text": "Dark green checked वाला denim पर clean दिखता है।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-2.wav",
+      "from": 5.95,
+      "seconds": 2.57,
+      "text": "Slim casual flannel तुम्हें एकदम sharp look देगा।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-3.wav",
+      "from": 8.87,
+      "seconds": 2.43,
+      "text": "Night outs पर यह maroon cotton piece सही लगेगा।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-4.wav",
+      "from": 11.65,
+      "seconds": 2.4,
+      "text": "Prices और links चाहिए तो comment करो LINK."
+    }
+  ],
+  "music": "music/audio_fa83385379.mp3",
+  "coverSeconds": 14.1,
+  "qc": {
+    "pass": false,
+    "score": 5,
+    "issues": [
+      "Frame 3 has a large empty blank space filling the lower half of the reel layout.",
+      "Prices and product labels are missing from the final selection grid."
+    ],
+    "improvements": [
+      "Rebalance the canvas layout in Frame 3 so content is vertically centered instead of leaving the bottom half empty.",
+      "Add price tags or product name labels below each numbered item on the final grid."
+    ],
+    "at": "2026-12-04T03:54:44.343Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/flannel-shirts-every-man-should-have.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/flannel-shirts-every-man-should-have.cover.jpg",
+  "postCaption": "essential flannel shirts to elevate your everyday layering game\n\n1. Dark Green Checked Flannel Shirt – ₹1,519 (The Bear House)\n2. Men Slim Flannel Casual Shirt – ₹1,199 (The Bear House)\n3. Men Maroon Flannel Cotton Shirt – ₹1,497 (The Bear House)\nPrices checked 4 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensfashion #flannelshirt #winterstyle #mensoutfit #streetwear",
+  "publishedAt": "2026-12-04T03:54:46.256Z"
+}

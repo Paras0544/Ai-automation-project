@@ -87,6 +87,11 @@
         "at": "2026-12-03T03:30:01.837Z",
         "ageH": 110,
         "_error": "Unsupported get request. Object with ID '18143962642725440' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-04T03:54:50.588Z",
+        "ageH": 134,
+        "_error": "Unsupported get request. Object with ID '18143962642725440' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "guess",
@@ -173,6 +178,11 @@
         "at": "2026-12-03T03:30:02.819Z",
         "ageH": 95,
         "_error": "Unsupported get request. Object with ID '17914934457665607' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-04T03:54:52.199Z",
+        "ageH": 119,
+        "_error": "Unsupported get request. Object with ID '17914934457665607' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "finds",
@@ -243,6 +253,11 @@
         "at": "2026-12-03T03:30:03.883Z",
         "ageH": 72,
         "_error": "Unsupported get request. Object with ID '18135888844763598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-04T03:54:53.565Z",
+        "ageH": 96,
+        "_error": "Unsupported get request. Object with ID '18135888844763598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -297,6 +312,11 @@
         "at": "2026-12-03T03:30:04.812Z",
         "ageH": 48,
         "_error": "Unsupported get request. Object with ID '18091535843297886' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-04T03:54:55.187Z",
+        "ageH": 72,
+        "_error": "Unsupported get request. Object with ID '18091535843297886' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -308,7 +328,8 @@
     "hook": "question",
     "hashtags": "none",
     "voiceover": "off",
-    "price": "shown"
+    "price": "shown",
+    "score": 0
   },
   "sweaters-under-2-999": {
     "mediaId": "18114184649268856",
@@ -342,6 +363,11 @@
         "at": "2026-12-03T03:30:05.856Z",
         "ageH": 29,
         "_error": "Unsupported get request. Object with ID '18114184649268856' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-04T03:54:56.432Z",
+        "ageH": 54,
+        "_error": "Unsupported get request. Object with ID '18114184649268856' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "finds",
@@ -353,6 +379,7 @@
     "hook": "question",
     "hashtags": "niche-3",
     "voiceover": "off",
-    "price": "shown"
+    "price": "shown",
+    "score": 0
   }
 }

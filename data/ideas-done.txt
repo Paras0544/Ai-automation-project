@@ -31,3 +31,5 @@ Sweatshirts under ₹2,499 | sweatshirt | 2499 | finds  ->  sweatshirts-under-2-
 Guess the price: oversized tees | oversized-tee | 1499 | guess  ->  guess-the-price-oversized-tees
 Guess the price: sweaters | sweater | 2999 | guess  ->  guess-the-price-sweaters
 Steal the look: streetwear under ₹5,499 | streetwear | 5499 | steal  ->  steal-the-look-streetwear-under-5-499
+Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual
+Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have
