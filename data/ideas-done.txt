@@ -35,3 +35,5 @@ Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-
 Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have
 Which fit wins: date night | date night | 5499 | versus  ->  which-fit-wins-date-night
 Steal the look: office smart under ₹5,499 | office smart | 5499 | steal  ->  steal-the-look-office-smart-under-5-499
+Trousers every man should have | trouser | 1999 | drop  ->  trousers-every-man-should-have
+Which fit wins: winter layers | winter layers | 5499 | versus  ->  which-fit-wins-winter-layers

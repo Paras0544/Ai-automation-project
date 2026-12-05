@@ -1,0 +1,156 @@
+{
+  "id": "trousers-every-man-should-have",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Trousers every man should have",
+  "type": "trouser",
+  "budget": 1999,
+  "hook": "Trousers every man should have",
+  "subhook": "yeh sabse clean fits hain",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Must have trousers to upgrade your everyday outfits",
+  "hashtags": [
+    "trousers",
+    "fitcheck",
+    "streetstyle"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-05T03:50:12.318Z",
+  "createdAt": "2026-12-05T03:50:12.318Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-casab",
+      "name": "Green Textured Straight Fit Trousers",
+      "why": "Pair with a white tee",
+      "store": "The Bear House",
+      "price": 1839,
+      "image": "catalog/thebearhouse-casab.jpg",
+      "url": "https://thebearhouse.com/products/casab",
+      "productTitle": "Green Textured Straight Fit Casual Trousers with an Elasticated Waistband",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2299,
+      "cutout": "cutout/thebearhouse-casab.png"
+    },
+    {
+      "catalogId": "thebearhouse-arsino-br",
+      "name": "Brown Textured Regular Fit Trousers",
+      "why": "Style with clean loafers",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-arsino-br.jpg",
+      "url": "https://thebearhouse.com/products/arsino-br",
+      "productTitle": "Brown Textured Regular Fit Casual Trousers with Front Pleats",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699,
+      "cutout": "cutout/thebearhouse-arsino-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-capet",
+      "name": "Grey Straight Fit Casual Trousers",
+      "why": "Layer with a black jacket",
+      "store": "The Bear House",
+      "price": 1839,
+      "image": "catalog/thebearhouse-capet.jpg",
+      "url": "https://thebearhouse.com/products/capet",
+      "productTitle": "Grey Straight Fit Casual Trousers with Contrast Striped Waistband",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2299,
+      "cutout": "cutout/thebearhouse-capet.png"
+    },
+    {
+      "catalogId": "thebearhouse-besto-bk",
+      "name": "Black Regular Fit Trousers",
+      "why": "Wear with an oversized shirt",
+      "store": "The Bear House",
+      "price": 1899,
+      "image": "catalog/thebearhouse-besto-bk.jpg",
+      "url": "https://thebearhouse.com/products/besto-bk",
+      "productTitle": "Black Regular Fit Flat-Front Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-besto-bk.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.97,
+    2.54,
+    2.7,
+    2.89,
+    2.79,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/trousers-every-man-should-have-0.wav",
+      "from": 0.1,
+      "seconds": 2.62,
+      "text": "ये चार trousers तुम्हारे wardrobe में होने ही चाहिए."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-1.wav",
+      "from": 3.07,
+      "seconds": 2.19,
+      "text": "ये green textured casual outings पर जचेगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-2.wav",
+      "from": 5.61,
+      "seconds": 2.35,
+      "text": "Brown textured regular fit everyday look देगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-3.wav",
+      "from": 8.31,
+      "seconds": 2.54,
+      "text": "Grey straight fit office और college में चलेगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-4.wav",
+      "from": 11.2,
+      "seconds": 2.44,
+      "text": "Classic black regular fit हर shirt के साथ जमेगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-5.wav",
+      "from": 13.99,
+      "seconds": 2.33,
+      "text": "Prices और links के लिए नीचे LINK comment करो."
+    }
+  ],
+  "music": "music/audio_9f2f77bd17.mp3",
+  "coverSeconds": 16.43,
+  "qc": {
+    "pass": true,
+    "score": 8,
+    "issues": [
+      "Cutout for product #2 contains visible black background-removal artifacts next to the held accessory."
+    ],
+    "improvements": [
+      "Clean up background removal masks around detailed accessories to ensure crisp edges on all product cutouts.",
+      "Add quick text callouts for key features (e.g., 'Elasticated Waistband' or 'Pleated Front') to highlight value.",
+      "Test contrasting button colors for 'Price in DM' to make the call-to-action stand out more on product frames."
+    ],
+    "at": "2026-12-05T03:52:25.849Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-every-man-should-have.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-every-man-should-have.cover.jpg",
+  "postCaption": "Must have trousers to upgrade your everyday outfits\n\n1. Green Textured Straight Fit Trousers – ₹1,839 (The Bear House)\n2. Brown Textured Regular Fit Trousers – ₹1,359 (The Bear House)\n3. Grey Straight Fit Casual Trousers – ₹1,839 (The Bear House)\n4. Black Regular Fit Trousers – ₹1,899 (The Bear House)\nPrices checked 5 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#trousers #fitcheck #streetstyle",
+  "publishedAt": "2026-12-05T03:53:13.729Z"
+}

@@ -12,14 +12,6 @@
         "_error": "(#10) Application does not have permission for this action"
       },
       {
-        "at": "2026-11-29T04:58:42.341Z",
-        "ageH": 15,
-        "likes": 1,
-        "comments": 2,
-        "_limited": true,
-        "_error": "(#10) Application does not have permission for this action"
-      },
-      {
         "at": "2026-11-29T12:43:58.823Z",
         "ageH": 23,
         "likes": 1,
@@ -88,6 +80,11 @@
       {
         "at": "2026-12-04T04:58:33.535Z",
         "ageH": 135,
+        "_error": "Unsupported get request. Object with ID '18143962642725440' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-05T03:53:18.658Z",
+        "ageH": 158,
         "_error": "Unsupported get request. Object with ID '18143962642725440' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
@@ -185,6 +182,11 @@
         "at": "2026-12-04T04:58:34.757Z",
         "ageH": 120,
         "_error": "Unsupported get request. Object with ID '17914934457665607' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-05T03:53:20.089Z",
+        "ageH": 143,
+        "_error": "Unsupported get request. Object with ID '17914934457665607' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "finds",
@@ -265,6 +267,11 @@
         "at": "2026-12-04T04:58:35.691Z",
         "ageH": 97,
         "_error": "Unsupported get request. Object with ID '18135888844763598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-05T03:53:21.077Z",
+        "ageH": 120,
+        "_error": "Unsupported get request. Object with ID '18135888844763598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -329,6 +336,11 @@
         "at": "2026-12-04T04:58:36.876Z",
         "ageH": 73,
         "_error": "Unsupported get request. Object with ID '18091535843297886' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-05T03:53:22.311Z",
+        "ageH": 96,
+        "_error": "Unsupported get request. Object with ID '18091535843297886' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -384,6 +396,11 @@
       {
         "at": "2026-12-04T04:58:38.321Z",
         "ageH": 55,
+        "_error": "Unsupported get request. Object with ID '18114184649268856' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-05T03:53:23.346Z",
+        "ageH": 78,
         "_error": "Unsupported get request. Object with ID '18114184649268856' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],

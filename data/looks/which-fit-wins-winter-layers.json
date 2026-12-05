@@ -1,0 +1,142 @@
+{
+  "id": "which-fit-wins-winter-layers",
+  "kind": "versus",
+  "format": "versus",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Which fit wins: winter layers",
+  "type": "winter layers",
+  "budget": 5499,
+  "hook": "Her Ex vs You",
+  "subhook": "kaunsa winter fit jeetega",
+  "sides": [
+    "Her Ex",
+    "You"
+  ],
+  "dmKeyword": "LINK",
+  "cta": "Comment 1 or 2 · LINK for every link",
+  "caption": "Two clean winter layers under budget.",
+  "hashtags": [
+    "winterfashion",
+    "streetwearindia",
+    "budgetfits"
+  ],
+  "hookStyle": "versus",
+  "hashtagStyle": "niche-3",
+  "voiceover": "off",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-05T03:50:28.653Z",
+  "createdAt": "2026-12-05T03:50:28.653Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-parto-gr",
+      "name": "Dark Green Flannel Shirt",
+      "why": "layer unbuttoned over plain tee",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-parto-gr.jpg",
+      "url": "https://thebearhouse.com/products/parto-gr",
+      "productTitle": "Dark Green Checked Regular Fit Flannel Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899,
+      "cutout": "cutout/thebearhouse-parto-gr.png"
+    },
+    {
+      "catalogId": "thebearhouse-car-sara",
+      "name": "Grey Straight Fit Cargo Pants",
+      "why": "pair with clean neutral sneakers",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-car-sara.jpg",
+      "url": "https://thebearhouse.com/products/car-sara",
+      "productTitle": "Grey Textured Waffle Weave Straight Fit Cargo Pants with Flap Pockets",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699,
+      "cutout": "cutout/thebearhouse-car-sara.png"
+    },
+    {
+      "catalogId": "thebearhouse-beardrift-ow",
+      "name": "Off White Canvas Sneakers",
+      "why": "anchors cool grey contrast tones",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-beardrift-ow.jpg",
+      "url": "https://thebearhouse.com/products/beardrift-ow",
+      "productTitle": "Off White Lace-Up Canvas Casual Panels Sneakers with TPR Gum Sole",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-beardrift-ow.png"
+    },
+    {
+      "catalogId": "thebearhouse-bricc",
+      "name": "Red Printed Cotton Sweatshirt",
+      "why": "wear solo for bold look",
+      "store": "The Bear House",
+      "price": 1087,
+      "image": "catalog/thebearhouse-bricc.jpg",
+      "url": "https://thebearhouse.com/products/bricc",
+      "productTitle": "Ardor Edition Men Red Slim Fit Printed Pure Cotton Sweatshirt",
+      "type": "sweatshirt",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 2590,
+      "cutout": "cutout/thebearhouse-bricc.png"
+    },
+    {
+      "catalogId": "thebearhouse-carbonne-br",
+      "name": "Brown Loose Fit Utility Cargo",
+      "why": "matches earthy brown tone palette",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-carbonne-br.jpg",
+      "url": "https://thebearhouse.com/products/carbonne-br",
+      "productTitle": "Brown Solid Loose Fit Utility Cargo",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-carbonne-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-beardrift-dkbr",
+      "name": "Dark Brown Canvas Sneakers",
+      "why": "completes warm tone street fit",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-beardrift-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/beardrift-dkbr",
+      "productTitle": "Dark Brown Lace-Up Canvas Casual Panels Sneakers with TPR Gum Sole",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-beardrift-dkbr.png"
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_9f2f77bd17.mp3",
+  "coverSeconds": 10.93,
+  "qc": {
+    "pass": true,
+    "score": 7,
+    "issues": [
+      "Top garment cut-outs include the original model's pants and t-shirt, causing mismatched clothing layers when stacked into an outfit visually."
+    ],
+    "improvements": [
+      "Isolate tops and bottoms cleanly without original model background clothing so stacked outfit visual looks seamless.",
+      "Add a breakdown slide for the second outfit ('YOU') just like the first fit before showing the final comparison frame.",
+      "Include outerwear or warmer layering pieces when tagging the look as a 'winter fit'."
+    ],
+    "at": "2026-12-05T03:53:11.968Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/which-fit-wins-winter-layers.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/which-fit-wins-winter-layers.cover.jpg",
+  "postCaption": "Two clean winter layers under budget.\n\n1. Dark Green Flannel Shirt – ₹1,519 (The Bear House)\n2. Grey Straight Fit Cargo Pants – ₹1,359 (The Bear House)\n3. Off White Canvas Sneakers – ₹2,599 (The Bear House)\n4. Red Printed Cotton Sweatshirt – ₹1,087 (The Bear House)\n5. Brown Loose Fit Utility Cargo – ₹1,689 (The Bear House)\n6. Dark Brown Canvas Sneakers – ₹2,599 (The Bear House)\nFit 1: ₹5,477 · Fit 2: ₹5,375 · prices checked 5 Dec\n\nComment 1 or 2 · LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#winterfashion #streetwearindia #budgetfits",
+  "publishedAt": "2026-12-05T03:53:14.738Z"
+}
