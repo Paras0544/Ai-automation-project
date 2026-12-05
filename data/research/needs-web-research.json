@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-05",
   "reason": "Google Search via Gemini is not included in the free tier. Turn on billing in AI Studio (5,000 searches/month stay free) and set a monthly spend cap, then run again. Unfinished looks resume automatically.",
   "ask": "Sunday cloud review: do the trends + automated-pages research with web search and update insights.json (method: web, by Claude)."
 }
