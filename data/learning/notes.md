@@ -100,3 +100,11 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Real issues QC caught (not fixed today): office-smart steal picked a flannel and a loafer gallery image (krolo-gy) that shows mostly trousers; versus bottom cut-outs include the model's shirt torso. Weekly review: (1) add office smart to the "no flannels/cargos/graphics" aesthetic filter like old money; (2) prefer shoe-only gallery images for footwear in every format (versus already does); (3) cut-outs of bottoms should crop to the garment.
 - Weekly review: while Instagram is blocked, planning still makes 2 reels per run (4 today across the dispatch + late cron) that can't post and use up the no-repeat window on the thin catalogue. Consider skipping auto.mjs when dm.json accountBlocked is set and 2+ QC-passed reels are already queued.
 - Spot-check from this cloud check: store and WebFetch both unavailable again; used the run's live catalogue refresh instead.
+
+## 2026-12-05 daily check
+- STILL BLOCKED (day 3): today's Daily reels (dispatched 03:49 UTC by our chain, on time) failed to post which-fit-wins-winter-layers: Graph API still "Object with ID 17841461989685675 does not exist / missing permissions"; metrics reads fail the same way for every posted reel. Nothing posted since 1 Dec 22:10 UTC. rampPaused stays true. Paras reminded.
+- QC: yesterday's sampling fix works: versus winter-layers passed 7/10 (was 3/10), drop trousers 8/10. Remaining QC issues are cut-out quality (tops include the model's pants/tee, black matte artifacts) — already queued for the weekly review.
+- Scheduler: Extra posts' 4 Dec 13:47 UTC slot fired 21:41 UTC (~8 h late), idle (paused=1). Comment-to-DM chain alive (dispatch 00:06 UTC). No backstop needed.
+- Improved: auto.mjs no longer auto-plans while dm.json accountBlocked is set and 2+ QC-passed reels from the last 3 days wait (6 wait now); store feeds/price history still refresh; FORCE_PLAN=1 overrides. Saves the no-repeat window and Gemini quota. When the account comes back, the newest queued reels post first and price re-checks retire any stale ones.
+- Spot-check: store fetch unavailable from this cloud check again; queued reels are price-rechecked live before posting.
+- Myntra End of Reason Sale starts tonight (email to Paras): irrelevant until Glam Clan approval.
