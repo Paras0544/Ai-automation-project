@@ -6,7 +6,8 @@
     "India 2026: relaxed straight jeans, oversized top + relaxed bottom + clean footwear, mature streetwear with subtler graphics (Underrated Club, Pearl Academy)",
     "Winter 2026: relaxed denim, wide-leg trousers with a break, embroidered overshirts, ribbed turtlenecks and heavy polos, brown leather, checks in brown/grey/cream, overcoats; skinny jeans \"beyond out of fashion\" (Ape to Gentleman, Nov 2026; Esquire India winter trends)",
     "India streetwear 2026: relaxed cargos, oversized hoodies, straight/baggy jeans, varsity, co-ords; big logos and hype fits calming down, grown-up subtle streetwear (Underrated Club, Elle India, Pearl Academy)",
-    "Winter 2026 (6 Dec check): leather/bomber/flight jackets, chunky ribbed and cable knits with relaxed trousers or straight denim, earth tones olive/rust/charcoal (Elle India, Ape to Gentleman, Esquire India)"
+    "Winter 2026 (6 Dec check): leather/bomber/flight jackets, chunky ribbed and cable knits with relaxed trousers or straight denim, earth tones olive/rust/charcoal (Elle India, Ape to Gentleman, Esquire India)",
+    "6 Dec 2026 weekly review: winter guides still agree on relaxed/straight denim, cable and fuzzy knits, flight/bomber and shearling outerwear, trouser breaks returning, skinny jeans \"beyond out of fashion\" (Ape to Gentleman winter trends; Underrated Club India 2026; Esquire India winter). No keyword change needed beyond the 6 Dec trend scout; office smart / old money now also avoid flannels, plaid, quilted and parachute pieces after QC failed an office-smart look with a flannel + quilted wide pants (4 Dec)."
   ],
   "out": {
     "any": [
@@ -143,7 +144,10 @@
         "hoodie",
         "flannel",
         "check",
-        "print"
+        "print",
+        "plaid",
+        "quilted",
+        "parachute"
       ]
     },
     "clean casual": {
@@ -291,7 +295,15 @@
         "graphic",
         "cargo",
         "hoodie",
-        "oversized"
+        "oversized",
+        "flannel",
+        "check",
+        "plaid",
+        "quilted",
+        "parachute",
+        "drawstring",
+        "puffer",
+        "print"
       ]
     }
   },

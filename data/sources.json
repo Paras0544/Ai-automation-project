@@ -81,6 +81,26 @@
       "perCollection": 40,
       "minSizes": 3,
       "collections": {}
+    },
+    {
+      "store": "Bacca Bucci",
+      "domain": "baccabucci.com",
+      "enabled": false,
+      "_waiting": "Feed readable from GitHub (collections.json HTTP 200, checked 6 Dec 2026 via Probe store). Affiliate program on vCommission (Paras signed up 28 Nov, approval pending). Why: loafers, sneakers and boots mostly ₹1,000-2,500: fills the footwear gap (only 3-5 Bear House shoes fit old money / office smart / date night, none under ₹2,000). Turn on only once vCommission approves Paras for this brand and a tracking template is in affiliate.json; then fill collections (sneaker/loafer) from https://baccabucci.com/collections.json.",
+      "maxPrice": 2499,
+      "perCollection": 40,
+      "minSizes": 3,
+      "collections": {}
+    },
+    {
+      "store": "Neemans",
+      "domain": "neemans.com",
+      "enabled": false,
+      "_waiting": "Feed readable from GitHub (collections.json HTTP 200, checked 6 Dec 2026 via Probe store). Affiliate program on vCommission (Paras signed up 28 Nov, approval pending). Why: knit sneakers and loafers ₹1,500-3,000; clean minimal footwear for clean casual / winter layers. Turn on only once vCommission approves Paras for this brand and a tracking template is in affiliate.json; then fill collections (sneaker/loafer) from https://neemans.com/collections.json.",
+      "maxPrice": 2499,
+      "perCollection": 40,
+      "minSizes": 3,
+      "collections": {}
     }
   ]
 }

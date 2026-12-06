@@ -94,11 +94,23 @@ for (const file of files) {
 {
   const jobs = [];
   const dropLooks = [];
+  const shoeLooks = [];
   for (const file of files) {
     const fp = path.join(looksDir, file);
     const look = JSON.parse(fs.readFileSync(fp, "utf8"));
+    // steal-the-look shows photos, not cut-outs, but its shoe photo gets the same shoe-only check below
+    // (4 Dec 2026: an office-smart loafer tile showed mostly quilted trousers and QC failed it 3/10)
+    if (look.kind === "steal" && !look.videoUrl) {
+      shoeLooks.push([fp, look]);
+      for (const it of look.items.filter((i) => i.category === "footwear" && i.image)) {
+        const rel = `cutout/${path.basename(it.image).replace(/\.[a-z]+$/i, "")}.png`;
+        if (!fs.existsSync(path.join(publicDir, rel))) jobs.push([path.join(publicDir, it.image), path.join(publicDir, rel)]);
+      }
+      continue;
+    }
     if (look.kind !== "drop" && look.kind !== "versus") continue;
     dropLooks.push([fp, look]);
+    shoeLooks.push([fp, look]);
     for (const it of look.items) {
       const rel = `cutout/${path.basename(it.image).replace(/\.[a-z]+$/i, "")}.png`;
       if (!fs.existsSync(path.join(publicDir, rel))) jobs.push([path.join(publicDir, it.image), path.join(publicDir, rel)]);
@@ -110,11 +122,10 @@ for (const file of files) {
     const r = spawnSync("python3", [path.join(root, "scripts", "cutout.py"), ...jobs.flat()], { encoding: "utf8", timeout: 600000 });
     console.log(`  cut-outs: ${(r.stdout || "").split("\n").filter((l) => l.startsWith("cutout ok")).length}/${jobs.length}${r.status ? ` (${(r.stderr || "").trim().split("\n").pop()})` : ""}`);
   }
-  // versus: a shoe tile must show shoes. Store galleries often open on a full-body shot, so the "loafers"
+  // versus, drop and steal: a shoe tile must show shoes. Store galleries often open on a full-body shot, so the "loafers"
   // tile showed jeans (2 Dec 2026 preview). When the footwear cut-out is missing or taller than wide, try the
   // product's other photos (Shopify /products/<handle>.js) until one cuts out as a wide shoe shot.
-  for (const [fp, look] of dropLooks) {
-    if (look.kind !== "versus") continue;
+  for (const [fp, look] of shoeLooks) {
     const sharp = (await import("sharp")).default;
     const { download } = await import("./lib/scrape.mjs");
     const { spawnSync } = await import("node:child_process");

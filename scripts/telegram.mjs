@@ -1,7 +1,8 @@
 // Posts each new product reel to the Well Priced Telegram channel: cover image + every item with its price and buy link.
 // Needs GitHub secrets TELEGRAM_BOT_TOKEN (from @BotFather) and TELEGRAM_CHAT_ID (e.g. @wellpricedfit).
 // Links carry subid "tg-<look id>" so Cuelinks reports show what Telegram earned separately from Instagram/site.
-// Only reels that already passed QC and the live price check (i.e. were posted to Instagram) go out.
+// Only reels that already passed QC and the live price check (i.e. were posted to Instagram) go out,
+// except while Instagram is blocked: then the newest QC-passed reel goes out here alone (see below).
 import fs from "node:fs";
 import path from "node:path";
 import { paths } from "./lib/env.mjs";
@@ -37,10 +38,24 @@ if (!token || !chat) {
   const cfg = affiliateConfig();
   const posted = fs.existsSync(postedFile) ? JSON.parse(fs.readFileSync(postedFile, "utf8")) : {};
   const perRun = Number(process.env.TG_POSTS_PER_RUN || 2);
-  const queue = Object.entries(posted)
+  let queue = Object.entries(posted)
     .filter(([, p]) => p.instagram && !p.telegram)
     .sort((a, b) => String(b[1].instagram.at).localeCompare(String(a[1].instagram.at)))
     .slice(0, perRun);
+  // Instagram blocked (dm.json accountBlocked, set while the Graph API can't load the account): Telegram stops
+  // waiting for Instagram and posts the newest QC-passed reel itself, one per run, so the channel and its
+  // links keep working during a lock (6 Dec 2026 weekly review: day 4 of the lock, nothing went out anywhere).
+  // Instagram can still post the same reel later; the live price re-check below applies either way.
+  const blocked = (() => { try { return JSON.parse(fs.readFileSync(path.join(paths.root, "data", "learning", "dm.json"), "utf8")).accountBlocked?.since; } catch { return null; } })();
+  if (!queue.length && blocked && process.env.TG_WHEN_IG_BLOCKED !== "0") {
+    const fresh = fs.readdirSync(paths.looks).filter((f) => f.endsWith(".json"))
+      .map((f) => { try { return JSON.parse(fs.readFileSync(path.join(paths.looks, f), "utf8")); } catch { return null; } })
+      .filter((l) => l && l.kind && l.kind !== "outfit" && l.videoUrl && !l.retired && l.qc?.pass === true && !posted[l.id]?.telegram && Date.now() - Date.parse(l.createdAt || 0) < 5 * 864e5)
+      .sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)));
+    queue = fresh.slice(0, 1).map((l) => [l.id]);
+    for (const [id] of queue) posted[id] ||= {};
+    if (queue.length) console.log(`Telegram: Instagram blocked since ${blocked}, posting ${queue[0][0]} on Telegram only`);
+  }
   for (const [id] of queue) {
     const f = path.join(paths.looks, `${id}.json`);
     if (!fs.existsSync(f)) continue;
