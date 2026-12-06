@@ -115,3 +115,9 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Scheduler: yesterday's GitHub cron for Daily reels fired 12:39 UTC (~9 h late); Extra posts' 5 Dec 13:47 UTC slot fired 21:33 UTC (~8 h late, would have landed in quiet hours anyway; idle, paused=1). Chain dispatches on time; no backstop needed. Weekly review: GitHub cron is consistently 8-24 h late, so the chain/tick.sh must own every posting slot once the ramp resumes.
 - Risk for the weekly review: every locked day eats the Amazon Associates 180-day window (3 sales by ~27 May 2027) and the follower ramp. If the lock isn't cleared by the review, decide whether to put more weight on the website/Telegram funnel (both live, no Instagram needed).
 - Spot-check: store unreachable from this cloud check again (curl 000); queued reels are price-rechecked live before posting.
+
+## 2026-12-06 Trend scout (web only)
+- Instagram skipped on purpose: @wellpriced.fit is still locked (day 4) and the 2-3 Dec notes say no Instagram browsing until Paras confirms the account is cleared. No grid reads, no watchlist changes, no new pages.
+- Web: wedding season runs to 15 Dec (CAIT ~52 lakh weddings), then Malmas. Planner told to use wedding-guest / after-party hooks on smart-casual pieces until 15 Dec, then New Year's Eve / date night + winter layers. Winter sources agree on leather/bomber/flight jackets, chunky and cable knits, relaxed denim, earth tones (olive added to colours).
+- Changes: insights sweater 1.25->1.3, polo 1.15->1.1; style.json + "cable". No format built: versus hasn't posted yet, so there are no own numbers to judge it or the queued hero-item poster.
+- When the lock clears: give it a week of normal posting before the next Instagram scout, and keep that scout to grids only (max ~5 pages).

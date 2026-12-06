@@ -1,41 +1,33 @@
 {
-  "date": "2026-12-05",
-  "pages": [
+  "date": "2026-12-06",
+  "method": "web only",
+  "instagram": "skipped: @wellpriced.fit locked since 2 Dec; notes say no Instagram browsing until Paras confirms it's cleared",
+  "pages": [],
+  "web": [
     {
-      "username": "linen_alchemy",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "https://www.esquireindia.co.in/style/just-landed/heres-how-to-look-dapper-for-the-upcoming-wedding-season",
+      "date": "2026-11-09",
+      "notes": "bandhgalas/Nehru jackets, kurtas plain/textured/print, metallic evening jackets, waistcoats, band-collar shirts, relaxed or tapered trousers; jewel tones evening, olive; cotton-silk, chanderi"
     },
     {
-      "username": "budgetfitzz",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "https://www.boldsky.com/insync/india-winter-wedding-season-2026-52-lakh-weddings-173725.html",
+      "date": "2026-11-26",
+      "notes": "CAIT: ~52 lakh weddings 21 Nov-15 Dec 2026, Rs 7.5 lakh crore; Malmas after, no ceremonies"
     },
     {
-      "username": "mens__fashion_vibes",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "https://elle.in/fashion/winter-fashion-trends-for-men-10789123",
+      "date": "2025-11-20",
+      "notes": "leather jackets (bomber/biker), smart layering (knit vest, shacket for blazer), chunky ribbed/cable/oversized knits with relaxed trousers or straight denim, earth tones olive/beige/rust/charcoal/walnut, light outerwear"
     },
     {
-      "username": "streetstyleforgents",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "https://www.apetogentleman.com/mens-winter-fashion/",
+      "date": "2024-11-20 (c) 2026",
+      "notes": "eclectic grandpa knits, cardigans, mohair/teddy pullovers, leather flight jackets, heavy flannel oxfords, raw denim, relaxed wool trousers, cropped jackets, long coats"
     },
     {
-      "username": "tiptopgents",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "theformaledit",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "vishalkalra_",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "aftabkasmani_",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "kinshukwearss",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "https://www.grynow.in/blog/what-reel-plays-tell-fashion-brands-about-their-content.html",
+      "date": "2026-12-01",
+      "notes": "collab posts avg 105K views vs tagged 80K; strong visual openings get replayed; festive spikes; nothing on formats"
     }
   ]
 }

@@ -1,22 +1,21 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-06",
   "sources": [
-    "@budgetfitzz (browser, 2 Dec 2026; session hit an Instagram security check after 2 pages, scout stopped)",
-    "@linen_alchemy (1 Dec)",
-    "web: Apparel Resources \"long, loose, loud\" denim 2026; Tata Neu / Nobero parachute pants; Esquire India / Underrated Club 2026 trends"
+    "@budgetfitzz + @linen_alchemy (browser, 1-2 Dec 2026; NOT re-checked 6 Dec: @wellpriced.fit is behind Instagram's security lock since 2 Dec, so the scout stayed off Instagram)",
+    "web: Esquire India wedding-season guide (upd. 9 Nov 2026); Boldsky/CAIT 52 lakh weddings 21 Nov-15 Dec 2026, Malmas after; Elle India winter trends (leather jackets, chunky/cable knits, earth tones olive/rust/beige/charcoal); Ape to Gentleman winter guide (relaxed denim, flight jackets, fluffy/cable knits, overcoats); Grynow reel plays study (data to 1 Dec 2026)"
   ],
-  "method": "manual scout in the built-in browser (stopped early: Instagram challenged the session) + web search",
-  "outliersAnalysed": 12,
+  "method": "web search only (Instagram browsing paused while the account is locked; last grid read 2 Dec)",
+  "outliersAnalysed": 0,
   "typeBoost": {
     "jacket": 1.3,
-    "sweater": 1.25,
+    "sweater": 1.3,
     "oversized-tee": 1.0,
     "cargo": 1.2,
     "jeans": 1.25,
     "shacket": 1.15,
     "flannel": 1.05,
     "overshirt-linen": 1.1,
-    "polo": 1.15
+    "polo": 1.1
   },
   "winningTypes": [
     {
@@ -25,7 +24,7 @@
     },
     {
       "type": "sweater",
-      "strength": 0.75
+      "strength": 0.8
     },
     {
       "type": "jeans",
@@ -36,12 +35,12 @@
       "strength": 0.6
     },
     {
-      "type": "polo",
+      "type": "shacket",
       "strength": 0.5
     },
     {
-      "type": "shacket",
-      "strength": 0.5
+      "type": "polo",
+      "strength": 0.4
     }
   ],
   "colours": [
@@ -51,6 +50,7 @@
     "tan",
     "cream",
     "navy",
+    "olive",
     "washed grey denim"
   ],
   "vibes": [
@@ -63,7 +63,9 @@
     "His Move / Counter",
     "She: You have zero knowledge about fashion! (then the fix)",
     "<items> every man should have",
-    "<items> that instantly upgrade your wardrobe"
+    "<items> that instantly upgrade your wardrobe",
+    "Wedding guest to after-party: one fit, two looks",
+    "New Year's Eve fit, sorted"
   ],
   "presentation": [
     "Side-by-side two-outfit 'versus' reels are the top non-pinned posts again: @budgetfitzz 'Her Ex vs You' 2.4M (new, late Nov) and 154K, 'His Move/Counter' 1.8M; single-category posters 60-235K",
@@ -75,15 +77,16 @@
   ],
   "pricesOnScreen": "Winners mostly hide prices on screen and send links/prices in DM (comment 'Link').",
   "formatIdeas": [
-    "BUILT 2 Dec 2026: VERSUS reel (src/VersusReel.tsx, format 'versus', weight 1.2): two full fits side by side, 'Which fit wins? comment 1 or 2'. Next: watch comments/sends vs drop; add voiceover once it has 4-scene lines",
+    "BUILT 2 Dec 2026: VERSUS reel (src/VersusReel.tsx, format 'versus', weight 1.2). Not posted yet (account locked since 2 Dec), so no own numbers. Judge it on comments/sends vs drop once posting resumes before building anything new.",
     "HERO ITEM poster: one standout piece (parachute pants, a clasp jacket) on a split dark/cream panel, 2-3 angles, then 'comment LINK' (1.2M on parachute pants at @budgetfitzz)",
     "BANTER hook series: 'She: you have zero knowledge about fashion' then 3-4 pieces that fix it (drop/finds layout)",
     "Brand-vibe lists ('looks like Ralph Lauren, costs ₹999') only if it stays truthful and avoids using other brands' logos"
   ],
   "plannerNotes": [
-    "Favour jackets, sweaters, baggy/relaxed jeans, wide or parachute-style pants and cargos, polos and shackets in black, brown, tan, cream, navy, charcoal.",
+    "Favour jackets (leather-look, bomber, flight/utility), chunky or cable knits, relaxed/straight jeans, wide or parachute pants and cargos, shackets; polos only as a knit or layered piece now it's winter.",
+    "Earth tones win this winter: black, charcoal, brown, tan, cream, navy and olive; one rust or burgundy accent is fine, no loud prints.",
+    "Until 15 Dec (wedding season, 52 lakh weddings): smart-casual pieces that work for a mehendi/haldi day or the after-party (knit polo, textured overshirt, pleated trouser, loafers) can use a wedding-guest hook. From 16 Dec (Malmas, no weddings) switch to New Year's Eve / date night and winter layers.",
     "Versus reels: make the two fits clearly different (light vs dark, layered vs clean) but both wearable; side names come from the hook ('Her Ex' / 'You'), never insulting.",
-    "Pick pieces that read as premium and minimal (old money / korean minimal) or baggy streetwear; avoid loud prints.",
     "Hooks: identity or banter beats price ('Her Ex vs You', 'every man should have'); keep price out of the hook.",
     "Make the set feel curated: different colours and textures, same vibe."
   ],
