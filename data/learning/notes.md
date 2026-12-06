@@ -108,3 +108,10 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Improved: auto.mjs no longer auto-plans while dm.json accountBlocked is set and 2+ QC-passed reels from the last 3 days wait (6 wait now); store feeds/price history still refresh; FORCE_PLAN=1 overrides. Saves the no-repeat window and Gemini quota. When the account comes back, the newest queued reels post first and price re-checks retire any stale ones.
 - Spot-check: store fetch unavailable from this cloud check again; queued reels are price-rechecked live before posting.
 - Myntra End of Reason Sale starts tonight (email to Paras): irrelevant until Glam Clan approval.
+
+## 2026-12-06 daily check
+- STILL BLOCKED (day 4): today's Daily reels (dispatched 03:47 UTC by our chain, on time) failed to post which-fit-wins-winter-layers with the same Graph API "Object with ID 17841461989685675 does not exist / missing permissions"; metrics reads fail the same way. Nothing posted since 1 Dec 22:10 UTC. No Instagram/Meta email in Gmail in the last 4 days. rampPaused stays true. Paras reminded.
+- The auto-plan guard worked: no new reels planned today (2 fresh QC-passed reels wait: trousers-every-man-should-have QC 8, which-fit-wins-winter-layers QC 7).
+- Scheduler: yesterday's GitHub cron for Daily reels fired 12:39 UTC (~9 h late); Extra posts' 5 Dec 13:47 UTC slot fired 21:33 UTC (~8 h late, would have landed in quiet hours anyway; idle, paused=1). Chain dispatches on time; no backstop needed. Weekly review: GitHub cron is consistently 8-24 h late, so the chain/tick.sh must own every posting slot once the ramp resumes.
+- Risk for the weekly review: every locked day eats the Amazon Associates 180-day window (3 sales by ~27 May 2027) and the follower ramp. If the lock isn't cleared by the review, decide whether to put more weight on the website/Telegram funnel (both live, no Instagram needed).
+- Spot-check: store unreachable from this cloud check again (curl 000); queued reels are price-rechecked live before posting.
