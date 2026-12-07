@@ -14,6 +14,15 @@ const chat = (process.env.TELEGRAM_CHAT_ID || "").trim();
 const postedFile = path.join(paths.root, "data", "learning", "posted.json");
 const esc = (t) => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const inr = (n) => "₹" + Number(n).toLocaleString("en-IN");
+// Telegram's 1,024-char caption limit counts the text AFTER HTML parsing, so long affiliate hrefs don't count.
+// Never cut the raw HTML: a cut inside <a href="..."> is an "Unclosed start tag" error (7 Dec 2026: the
+// 6-item versus caption failed that way). Drop whole lines from the middle instead, keeping hook and disclosure.
+const visibleLen = (html) => html.replace(/<[^>]*>/g, "").replace(/&(lt|gt|amp|quot);/g, "x").length;
+function fitCaption(html, limit = 1024) {
+  const lines = html.split("\n");
+  while (visibleLen(lines.join("\n")) > limit && lines.length > 3) lines.splice(lines.length - 3, 1);
+  return lines.join("\n");
+}
 
 async function tg(method, body) {
   const url = `${process.env.TELEGRAM_API || "https://api.telegram.org"}/bot${token}/${method}`;
@@ -74,14 +83,15 @@ if (!token || !chat) {
       continue;
     }
     const lines = look.items.map((it, n) => `${n + 1}. <a href="${esc(affiliateUrl(it.url, cfg, `tg-${id}`))}">${esc(it.name)}</a>: <b>${inr(it.price)}</b>${it.wasPrice ? ` (was ${inr(it.wasPrice)})` : ""}`);
-    const caption = [
+    let caption = [
       `<b>${esc(look.hook)}</b>`,
       "",
       ...lines,
       "",
       `Prices checked today · ${esc([...new Set(look.items.map((i) => i.store))].join(", "))}`,
       `<i>#affiliate: we may earn a small commission</i>`,
-    ].join("\n").slice(0, 1024);
+    ].join("\n");
+    caption = fitCaption(caption);
     try {
       let photoFile = null;
       const local = path.join(paths.out, `${id}.cover.jpg`);
