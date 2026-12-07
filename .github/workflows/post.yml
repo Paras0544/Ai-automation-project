@@ -29,7 +29,7 @@ jobs:
           start="2026-12-05"
           [ "${{ github.event.schedule }}" = "47 8 * * *" ] && start="2026-12-12"
           paused=$(node -e 'try{console.log(require("./data/strategy.json").rampPaused?"1":"0")}catch{console.log("0")}')
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { [ "$today" \> "$start" ] || [ "$today" = "$start" ]; } && [ "$paused" = "0" ]; then echo "go=1" >> $GITHUB_OUTPUT; else echo "slot opens $start (paused=$paused)"; echo "go=0" >> $GITHUB_OUTPUT; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || { { [ "$today" \> "$start" ] || [ "$today" = "$start" ]; } && [ "$paused" = "0" ]; }; then echo "go=1" >> $GITHUB_OUTPUT; else echo "slot opens $start (paused=$paused)"; echo "go=0" >> $GITHUB_OUTPUT; fi
       - uses: actions/setup-node@v4
         if: steps.gate.outputs.go == '1'
         with:

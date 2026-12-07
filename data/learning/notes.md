@@ -139,3 +139,4 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Scheduler: Extra posts' 6 Dec slot fired 21:31 UTC (~7.7 h late, idle, paused=1). Chain on time; no backstop needed.
 - Spot-check: store unreachable from this cloud check again (curl 000); Telegram/Instagram both re-check prices live before posting.
 - Checks: tsc/site/mock auto not run (no node_modules in this sandbox and the change only touches telegram.mjs, which none of them load); node --check + a caption unit test passed.
+- Second bug found while testing: post.yml's gate `dispatch || date && not-paused` parsed as `(dispatch || date) && not-paused`, so a manual dispatch was idle whenever rampPaused (the comment says dispatch always goes). Fixed the braces; scheduled slots still idle while paused and tick.sh still checks rampPaused itself before dispatching.
