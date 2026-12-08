@@ -195,14 +195,6 @@
         "_error": "(#10) Application does not have permission for this action"
       },
       {
-        "at": "2026-12-02T03:52:30.450Z",
-        "ageH": 48,
-        "likes": 0,
-        "comments": 0,
-        "_limited": true,
-        "_error": "(#10) Application does not have permission for this action"
-      },
-      {
         "at": "2026-12-02T05:33:21.356Z",
         "ageH": 50,
         "likes": 0,
@@ -254,6 +246,11 @@
         "at": "2026-12-07T14:18:25.401Z",
         "ageH": 178,
         "_error": "Unsupported get request. Object with ID '18135888844763598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-08T03:49:30.876Z",
+        "ageH": 192,
+        "_error": "Unsupported get request. Object with ID '18135888844763598' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -276,14 +273,6 @@
       {
         "at": "2026-12-01T03:53:47.802Z",
         "ageH": 0,
-        "likes": 0,
-        "comments": 0,
-        "_limited": true,
-        "_error": "(#10) Application does not have permission for this action"
-      },
-      {
-        "at": "2026-12-02T03:52:31.144Z",
-        "ageH": 24,
         "likes": 0,
         "comments": 0,
         "_limited": true,
@@ -341,6 +330,11 @@
         "at": "2026-12-07T14:18:26.761Z",
         "ageH": 154,
         "_error": "Unsupported get request. Object with ID '18091535843297886' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-08T03:49:32.278Z",
+        "ageH": 168,
+        "_error": "Unsupported get request. Object with ID '18091535843297886' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
     "format": "steal",
@@ -362,14 +356,6 @@
       {
         "at": "2026-12-01T22:10:11.152Z",
         "ageH": 0,
-        "likes": 0,
-        "comments": 0,
-        "_limited": true,
-        "_error": "(#10) Application does not have permission for this action"
-      },
-      {
-        "at": "2026-12-02T03:52:32.243Z",
-        "ageH": 6,
         "likes": 0,
         "comments": 0,
         "_limited": true,
@@ -426,6 +412,11 @@
       {
         "at": "2026-12-07T14:18:27.844Z",
         "ageH": 136,
+        "_error": "Unsupported get request. Object with ID '18114184649268856' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      },
+      {
+        "at": "2026-12-08T03:49:33.619Z",
+        "ageH": 150,
         "_error": "Unsupported get request. Object with ID '18114184649268856' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
       }
     ],
