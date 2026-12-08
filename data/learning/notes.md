@@ -140,3 +140,10 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Spot-check: store unreachable from this cloud check again (curl 000); Telegram/Instagram both re-check prices live before posting.
 - Checks: tsc/site/mock auto not run (no node_modules in this sandbox and the change only touches telegram.mjs, which none of them load); node --check + a caption unit test passed.
 - Second bug found while testing: post.yml's gate `dispatch || date && not-paused` parsed as `(dispatch || date) && not-paused`, so a manual dispatch was idle whenever rampPaused (the comment says dispatch always goes). Fixed the braces; scheduled slots still idle while paused and tick.sh still checks rampPaused itself before dispatching.
+
+## 2026-12-08 daily check
+- STILL BLOCKED (day 6): today's Daily reels (chain dispatch 03:48 UTC, on time) failed to post which-fit-wins-winter-layers with the same Graph API "Object with ID 17841461989685675 does not exist / missing permissions". Nothing on Instagram since 1 Dec 22:10 UTC. No Instagram/Meta mail in Gmail in the last 2 days. rampPaused stays true.
+- Telegram-when-blocked works (7 Dec: versus msg 7, trousers drop msg 8), but today Telegram had nothing to post: both waiting reels were already sent there and the auto-plan guard still counted them as "waiting", so 0 reels were made. The channel would have gone quiet for the whole lock.
+- Improved: auto.mjs's blocked guard now ignores reels already on Telegram (unless TG_WHEN_IG_BLOCKED=0) and, while blocked, plans at most 1 reel/day (was 2), so Telegram gets one fresh reel a day without burning the no-repeat window. Tested with mock auto (both branches) + tsc + site.
+- Scheduler: Extra posts' 7 Dec 13:47 UTC slot fired 03:13 UTC 8 Dec (~13.5 h late, idle, paused=1). Daily reels chain on time; no backstop needed. Comment to DM long-poll run in progress (normal, 345-min job).
+- Spot-check: store unreachable from this cloud check again (fetch failed); live price re-checks run before every post. Feeds from GitHub today: 176 in stock; thin types: jeans 2, loafer 2, co-ord 0.

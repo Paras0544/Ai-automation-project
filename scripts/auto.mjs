@@ -42,7 +42,10 @@ const ideas = [...manual];
   // Your own lines in data/ideas.txt go first; the rest is chosen by the learning loop (data/strategy.json)
   // While Instagram can't load the account (dm.json accountBlocked), don't keep planning reels that can't post:
   // each one uses up the no-repeat window on a thin catalogue. Hold auto-planning once 2+ fresh QC-passed reels wait.
+  // Telegram still posts while Instagram is blocked (telegram.mjs, TG_WHEN_IG_BLOCKED), so a reel already sent there
+  // doesn't count as waiting: keep exactly one fresh reel coming per day for Telegram, no more.
   let holdAuto = false;
+  let blockedCap = Infinity;
   try {
     const blocked = JSON.parse(fs.readFileSync(path.join(paths.root, "data", "learning", "dm.json"), "utf8")).accountBlocked;
     if (blocked && process.env.FORCE_PLAN !== "1") {
@@ -52,14 +55,19 @@ const ideas = [...manual];
       const waiting = fs.readdirSync(paths.looks).filter((f) => f.endsWith(".json"))
         .map((f) => { try { return JSON.parse(fs.readFileSync(path.join(paths.looks, f), "utf8")); } catch { return {}; } })
         .filter((l) => l.videoUrl && l.kind && l.kind !== "outfit" && !l.retired && l.qc?.pass === true && !posted[l.id]?.instagram && Date.parse(l.createdAt || 0) > since);
-      if (waiting.length >= 2) {
+      const tgOn = process.env.TG_WHEN_IG_BLOCKED !== "0";
+      const unsent = tgOn ? waiting.filter((l) => !posted[l.id]?.telegram) : waiting;
+      blockedCap = 1;
+      if (tgOn && waiting.length >= 2 && !unsent.length) {
+        console.log(`Instagram account blocked since ${blocked.since}; the ${waiting.length} waiting reels are already on Telegram. Planning 1 new reel for Telegram.`);
+      } else if (waiting.length >= 2) {
         holdAuto = true;
         console.log(`Instagram account blocked since ${blocked.since}; ${waiting.length} fresh QC-passed reels already wait (${waiting.map((l) => l.id).join(", ")}). Not auto-planning more today (FORCE_PLAN=1 overrides).`);
       }
     }
   } catch {}
   if (ideas.length < n && !holdAuto) {
-    const auto = nextIdeas(n - ideas.length);
+    const auto = nextIdeas(Math.max(0, Math.min(n, blockedCap) - ideas.length));
     if (auto.length) console.log(`Auto-picked: ${auto.join("  ||  ")}`);
     ideas.push(...auto);
   }
