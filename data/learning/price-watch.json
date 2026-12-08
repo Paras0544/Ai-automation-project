@@ -1,9 +1,14 @@
 {
   "guess-the-price-polos": {
     "comments": [],
-    "checkedAt": "2026-12-08T03:49:29.012Z",
+    "checkedAt": "2026-12-08T15:00:10.051Z",
     "source": "weekly review manual spot-check of live product pages",
     "changes": [
+      {
+        "name": "Off White Textured Regular Fit Polo",
+        "was": 999,
+        "now": 1424
+      },
       {
         "name": "Green Knitted Regular Fit Polo",
         "was": 999,
@@ -47,12 +52,28 @@
             "now": 1819
           }
         ]
+      },
+      {
+        "at": "2026-12-08T15:00:10.051Z",
+        "key": "[[\"Off White Textured Regular Fit Polo\",1424],[\"Green Knitted Regular Fit Polo\",1819]]",
+        "changes": [
+          {
+            "name": "Off White Textured Regular Fit Polo",
+            "was": 999,
+            "now": 1424
+          },
+          {
+            "name": "Green Knitted Regular Fit Polo",
+            "was": 999,
+            "now": 1819
+          }
+        ]
       }
     ]
   },
   "trousers-under-1-299": {
     "comments": [],
-    "checkedAt": "2026-12-08T03:49:29.561Z",
+    "checkedAt": "2026-12-08T15:00:10.453Z",
     "source": "weekly review manual spot-check of live product pages",
     "changes": [
       {
@@ -103,7 +124,7 @@
   },
   "steal-the-look-winter-layers-under-4-999": {
     "comments": [],
-    "checkedAt": "2026-12-08T03:49:29.916Z",
+    "checkedAt": "2026-12-08T15:00:10.739Z",
     "changes": [],
     "history": [
       {
@@ -126,8 +147,13 @@
   },
   "steal-the-look-old-money-under-4-999": {
     "comments": [],
-    "checkedAt": "2026-12-08T03:49:30.313Z",
+    "checkedAt": "2026-12-08T15:00:11.013Z",
     "changes": [
+      {
+        "name": "Off White Textured Regular Polo",
+        "was": 999,
+        "now": 1424
+      },
       {
         "name": "Navy Regular Pleated Casual Trousers",
         "was": 1299,
@@ -166,12 +192,28 @@
             "now": 2079
           }
         ]
+      },
+      {
+        "at": "2026-12-08T15:00:11.013Z",
+        "key": "[[\"Off White Textured Regular Polo\",1424],[\"Navy Regular Pleated Casual Trousers\",2079]]",
+        "changes": [
+          {
+            "name": "Off White Textured Regular Polo",
+            "was": 999,
+            "now": 1424
+          },
+          {
+            "name": "Navy Regular Pleated Casual Trousers",
+            "was": 1299,
+            "now": 2079
+          }
+        ]
       }
     ]
   },
   "sweaters-under-2-999": {
     "comments": [],
-    "checkedAt": "2026-12-08T03:49:30.826Z",
+    "checkedAt": "2026-12-08T15:00:11.372Z",
     "changes": [],
     "history": []
   }

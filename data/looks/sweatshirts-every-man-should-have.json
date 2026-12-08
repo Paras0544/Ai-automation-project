@@ -1,0 +1,133 @@
+{
+  "id": "sweatshirts-every-man-should-have",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweatshirts every man should have",
+  "type": "sweatshirt",
+  "budget": 2499,
+  "hook": "Sweatshirts every man should have",
+  "subhook": "ye winter wardrobe upgrade kar denge",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Must have clean sweatshirts to upgrade your winter style",
+  "hashtags": [
+    "menswear",
+    "sweatshirts",
+    "winterfashion",
+    "streetwear",
+    "mensstyle"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-08T14:57:41.933Z",
+  "createdAt": "2026-12-08T14:57:41.933Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-philis-ow",
+      "name": "Off-white graphic crew-neck sweatshirt",
+      "why": "Pair with relaxed beige trousers",
+      "store": "The Bear House",
+      "price": 2499,
+      "image": "catalog/thebearhouse-philis-ow.jpg",
+      "url": "https://thebearhouse.com/products/philis-ow",
+      "productTitle": "Off-White Relaxed Fit Graphic Crew-Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "cutout": "cutout/thebearhouse-philis-ow.png"
+    },
+    {
+      "catalogId": "thebearhouse-philis-dkbr",
+      "name": "Dark Brown Relaxed Fit Sweatshirt",
+      "why": "Style with dark grey cargos",
+      "store": "The Bear House",
+      "price": 2499,
+      "image": "catalog/thebearhouse-philis-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/philis-dkbr",
+      "productTitle": "Dark Brown Relaxed Fit Graphic Crew-Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 5,
+      "cutout": "cutout/thebearhouse-philis-dkbr.png"
+    },
+    {
+      "catalogId": "thebearhouse-blend",
+      "name": "White Printed Relaxed Fit Hoodie",
+      "why": "Layer under a denim jacket",
+      "store": "The Bear House",
+      "price": 2099,
+      "image": "catalog/thebearhouse-blend.jpg",
+      "url": "https://thebearhouse.com/products/blend",
+      "productTitle": "Men White Printed Relaxed Fit Hoodie",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "mrp": 2999,
+      "cutout": "cutout/thebearhouse-blend.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.77,
+    3,
+    2.8,
+    3.1,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweatshirts-every-man-should-have-0.wav",
+      "from": 0.1,
+      "seconds": 2.42,
+      "text": "ये तीन sweatshirts हर बंदे के पास होनी चाहिए।"
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-1.wav",
+      "from": 2.87,
+      "seconds": 2.65,
+      "text": "Off-white graphic वाला layered fits पर गज़ब लगेगा।"
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-2.wav",
+      "from": 5.87,
+      "seconds": 2.45,
+      "text": "Dark brown relaxed fit एकदम clean दिखता है।"
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-3.wav",
+      "from": 8.67,
+      "seconds": 2.75,
+      "text": "White printed hoodie पहनकर सॉलिड streetwear look पाओ।"
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-4.wav",
+      "from": 11.77,
+      "seconds": 2.58,
+      "text": "Prices और links के लिए नीचे LINK comment करो!"
+    }
+  ],
+  "music": "music/audio_2dd00a3bbb.mp3",
+  "coverSeconds": 14.2,
+  "qc": {
+    "pass": true,
+    "score": 8,
+    "issues": [],
+    "improvements": [
+      "Rebalance vertical element placement on the final grid frame to eliminate the large empty space at the bottom.",
+      "Add subtle drop shadows behind cut-out product photos to create visual depth on the cream background.",
+      "Increase contrast and size of CTA text inside the button to make the call to action pop even more."
+    ],
+    "at": "2026-12-08T15:00:02.519Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-every-man-should-have.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-every-man-should-have.cover.jpg",
+  "postCaption": "Must have clean sweatshirts to upgrade your winter style\n\n1. Off-white graphic crew-neck sweatshirt – ₹2,499 (The Bear House)\n2. Dark Brown Relaxed Fit Sweatshirt – ₹2,499 (The Bear House)\n3. White Printed Relaxed Fit Hoodie – ₹2,099 (The Bear House)\nPrices checked 8 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#menswear #sweatshirts #winterfashion #streetwear #mensstyle",
+  "publishedAt": "2026-12-08T15:00:04.845Z"
+}

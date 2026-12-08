@@ -37,3 +37,4 @@ Which fit wins: date night | date night | 5499 | versus  ->  which-fit-wins-date
 Steal the look: office smart under ₹5,499 | office smart | 5499 | steal  ->  steal-the-look-office-smart-under-5-499
 Trousers every man should have | trouser | 1999 | drop  ->  trousers-every-man-should-have
 Which fit wins: winter layers | winter layers | 5499 | versus  ->  which-fit-wins-winter-layers
+Sweatshirts every man should have | sweatshirt | 2499 | drop  ->  sweatshirts-every-man-should-have
