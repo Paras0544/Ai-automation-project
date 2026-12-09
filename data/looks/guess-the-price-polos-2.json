@@ -1,0 +1,134 @@
+{
+  "id": "guess-the-price-polos-2",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: polos",
+  "type": "polo",
+  "budget": 1999,
+  "hook": "Bet you cannot guess these polo prices",
+  "subhook": "sahi price guess karke dikhao",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Minimal textured knit polo t-shirts for men.",
+  "hashtags": [
+    "mensfashion",
+    "polotshirts",
+    "knitpolo",
+    "indianmenswear",
+    "mensfit"
+  ],
+  "hookStyle": "bold-claim",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-09T17:26:40.272Z",
+  "createdAt": "2026-12-09T17:26:40.272Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-southe",
+      "name": "Men Green Knitted Polo",
+      "why": "Pair with cream tailored trousers",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-southe.jpg",
+      "url": "https://thebearhouse.com/products/southe",
+      "productTitle": "Men Green Knitted Regular Fit Polo Collar T-shirt",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-zivo-pk",
+      "name": "Peach Geometric Knit Polo",
+      "why": "Style with relaxed pleated pants",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-zivo-pk.jpg",
+      "url": "https://thebearhouse.com/products/zivo-pk",
+      "productTitle": "Peach Geometric Knit Regular Fit Polo with Zip Placket & Solid Collar",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899
+    },
+    {
+      "catalogId": "thebearhouse-rail-ow",
+      "name": "Off White Textured Polo",
+      "why": "Layer under a dark jacket",
+      "store": "The Bear House",
+      "price": 1424,
+      "image": "catalog/thebearhouse-rail-ow.jpg",
+      "url": "https://thebearhouse.com/products/rail-ow",
+      "productTitle": "Off White Textured Regular Fit Polo with Contrast Tipping Detail",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 1899
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.65,
+    2.76,
+    2.84,
+    2.7,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/guess-the-price-polos-2-0.wav",
+      "from": 0.1,
+      "seconds": 3.3,
+      "text": "शर्त लगा लो, इन polos का price guess करके दिखाओ!"
+    },
+    {
+      "src": "vo/guess-the-price-polos-2-1.wav",
+      "from": 3.75,
+      "seconds": 2.41,
+      "text": "green knit वाला classy लगता है, price guess करो!"
+    },
+    {
+      "src": "vo/guess-the-price-polos-2-2.wav",
+      "from": 6.51,
+      "seconds": 2.49,
+      "text": "peach geometric का price बताओ, look subtle है!"
+    },
+    {
+      "src": "vo/guess-the-price-polos-2-3.wav",
+      "from": 9.35,
+      "seconds": 2.04,
+      "text": "office fit off white textured का price सोचो?"
+    },
+    {
+      "src": "vo/guess-the-price-polos-2-4.wav",
+      "from": 12.05,
+      "seconds": 2.37,
+      "text": "links के लिए comment section में LINK लिखो!"
+    }
+  ],
+  "music": "music/audio_6e481a0b9e.mp3",
+  "coverSeconds": 14.7,
+  "qc": {
+    "pass": false,
+    "score": 4,
+    "issues": [
+      "Frame 2 has a layout misalignment with a black bar on the left margin, cutting off text on the right ('WELL' instead of 'WELL PRICED')."
+    ],
+    "improvements": [
+      "Fix canvas alignment in Frame 2 to eliminate the black side bar and prevent header text truncation.",
+      "Include MRP strikethroughs next to the real prices on the grid card to highlight the discount value.",
+      "Maintain consistent text positioning and padding across all frame cards."
+    ],
+    "at": "2026-12-09T17:28:42.237Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-polos-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-polos-2.cover.jpg",
+  "postCaption": "Minimal textured knit polo t-shirts for men.\n\n1. Men Green Knitted Polo – ₹1,819 (The Bear House)\n2. Peach Geometric Knit Polo – ₹1,519 (The Bear House)\n3. Off White Textured Polo – ₹1,424 (The Bear House)\nPrices checked 9 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensfashion #polotshirts #knitpolo #indianmenswear #mensfit",
+  "publishedAt": "2026-12-09T17:28:46.563Z"
+}
