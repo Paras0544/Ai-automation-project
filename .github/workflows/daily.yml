@@ -36,7 +36,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ${{ github.workspace }}/.u2net
-          key: u2net-isnet-general-use
+          key: u2net-isnet-cloth-seg
       - run: pip install --quiet "rembg[cpu]" pillow scipy || echo "rembg unavailable, drop reels will use framed photos"
       - name: Check the Gemini key is set
         run: |

@@ -113,7 +113,8 @@ for (const file of files) {
     shoeLooks.push([fp, look]);
     for (const it of look.items) {
       const rel = `cutout/${path.basename(it.image).replace(/\.[a-z]+$/i, "")}.png`;
-      if (!fs.existsSync(path.join(publicDir, rel))) jobs.push([path.join(publicDir, it.image), path.join(publicDir, rel)]);
+      // bottoms: keep just the trousers, not the model's shirt and shoes (versus QC fails 4 and 10 Dec 2026)
+      if (!fs.existsSync(path.join(publicDir, rel))) jobs.push([...(it.category === "bottom" ? ["--garment=lower"] : []), path.join(publicDir, it.image), path.join(publicDir, rel)]);
     }
   }
   if (jobs.length) {
