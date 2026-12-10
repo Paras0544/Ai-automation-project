@@ -40,3 +40,4 @@ Which fit wins: winter layers | winter layers | 5499 | versus  ->  which-fit-win
 Sweatshirts every man should have | sweatshirt | 2499 | drop  ->  sweatshirts-every-man-should-have
 Guess the price: sweaters | sweater | 2999 | guess  ->  guess-the-price-sweaters-2
 Guess the price: polos | polo | 1999 | guess  ->  guess-the-price-polos-2
+Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual-2
