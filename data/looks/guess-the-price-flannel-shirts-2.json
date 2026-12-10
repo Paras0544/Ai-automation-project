@@ -1,0 +1,126 @@
+{
+  "id": "guess-the-price-flannel-shirts-2",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: flannel shirts",
+  "type": "flannel",
+  "budget": 1999,
+  "hook": "POV: You try guessing these flannel prices",
+  "subhook": "sahi price guess karke dekho",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Testing your fashion price guessing skills on flannels",
+  "hashtags": [],
+  "hookStyle": "pov",
+  "hashtagStyle": "none",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-10T18:59:50.858Z",
+  "createdAt": "2026-12-10T18:59:50.858Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-tbh-olula-bl",
+      "name": "Blue Solid Relaxed Fit Overshirt",
+      "why": "Layer over white ribbed tee",
+      "store": "The Bear House",
+      "price": 1724,
+      "image": "catalog/thebearhouse-tbh-olula-bl.jpg",
+      "url": "https://thebearhouse.com/products/tbh-olula-bl",
+      "productTitle": "Blue Solid Relaxed Fit Overshirt with Flap Pockets",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 2299
+    },
+    {
+      "catalogId": "thebearhouse-parto-gr",
+      "name": "Dark Green Checked Regular Shirt",
+      "why": "Pair with relaxed charcoal trousers",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-parto-gr.jpg",
+      "url": "https://thebearhouse.com/products/parto-gr",
+      "productTitle": "Dark Green Checked Regular Fit Flannel Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899
+    },
+    {
+      "catalogId": "thebearhouse-tbh-coruma-mc",
+      "name": "Multicolor Flannel Check Casual Shirt",
+      "why": "Unbutton over black tank top",
+      "store": "The Bear House",
+      "price": 1329,
+      "image": "catalog/thebearhouse-tbh-coruma-mc.jpg",
+      "url": "https://thebearhouse.com/products/tbh-coruma-mc",
+      "productTitle": "Multicolor Flannel Check Slim Fit Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 1899
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.67,
+    3.39,
+    2.89,
+    3.27,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/guess-the-price-flannel-shirts-2-0.wav",
+      "from": 0.1,
+      "seconds": 2.32,
+      "text": "इन तीनों flannels का price guess करके दिखाओ."
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-2-1.wav",
+      "from": 2.77,
+      "seconds": 3.04,
+      "text": "solid blue Overshirt layering के लिए, price बताओ?"
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-2-2.wav",
+      "from": 6.16,
+      "seconds": 2.54,
+      "text": "बताओ dark green check का price, weekend vibe!"
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-2-3.wav",
+      "from": 9.05,
+      "seconds": 2.92,
+      "text": "कितने का होगा multicolor flannel, standout look है!"
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-2-4.wav",
+      "from": 12.32,
+      "seconds": 2.45,
+      "text": "सबके links चाहिए तो comment करो LINK अभी!"
+    }
+  ],
+  "music": "music/audio_61e89c3339.mp3",
+  "coverSeconds": 14.97,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Show the original MRP with a strikethrough on the reveal screen to emphasize the discount and savings.",
+      "Include a zoom-in or fabric close-up frame to clearly showcase the flannel texture.",
+      "Add a Hinglish voiceover asking viewers to guess the price before revealing to increase watch time and retention."
+    ],
+    "at": "2026-12-10T19:02:54.195Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts-2.cover.jpg",
+  "postCaption": "Testing your fashion price guessing skills on flannels\n\n1. Blue Solid Relaxed Fit Overshirt – ₹1,724 (The Bear House)\n2. Dark Green Checked Regular Shirt – ₹1,519 (The Bear House)\n3. Multicolor Flannel Check Casual Shirt – ₹1,329 (The Bear House)\nPrices checked 11 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.",
+  "publishedAt": "2026-12-10T19:02:56.176Z"
+}

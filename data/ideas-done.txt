@@ -42,3 +42,4 @@ Guess the price: sweaters | sweater | 2999 | guess  ->  guess-the-price-sweaters
 Guess the price: polos | polo | 1999 | guess  ->  guess-the-price-polos-2
 Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual-2
 Which fit wins: date night | date night | 5499 | versus  ->  which-fit-wins-date-night-2
+Guess the price: flannel shirts | flannel | 1999 | guess  ->  guess-the-price-flannel-shirts-2
