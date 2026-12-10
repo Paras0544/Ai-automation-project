@@ -1,41 +1,25 @@
 {
-  "date": "2026-12-09",
-  "pages": [
+  "date": "2026-12-10",
+  "method": "web only; Instagram not opened (account locked day 8, principles.md: no Instagram browsing from automation until Paras clears it)",
+  "pages": [],
+  "web": [
     {
-      "username": "linen_alchemy",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "IGI, Top 10 men's winter fashion trends for 2026",
+      "url": "https://investmentguruindia.com/newsdetail/top-10-men-s-winter-fashion-trends-for-2026678409",
+      "date": "2026-11-09",
+      "notes": "oversized overcoats, leather bomber/cropped/biker jackets, Fair Isle/cable/striped sweaters, chunky cardigans, wide-leg denim, pleated + corduroy trousers, suede jackets, Chelsea boots, varsity jackets; chocolate brown, olive, camel, beige, burgundy, charcoal, forest green, cream"
     },
     {
-      "username": "budgetfitzz",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "Elle India, winter fashion trends for men",
+      "url": "https://elle.in/fashion/winter-fashion-trends-for-men-10789123",
+      "date": "2025-11-20",
+      "notes": "leather jackets, turtlenecks, knitted vests, overcoats, shackets, chunky ribbed + cable knits, relaxed trousers, straight denim; olive, beige, rust, charcoal, walnut"
     },
     {
-      "username": "mens__fashion_vibes",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "streetstyleforgents",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "tiptopgents",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "theformaledit",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "vishalkalra_",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "aftabkasmani_",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
-    },
-    {
-      "username": "kinshukwearss",
-      "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
+      "source": "DaMENSCH, New Year party outfit ideas",
+      "url": "https://www.damensch.com/blog/new-year-party-outfit-ideas",
+      "date": "undated (2026)",
+      "notes": "smart casual for NYE: overshirt over tee, bomber over solid tee, monochrome sets, polo + tailored trousers, textured tee + neutral chinos"
     }
   ]
 }
