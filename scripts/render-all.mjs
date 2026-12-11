@@ -191,6 +191,17 @@ const tracks = fs.existsSync(path.join(publicDir, "music")) ? fs.readdirSync(pat
 const { pickVariant } = await import("./lib/strategy.mjs");
 const pickTrack = () => (tracks.length ? `music/${pickVariant("music", tracks)}` : undefined);
 
+// second at which QC samples the first product card: opening scene length (as DropReel/ProductReel compute it,
+// stretched by a voiceover) plus time for the card's entrance animation to settle
+export function qcCardSecond(look) {
+  if (look.kind === "versus") return 3.0 + 1.6; // versus scenes are fixed length
+  const base = look.kind === "drop" ? 2.6 : 1.7;
+  const n = look.items?.length ?? 0;
+  const vo = Array.isArray(look.sceneSeconds) && look.sceneSeconds.length === n + 2 ? look.sceneSeconds[0] : 0;
+  const settle = look.kind === "drop" ? 1.0 : look.kind === "guess" ? 2.2 : 1.4;
+  return Math.max(base, vo) + settle;
+}
+
 for (const file of files) {
   const look = JSON.parse(fs.readFileSync(path.join(looksDir, file), "utf8"));
   if (!look.music && tracks.length && look.kind && look.kind !== "outfit") look.music = pickTrack();
@@ -226,7 +237,9 @@ for (const file of files) {
         [f(1.0), path.join(outDir, `${look.id}.qc-hook.jpg`)],
         // first product card, sampled once its entrance animation has settled (versus/drop scenes start with a
         // spring-in, so sampling 0.1 s into the scene showed a blank panel and failed both versus reels, 3-4 Dec)
-        [f(look.kind === "versus" ? 3.0 + 1.6 : look.kind === "drop" ? 2.6 + 1.0 : 1.7 + (look.kind === "guess" ? 2.2 : 1.4)), path.join(outDir, `${look.id}.qc-card.jpg`)],
+        // The opening scene's real length comes from sceneSeconds when a voiceover stretched it (11 Dec 2026: a drop
+        // hook ran 3.59 s, the fixed 2.6 + 1.0 s sample hit card 01's first frame and QC failed a fine reel 3/10).
+        [f(qcCardSecond(look)), path.join(outDir, `${look.id}.qc-card.jpg`)],
       ];
       for (const [frame, output] of frames) await renderStill({ composition, serveUrl, inputProps: look, output, frame, imageFormat: "jpeg", jpegQuality: 70, browserExecutable });
       const qc = await qcReel(look, [...frames.map(([, o]) => o), path.join(outDir, `${look.id}.cover.jpg`)]);

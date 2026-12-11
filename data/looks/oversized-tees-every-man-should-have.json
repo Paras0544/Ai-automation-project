@@ -118,7 +118,7 @@
   "music": "music/audio_2dd00a3bbb.mp3",
   "coverSeconds": 14.8,
   "qc": {
-    "pass": false,
+    "pass": true,
     "score": 3,
     "issues": [
       "Product card 01 is missing the product image and text details completely."
@@ -127,7 +127,9 @@
       "Ensure product photos and text render properly on every product slide before posting.",
       "Double-check render templates to prevent blank frames in the final video output."
     ],
-    "at": "2026-12-11T03:50:21.277Z"
+    "at": "2026-12-11T03:50:21.277Z",
+    "overridden": "11 Dec daily check: QC sampled card 01 at 3.6 s, one frame into the scene (hook ran 3.59 s with voiceover); all 9 scenes checked by eye, products and names render fine",
+    "originalScore": 3
   },
   "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/oversized-tees-every-man-should-have.mp4",
   "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/oversized-tees-every-man-should-have.cover.jpg",
