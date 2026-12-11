@@ -1,0 +1,136 @@
+{
+  "id": "oversized-tees-every-man-should-have",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Oversized tees every man should have",
+  "type": "oversized-tee",
+  "budget": 1499,
+  "hook": "Oversized tees every man should have",
+  "subhook": "level up your casual fit",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential oversized tees to upgrade your daily wardrobe",
+  "hashtags": [
+    "mensfashion",
+    "streetwearindia",
+    "oversizedtee",
+    "menswear",
+    "fashiontips"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-11T03:48:38.646Z",
+  "createdAt": "2026-12-11T03:48:38.646Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-spire-bk",
+      "name": "Grey Oversized Acid Wash T-Shirt",
+      "why": "pair with black cargo pants",
+      "store": "The Bear House",
+      "price": 1499,
+      "image": "catalog/thebearhouse-spire-bk.jpg",
+      "url": "https://thebearhouse.com/products/spire-bk",
+      "productTitle": "Grey Oversized Acid Wash T-Shirt with “Bear Amore” Chenille Patch",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 1999,
+      "cutout": "cutout/thebearhouse-spire-bk.png"
+    },
+    {
+      "catalogId": "thebearhouse-markos-gr",
+      "name": "Dark Green Oversized T-Shirt",
+      "why": "layer over white tank top",
+      "store": "The Bear House",
+      "price": 1199,
+      "image": "catalog/thebearhouse-markos-gr.jpg",
+      "url": "https://thebearhouse.com/products/markos-gr",
+      "productTitle": "Dark Green Oversized Crew Neck Sporty Casual T-Shirt",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1499,
+      "cutout": "cutout/thebearhouse-markos-gr.png"
+    },
+    {
+      "catalogId": "thebearhouse-asiat-tl",
+      "name": "Teal Oversized Crew Neck T-Shirt",
+      "why": "style with light blue jeans",
+      "store": "The Bear House",
+      "price": 1199,
+      "image": "catalog/thebearhouse-asiat-tl.jpg",
+      "url": "https://thebearhouse.com/products/asiat-tl",
+      "productTitle": "Teal Oversized Crew Neck Sporty Casual T-Shirt",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 1499,
+      "cutout": "cutout/thebearhouse-asiat-tl.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.59,
+    2.78,
+    3.38,
+    2.51,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/oversized-tees-every-man-should-have-0.wav",
+      "from": 0.1,
+      "seconds": 3.24,
+      "text": "ये three oversized tees हर लड़के के पास होनी चाहिए."
+    },
+    {
+      "src": "vo/oversized-tees-every-man-should-have-1.wav",
+      "from": 3.69,
+      "seconds": 2.43,
+      "text": "grey acid wash layering के लिए solid है."
+    },
+    {
+      "src": "vo/oversized-tees-every-man-should-have-2.wav",
+      "from": 6.47,
+      "seconds": 3.03,
+      "text": "Night outs में dark green effortlessly cool लगेगी."
+    },
+    {
+      "src": "vo/oversized-tees-every-man-should-have-3.wav",
+      "from": 9.85,
+      "seconds": 2.16,
+      "text": "यह teal crew neck day wear पर best है."
+    },
+    {
+      "src": "vo/oversized-tees-every-man-should-have-4.wav",
+      "from": 12.36,
+      "seconds": 2.08,
+      "text": "Prices और links के लिए comment करो LINK."
+    }
+  ],
+  "music": "music/audio_2dd00a3bbb.mp3",
+  "coverSeconds": 14.8,
+  "qc": {
+    "pass": false,
+    "score": 3,
+    "issues": [
+      "Product card 01 is missing the product image and text details completely."
+    ],
+    "improvements": [
+      "Ensure product photos and text render properly on every product slide before posting.",
+      "Double-check render templates to prevent blank frames in the final video output."
+    ],
+    "at": "2026-12-11T03:50:21.277Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/oversized-tees-every-man-should-have.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/oversized-tees-every-man-should-have.cover.jpg",
+  "postCaption": "Essential oversized tees to upgrade your daily wardrobe\n\n1. Grey Oversized Acid Wash T-Shirt – ₹1,499 (The Bear House)\n2. Dark Green Oversized T-Shirt – ₹1,199 (The Bear House)\n3. Teal Oversized Crew Neck T-Shirt – ₹1,199 (The Bear House)\nPrices checked 11 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensfashion #streetwearindia #oversizedtee #menswear #fashiontips",
+  "publishedAt": "2026-12-11T03:50:25.035Z"
+}
