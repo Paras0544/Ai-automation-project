@@ -45,3 +45,4 @@ Which fit wins: date night | date night | 5499 | versus  ->  which-fit-wins-date
 Guess the price: flannel shirts | flannel | 1999 | guess  ->  guess-the-price-flannel-shirts-2
 Oversized tees every man should have | oversized-tee | 1499 | drop  ->  oversized-tees-every-man-should-have
 Trousers every man should have | trouser | 1999 | drop  ->  trousers-every-man-should-have-2
+Steal the look: office smart under ₹5,499 | office smart | 5499 | steal  ->  steal-the-look-office-smart-under-5-500

@@ -1,0 +1,129 @@
+{
+  "id": "steal-the-look-office-smart-under-5-500",
+  "kind": "steal",
+  "format": "steal",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Steal the look: office smart under ₹5,499",
+  "type": "office smart",
+  "budget": 5499,
+  "hook": "The office outfit that upgrades your look",
+  "subhook": "effortless office style on budget",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Elevate your daily work outfit with this clean combination.",
+  "hashtags": [
+    "officewear",
+    "smartcasual",
+    "indianmenswear"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-12T03:48:27.331Z",
+  "createdAt": "2026-12-12T03:48:27.331Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-pharoh-wh",
+      "name": "White High-Neck Knitted Sweatshirt",
+      "why": "Layer for a smart silhouette",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-pharoh-wh.jpg",
+      "url": "https://thebearhouse.com/products/pharoh-wh",
+      "productTitle": "White Relaxed Fit High-Neck Knitted Sweatshirt with Classic Stripe Design",
+      "type": "sweatshirt",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 1999
+    },
+    {
+      "catalogId": "thebearhouse-arsino-br",
+      "name": "Brown Textured Casual Trousers",
+      "why": "Pairs cleanly with neutral knits",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-arsino-br.jpg",
+      "url": "https://thebearhouse.com/products/arsino-br",
+      "productTitle": "Brown Textured Regular Fit Casual Trousers with Front Pleats",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699
+    },
+    {
+      "catalogId": "thebearhouse-krolo-gy",
+      "name": "Grey Suede Slip-On Loafers",
+      "why": "Ties the smart aesthetic together",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-krolo-gy-g4.jpg",
+      "url": "https://thebearhouse.com/products/krolo-gy",
+      "productTitle": "Grey Suede Slip-On Loafers with Tassel Accent",
+      "type": "loafer",
+      "category": "footwear",
+      "sizesInStock": 6
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.37,
+    3.46,
+    3.11,
+    3.52,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-500-0.wav",
+      "from": 0.1,
+      "seconds": 3.02,
+      "text": "Office का boring outfit बदलके ये look steal करो!"
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-500-1.wav",
+      "from": 3.47,
+      "seconds": 3.11,
+      "text": "बारह सौ निन्यानवे में ये white high-neck crisp दिखेगा।"
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-500-2.wav",
+      "from": 6.93,
+      "seconds": 2.76,
+      "text": "साथ में brown trousers पहनना, तेरह सौ उनसठ में।"
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-500-3.wav",
+      "from": 10.04,
+      "seconds": 3.17,
+      "text": "Grey loafers elevate करेंगे, कीमत पच्चीस सौ निन्यानवे।"
+    },
+    {
+      "src": "vo/steal-the-look-office-smart-under-5-500-4.wav",
+      "from": 13.56,
+      "seconds": 2.6,
+      "text": "Comment करो LINK, पूरे outfit links के लिए!"
+    }
+  ],
+  "music": "music/audio_ddf5bf9edf.mp3",
+  "coverSeconds": 16.2,
+  "qc": {
+    "pass": true,
+    "score": 8,
+    "issues": [],
+    "improvements": [
+      "Ensure the hero photo featured on the cover matches the exact color scheme of the secondary items (brown trousers vs black contrast-stitched pants).",
+      "Pair brown trousers with tan or dark brown loafers rather than grey suede for better color coordination.",
+      "Add total savings percentage or combined MRP discount on the final grid card to emphasize value."
+    ],
+    "at": "2026-12-12T03:50:50.669Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-office-smart-under-5-500.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-office-smart-under-5-500.cover.jpg",
+  "postCaption": "Elevate your daily work outfit with this clean combination.\n\n1. White High-Neck Knitted Sweatshirt – ₹1,299 (The Bear House)\n2. Brown Textured Casual Trousers – ₹1,359 (The Bear House)\n3. Grey Suede Slip-On Loafers – ₹2,599 (The Bear House)\nFull look: ₹5,257 · prices checked 12 Dec\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#officewear #smartcasual #indianmenswear",
+  "publishedAt": "2026-12-12T03:50:53.018Z"
+}
