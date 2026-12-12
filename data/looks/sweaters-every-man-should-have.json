@@ -1,0 +1,149 @@
+{
+  "id": "sweaters-every-man-should-have",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweaters every man should have",
+  "type": "sweater",
+  "budget": 2999,
+  "hook": "Sweaters every man should have",
+  "subhook": "winter style crisp and clean",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential winter sweaters for a clean look",
+  "hashtags": [],
+  "hookStyle": "identity",
+  "hashtagStyle": "none",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-12T19:00:19.510Z",
+  "createdAt": "2026-12-12T19:00:19.510Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-vicente-bk",
+      "name": "Black Oversized Half-Zip Sweater",
+      "why": "Pair with grey pleated trousers",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-vicente-bk.jpg",
+      "url": "https://thebearhouse.com/products/vicente-bk",
+      "productTitle": "Black Elevated Oversized Ribbed Sweater with Half-Zip High Neck",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "cutout": "cutout/thebearhouse-vicente-bk.png"
+    },
+    {
+      "catalogId": "thebearhouse-alejandro-ny",
+      "name": "Navy Cable Knit Polo Sweater",
+      "why": "Layer over a white tee",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-alejandro-ny.jpg",
+      "url": "https://thebearhouse.com/products/alejandro-ny",
+      "productTitle": "Navy Regular Fit Self Design Polo Neck Sweater with Cable Knit",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-alejandro-ny.png"
+    },
+    {
+      "catalogId": "thebearhouse-benito-br",
+      "name": "Brown Ribbed Crew-Neck Sweater",
+      "why": "Style with off white chinos",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-benito-br.jpg",
+      "url": "https://thebearhouse.com/products/benito-br",
+      "productTitle": "Brown Elevated Regular Fit Self-Design Ribbed Crew-Neck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-benito-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-sharru-bg",
+      "name": "Beige & Off White Sweater",
+      "why": "Combine with dark straight denim",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-sharru-bg.jpg",
+      "url": "https://thebearhouse.com/products/sharru-bg",
+      "productTitle": "Beige & Off White Oversized Drop Shoulder Sweater with Colorblock Argyle Pattern",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-sharru-bg.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.65,
+    2.78,
+    2.87,
+    2.81,
+    2.4,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweaters-every-man-should-have-0.wav",
+      "from": 0.1,
+      "seconds": 2.3,
+      "text": "ये four sweaters हर बंदे के पास होने चाहिए।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-1.wav",
+      "from": 2.75,
+      "seconds": 2.43,
+      "text": "black half-zip वाला layering के लिए killer है।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-2.wav",
+      "from": 5.53,
+      "seconds": 2.52,
+      "text": "navy cable knit तुम्हें instant classy look देगा।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-3.wav",
+      "from": 8.4,
+      "seconds": 2.46,
+      "text": "brown ribbed piece daily wear में मस्त लगेगा।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-4.wav",
+      "from": 11.21,
+      "seconds": 2.05,
+      "text": "beige tone हर dark denim के साथ जमेगा।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-5.wav",
+      "from": 13.61,
+      "seconds": 2.62,
+      "text": "prices और links के लिए नीचे LINK comment करो।"
+    }
+  ],
+  "music": "music/audio_fa83385379.mp3",
+  "coverSeconds": 16.03,
+  "qc": {
+    "pass": false,
+    "score": 2,
+    "issues": [
+      "Product #1 photo is broken, showing only a cropped floating head instead of the black oversized half-zip sweater."
+    ],
+    "improvements": [
+      "Fix the background removal and cropping pipeline for product #1 so the sweater is fully visible.",
+      "Ensure cutout edges are clean and free from leftover background artifacts.",
+      "Implement a visual sanity check step before rendering frames to catch missing garment imagery."
+    ],
+    "at": "2026-12-12T19:01:39.871Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have.cover.jpg",
+  "postCaption": "Essential winter sweaters for a clean look\n\n1. Black Oversized Half-Zip Sweater – ₹2,799 (The Bear House)\n2. Navy Cable Knit Polo Sweater – ₹2,799 (The Bear House)\n3. Brown Ribbed Crew-Neck Sweater – ₹2,799 (The Bear House)\n4. Beige & Off White Sweater – ₹2,599 (The Bear House)\nPrices checked 13 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.",
+  "publishedAt": "2026-12-12T19:01:41.846Z"
+}
