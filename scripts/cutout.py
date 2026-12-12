@@ -13,6 +13,47 @@ session = new_session("isnet-general-use")
 _cloth = None
 
 
+def flat_waist(m):
+    """The cloth mask's top edge is ragged where the shirt meets the waistband (11 Dec 2026: a triangular spike and
+    a jagged notch above grey trousers, QC 3/10). Start the garment at the first row that spans ~the full trouser
+    width, so the cut-out gets a clean straight waistband."""
+    rows = np.where(m.any(1))[0]
+    if len(rows) < 10:
+        return m
+    top, bot = rows.min(), rows.max()
+    band = m[top + (bot - top) // 8: top + (bot - top) // 4]  # hip area: full width, legs not yet split
+    cols = np.where(band.any(0))[0]
+    if len(cols) < 10:
+        return m
+    l, r = cols.min(), cols.max()
+    for y in range(top, top + (bot - top) // 4):
+        if m[y, l:r + 1].mean() >= 0.9:
+            if y > top:
+                m = m.copy()
+                m[:y] = False
+            break
+    return m
+
+
+def drop_specks(out):
+    """Erase small detached bits (stray dark specks next to the garment, 11 Dec 2026 QC fail) that the
+    'separate pieces' check lets through because they're under 2% of the main piece."""
+    a = np.array(out.getchannel("A"))
+    labels, n = ndimage.label(a > 24)
+    if n <= 1:
+        return out
+    sizes = ndimage.sum(a > 24, labels, range(1, n + 1))
+    big = sizes.max()
+    small = np.isin(labels, [i + 1 for i, s in enumerate(sizes) if s < 0.02 * big])
+    if not small.any():
+        return out
+    a = a.copy()
+    a[small] = 0
+    out = out.copy()
+    out.putalpha(Image.fromarray(a))
+    return out
+
+
 def garment_only(img, out, cc):
     """Multiply the cut-out's alpha by a clothing-segmentation mask for one garment class.
     Returns None (keep the plain cut-out) when the garment mask looks unreliable."""
@@ -35,7 +76,9 @@ def garment_only(img, out, cc):
     a, b = rows.min() + (rows.max() - rows.min()) // 5, rows.max() - (rows.max() - rows.min()) // 10
     if (g[a:b] & sub[a:b]).sum() < 0.94 * max(1, sub[a:b].sum()):
         return None
-    keep = Image.fromarray(((labels == int(np.argmax(sizes)) + 1) * 255).astype("uint8"))
+    m = labels == int(np.argmax(sizes)) + 1
+    m = flat_waist(m)
+    keep = Image.fromarray((m * 255).astype("uint8"))
     keep = keep.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(1.5))
     alpha = (np.array(out.getchannel("A")).astype(np.float32) * np.array(keep).astype(np.float32) / 255).astype("uint8")
     out = out.copy()
@@ -66,6 +109,7 @@ for src, dst, cc in jobs:
                     print(f"cutout garment {cc} {src}")
             except Exception as e:  # cloth model missing or failed: the plain cut-out is still usable
                 print(f"cutout garment skipped {src}: {e}")
+        out = drop_specks(out)
         # broken cut-outs (complex poses, props) come out in pieces: keep the photo instead
         mask = np.array(out.getchannel("A")) > 128
         labels, n = ndimage.label(mask)
