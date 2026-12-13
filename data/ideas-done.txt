@@ -48,3 +48,4 @@ Trousers every man should have | trouser | 1999 | drop  ->  trousers-every-man-s
 Steal the look: office smart under ₹5,499 | office smart | 5499 | steal  ->  steal-the-look-office-smart-under-5-500
 Sweaters every man should have | sweater | 2999 | drop  ->  sweaters-every-man-should-have
 Steal the look: streetwear under ₹5,499 | streetwear | 5499 | steal  ->  steal-the-look-streetwear-under-5-500
+Guess the price: polos | polo | 1999 | guess  ->  guess-the-price-polos-3

@@ -1,0 +1,125 @@
+{
+  "id": "guess-the-price-polos-3",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: polos",
+  "type": "polo",
+  "budget": 1999,
+  "hook": "She said I lack style: guess these polos",
+  "subhook": "sahi price guess karo bhai",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Guess the prices of these clean textured polos",
+  "hashtags": [],
+  "hookStyle": "banter",
+  "hashtagStyle": "none",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-13T18:34:19.110Z",
+  "createdAt": "2026-12-13T18:34:19.110Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-mifroa-bl",
+      "name": "Dark Blue Regular Fit Polo",
+      "why": "Pair with relaxed beige trousers",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-mifroa-bl.jpg",
+      "url": "https://thebearhouse.com/products/mifroa-bl",
+      "productTitle": "Dark Blue Solid Regular Fit Polo with Printed Trim Detailing",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1699
+    },
+    {
+      "catalogId": "thebearhouse-zivo-pk",
+      "name": "Peach Geometric Knit Polo",
+      "why": "Style with off white pants",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-zivo-pk.jpg",
+      "url": "https://thebearhouse.com/products/zivo-pk",
+      "productTitle": "Peach Geometric Knit Regular Fit Polo with Zip Placket & Solid Collar",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899
+    },
+    {
+      "catalogId": "thebearhouse-southe",
+      "name": "Green Knitted Regular Fit Polo",
+      "why": "Pair with dark grey denim",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-southe.jpg",
+      "url": "https://thebearhouse.com/products/southe",
+      "productTitle": "Men Green Knitted Regular Fit Polo Collar T-shirt",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 2599
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.28,
+    3.44,
+    3.65,
+    3.47,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/guess-the-price-polos-3-0.wav",
+      "from": 0.1,
+      "seconds": 2.93,
+      "text": "उसने कहा style missing है, price guess कर लोगे?"
+    },
+    {
+      "src": "vo/guess-the-price-polos-3-1.wav",
+      "from": 3.38,
+      "seconds": 3.09,
+      "text": "Dark blue polo classy vibe देती है, price बताओ!"
+    },
+    {
+      "src": "vo/guess-the-price-polos-3-2.wav",
+      "from": 6.82,
+      "seconds": 3.3,
+      "text": "ये peach geometric pattern date ready है, price guess?"
+    },
+    {
+      "src": "vo/guess-the-price-polos-3-3.wav",
+      "from": 10.47,
+      "seconds": 3.12,
+      "text": "Outing पर green knit luxury लगेगी, price बोलो?"
+    },
+    {
+      "src": "vo/guess-the-price-polos-3-4.wav",
+      "from": 13.94,
+      "seconds": 2.75,
+      "text": "Links चाहिए तो comment में LINK लिखो अभी!"
+    }
+  ],
+  "music": "music/audio_77bf408ff0.mp3",
+  "coverSeconds": 16.57,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Add key fabric callouts (e.g., textured knit, 100% cotton) on product cards to emphasize quality and value.",
+      "Include a subtle countdown timer or pause cue on guessing frames to boost watch time and engagement."
+    ],
+    "at": "2026-12-13T18:37:48.019Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-polos-3.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-polos-3.cover.jpg",
+  "postCaption": "Guess the prices of these clean textured polos\n\n1. Dark Blue Regular Fit Polo – ₹1,359 (The Bear House)\n2. Peach Geometric Knit Polo – ₹1,519 (The Bear House)\n3. Green Knitted Regular Fit Polo – ₹1,819 (The Bear House)\nPrices checked 14 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.",
+  "publishedAt": "2026-12-13T18:37:50.499Z"
+}
