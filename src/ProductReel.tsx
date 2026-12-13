@@ -84,9 +84,29 @@ const Hook: React.FC<{ look: Look }> = ({ look }) => {
   const hero = look.items[0];
   const badge = look.priceDisplay === "dm-only" ? `Comment ${look.dmKeyword || "LINK"} for prices 📩` :
     look.kind === "guess" ? "Guess the price 👇" : look.kind === "pricedrop" ? "Price drops · tracked daily" : look.kind === "steal" ? `Full look under ${inr(look.budget ?? 0)}` : `Each under ${inr(look.budget ?? 0)}`;
+  // steal-the-look opens on all three pieces at once: the top's model photo alone showed the model's own
+  // jeans while the look sold grey cargos (QC notes 12 + 13 Dec 2026), so the bottom and shoes sit right under it.
+  const top = look.items.find((i) => i.category === "top" || i.category === "outerwear");
+  const bottom = look.items.find((i) => i.category === "bottom");
+  const shoes = look.items.find((i) => i.category === "footwear");
+  const split = look.kind === "steal" && top && bottom && shoes;
   return (
     <AbsoluteFill>
-      <Photo src={hero.image} zoomFrom={1.18} zoomTo={1.1} />
+      {split ? (
+        <AbsoluteFill style={{ background: "#fff" }}>
+          <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1180, overflow: "hidden" }}>
+            <Photo src={top.image} zoomFrom={1.12} zoomTo={1.06} />
+          </div>
+          <div style={{ position: "absolute", left: 0, top: 1188, width: 536, height: 732, overflow: "hidden", background: "#EDE7DD" }}>
+            <Img src={staticFile(bottom.image)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 78%" }} />
+          </div>
+          <div style={{ position: "absolute", left: 544, top: 1188, width: 536, height: 732, overflow: "hidden", background: "#F0F0F0", display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <Img src={staticFile(shoes.cutout || shoes.image)} style={{ width: "92%", height: "80%", objectFit: "contain" }} />
+          </div>
+        </AbsoluteFill>
+      ) : (
+        <Photo src={hero.image} zoomFrom={1.18} zoomTo={1.1} />
+      )}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.78) 0%, rgba(0,0,0,0.35) 38%, rgba(0,0,0,0) 60%)" }} />
       <div style={{ position: "absolute", top: 190, left: 70, right: 70 }}>
         <div style={{ transform: `translateY(${(1 - a) * 40}px)`, opacity: a, fontFamily: fonts.sans, fontWeight: 800, fontSize: 92, lineHeight: 1.05, color: "#fff", textShadow: "0 4px 24px rgba(0,0,0,0.4)" }}>{look.hook}</div>

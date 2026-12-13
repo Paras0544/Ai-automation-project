@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "sources": [
     "@budgetfitzz + @linen_alchemy (browser, 1-2 Dec 2026; NOT re-checked 6 or 10 Dec: @wellpriced.fit is still behind Instagram's security lock, day 8, so the scout stayed off Instagram)",
     "web 10 Dec 2026: IGI 'Top 10 men's winter fashion trends for 2026' (9 Nov 2026: leather bomber/biker, cable/Fair Isle knits, chunky cardigans, wide-leg denim, pleated + corduroy trousers, suede, Chelsea boots; chocolate brown, olive, camel, beige, burgundy, charcoal, cream); Elle India winter trends (leather jackets, turtlenecks, cable/ribbed knits, shackets, relaxed trousers, straight denim; olive/beige/rust/charcoal/walnut); DaMENSCH New Year party outfit ideas (overshirt over tee, bomber over solid tee, monochrome sets, polo + tailored trousers)",
     "web 6 Dec 2026: Esquire India wedding-season guide; CAIT 52 lakh weddings 21 Nov-15 Dec 2026, Malmas after; Ape to Gentleman winter guide"
   ],
-  "method": "web search only (Instagram browsing paused while the account is locked; last grid read 2 Dec)",
+  "method": "web search only, Sunday review 13 Dec 2026 (Instagram browsing still paused: account locked since 2 Dec; free Gemini has no search)",
   "outliersAnalysed": 0,
   "typeBoost": {
     "jacket": 1.3,
     "sweater": 1.3,
-    "oversized-tee": 1.0,
+    "oversized-tee": 1,
     "cargo": 1.2,
     "jeans": 1.25,
     "shacket": 1.15,
@@ -93,7 +93,8 @@
     "New Year versus idea: 'House party vs Club night' (relaxed knit + straight jeans vs dark monochrome + jacket), both cheap and wearable; names from the hook, never insulting.",
     "Versus reels: make the two fits clearly different (light vs dark, layered vs clean) but both wearable.",
     "Hooks: identity or banter beats price ('Her Ex vs You', 'every man should have'); keep price out of the hook.",
-    "Make the set feel curated: different colours and textures, same vibe."
+    "Make the set feel curated: different colours and textures, same vibe.",
+    "Winter extras (13 Dec review, Ape to Gentleman + Esquire India): wide or relaxed trousers with a zipped-up short jacket (bomber, trucker, track top) and knit vests over shirts are current; denim jackets count as on-trend."
   ],
   "businessIdeas": [
     "Myntra rolled out native affiliate product tags in Instagram Reels (Oct 2026, 1M+ sign-ups, 3x payouts in Big Fashion Festival). Once Glam Clan approves us, tag Myntra products in reels: a tap-to-buy tag beats comment-to-DM friction. Tagging is in the Instagram app, so it needs a 30-second manual step per reel until an API exists.",
