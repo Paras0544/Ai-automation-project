@@ -54,13 +54,29 @@ def drop_specks(out):
     return out
 
 
-def garment_only(img, out, cc):
-    """Multiply the cut-out's alpha by a clothing-segmentation mask for one garment class.
-    Returns None (keep the plain cut-out) when the garment mask looks unreliable."""
+def cloth():
     global _cloth
     if _cloth is None:
         _cloth = new_session("u2net_cloth_seg")
-    g = np.array(_cloth.predict(img, cc=cc)[0]) > 128
+    return _cloth
+
+
+def missed_top(img, out):
+    """True when the cut-out dropped the top the photo is selling. Close-ups where a dark knit fills the frame
+    (12 Dec 2026: vicente-bk, the sweater drop failed QC 2/10 showing 'only a cropped floating head') make the
+    background remover keep just the face. Tested on 119 catalogue photos: only vicente-bk has a big top
+    (20% of the frame) that the cut-out covers <50% of; every other top is >=50% covered (most >90%)."""
+    g = np.array(cloth().predict(img, cc="upper")[0]) > 128
+    if g.mean() < 0.15:  # trousers, shoes, small shirts in full-body shots: nothing to judge
+        return False
+    sub = np.array(out.getchannel("A")) > 128
+    return (g & sub).sum() < 0.5 * g.sum()
+
+
+def garment_only(img, out, cc):
+    """Multiply the cut-out's alpha by a clothing-segmentation mask for one garment class.
+    Returns None (keep the plain cut-out) when the garment mask looks unreliable."""
+    g = np.array(cloth().predict(img, cc=cc)[0]) > 128
     labels, n = ndimage.label(g)
     if n == 0:
         return None
@@ -101,6 +117,12 @@ for src, dst, cc in jobs:
     try:
         img = Image.open(src).convert("RGB")
         out = remove(img, session=session, post_process_mask=True)
+        try:
+            if missed_top(img, out):
+                print(f"cutout rejected {src}: kept only part of the subject (the top was dropped)")
+                continue
+        except Exception as e:  # cloth model missing or failed: fall through to the other checks
+            print(f"cutout top check skipped {src}: {e}")
         if cc:
             try:
                 g = garment_only(img, out, cc)
