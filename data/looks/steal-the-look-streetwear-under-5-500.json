@@ -1,0 +1,91 @@
+{
+  "id": "steal-the-look-streetwear-under-5-500",
+  "kind": "steal",
+  "format": "steal",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Steal the look: streetwear under ₹5,499",
+  "type": "streetwear",
+  "budget": 5499,
+  "hook": "She said I have zero fashion sense",
+  "subhook": "steal this streetwear look now",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Black high neck sweatshirt styled with grey cargo pants and dark brown sneakers.",
+  "hashtags": [
+    "streetwearindia",
+    "mensfashion",
+    "streetwearstyle",
+    "outfitideas",
+    "menswear"
+  ],
+  "hookStyle": "banter",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "off",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-13T03:48:16.962Z",
+  "createdAt": "2026-12-13T03:48:16.962Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-pharoh",
+      "name": "Black Relaxed High-Neck Sweatshirt",
+      "why": "pair with relaxed cargos",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-pharoh.jpg",
+      "url": "https://thebearhouse.com/products/pharoh",
+      "productTitle": "Black Relaxed Fit High-Neck Knitted Sweatshirt with Classic Stripe Design",
+      "type": "sweatshirt",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1999
+    },
+    {
+      "catalogId": "thebearhouse-car-sara",
+      "name": "Grey Straight Fit Cargo Pants",
+      "why": "adds contrast to the top",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-car-sara.jpg",
+      "url": "https://thebearhouse.com/products/car-sara",
+      "productTitle": "Grey Textured Waffle Weave Straight Fit Cargo Pants with Flap Pockets",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699
+    },
+    {
+      "catalogId": "thebearhouse-bearcourt-dkbr",
+      "name": "Dark brown low-top lace-up sneakers",
+      "why": "anchors the fit cleanly",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-bearcourt-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/bearcourt-dkbr",
+      "productTitle": "Dark Brown Low-Top Lace-Up Sneakers with White Contrast Overlays and Gum Sole",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6
+    }
+  ],
+  "flags": [],
+  "voiceoverError": "voice split looks wrong (\"ये black high-neck chill weather में, बारह सौ निन्यानवे।\" got 0.51 s)",
+  "music": "music/audio_9b5def363d.mp3",
+  "coverSeconds": 10.43,
+  "qc": {
+    "pass": true,
+    "score": 8,
+    "issues": [],
+    "improvements": [
+      "Ensure the pants worn by the model in the main photo match the exact product featured in the outfit breakdown grid (dark contrast-stitched denim vs. grey waffle cargos).",
+      "Include dedicated product breakdown frames for the pants and sneakers before transitioning into the final summary grid."
+    ],
+    "at": "2026-12-13T03:49:40.865Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-streetwear-under-5-500.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-streetwear-under-5-500.cover.jpg",
+  "postCaption": "Black high neck sweatshirt styled with grey cargo pants and dark brown sneakers.\n\n1. Black Relaxed High-Neck Sweatshirt – ₹1,299 (The Bear House)\n2. Grey Straight Fit Cargo Pants – ₹1,359 (The Bear House)\n3. Dark brown low-top lace-up sneakers – ₹2,799 (The Bear House)\nFull look: ₹5,457 · prices checked 13 Dec\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#streetwearindia #mensfashion #streetwearstyle #outfitideas #menswear",
+  "publishedAt": "2026-12-13T03:49:42.935Z"
+}
