@@ -125,14 +125,22 @@ export async function buildVoiceover(look, publicDir) {
   let lines = lang === "hi" && process.env.MOCK_AI !== "1" ? await hindiLines(look).catch((e) => { console.log(`  Hindi script failed (${e.message}), using English`); return null; }) : null;
   const usedLang = lines ? lang : "en";
   if (!lines) lines = voiceLines(look);
-  let clips;
-  if (process.env.MOCK_AI === "1") clips = mockClips(lines);
-  else {
-    const a = await speak(lines.join("\n\n"), { voice: process.env.WP_VOICE || readStrategy().voice || "Puck" });
-    clips = splitAtLongestPauses(a.pcm, a.rate, lines);
-  }
   // sanity: every line must have a plausible length, else don't use a garbled voiceover
-  const bad = clips.find((c) => { const w = c.text.split(/\s+/).length; return c.seconds < 0.12 * w || c.seconds > 1.0 * w + 1.0; });
+  const badClip = (cs) => cs.find((c) => { const w = c.text.split(/\s+/).length; return c.seconds < 0.12 * w || c.seconds > 1.0 * w + 1.0; });
+  let clips, bad;
+  if (process.env.MOCK_AI === "1") { clips = mockClips(lines); bad = badClip(clips); }
+  else {
+    // TTS pacing varies per call: a pause inside a line can outlast the pause between lines and the split
+    // lands mid-line (14 Dec 2026 flannels and 3 Dec sweaters lost their voiceover this way). One more take
+    // costs one TTS call and only happens on a bad split.
+    for (let take = 1; take <= 2; take++) {
+      const a = await speak(lines.join("\n\n"), { voice: process.env.WP_VOICE || readStrategy().voice || "Puck" });
+      clips = splitAtLongestPauses(a.pcm, a.rate, lines);
+      bad = badClip(clips);
+      if (!bad) break;
+      if (take === 1) console.log(`  voice split looked wrong ("${bad.text}" got ${bad.seconds.toFixed(2)} s), recording a second take`);
+    }
+  }
   if (bad) throw new Error(`voice split looks wrong ("${bad.text}" got ${bad.seconds.toFixed(2)} s)`);
   // scenes stretch to fit their line (plus a breath); the line starts 0.1 s into its scene
   const secs = base.map((b, k) => Number(Math.max(b, (clips[k]?.seconds || 0) + 0.35).toFixed(2)));
