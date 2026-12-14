@@ -1,0 +1,143 @@
+{
+  "id": "which-fit-wins-clean-casual-3",
+  "kind": "versus",
+  "format": "versus",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Which fit wins: clean casual",
+  "type": "clean casual",
+  "budget": 5499,
+  "hook": "Her Ex vs You",
+  "subhook": "kaun sa fit jeetega",
+  "sides": [
+    "Her Ex",
+    "You"
+  ],
+  "dmKeyword": "LINK",
+  "cta": "Comment 1 or 2 · LINK for every link",
+  "caption": "two clean casual fits compared side by side",
+  "hashtags": [
+    "mensfashion",
+    "streetwearindia",
+    "casualfits",
+    "outfitideas",
+    "fitcheck"
+  ],
+  "hookStyle": "versus",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "off",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-14T20:05:54.024Z",
+  "createdAt": "2026-12-14T20:05:54.024Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-qortog-bl",
+      "name": "Blue Oversized Crew Neck T-Shirt",
+      "why": "style with loose navy trousers",
+      "store": "The Bear House",
+      "price": 1199,
+      "image": "catalog/thebearhouse-qortog-bl.jpg",
+      "url": "https://thebearhouse.com/products/qortog-bl",
+      "productTitle": "Blue Oversized Crew Neck Sporty Casual T-Shirt",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 1499,
+      "cutout": "cutout/thebearhouse-qortog-bl.png"
+    },
+    {
+      "catalogId": "thebearhouse-looper-ny",
+      "name": "Navy Loose Fit Casual Trouser",
+      "why": "creates a clean monochrome vibe",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-looper-ny.jpg",
+      "url": "https://thebearhouse.com/products/looper-ny",
+      "productTitle": "Navy Solid Loose Fit Casual Trouser",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-looper-ny.png"
+    },
+    {
+      "catalogId": "thebearhouse-beardrift-ow",
+      "name": "Off White Canvas Casual Sneakers",
+      "why": "brightens up the dark tones",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-beardrift-ow.jpg",
+      "url": "https://thebearhouse.com/products/beardrift-ow",
+      "productTitle": "Off White Lace-Up Canvas Casual Panels Sneakers with TPR Gum Sole",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-beardrift-ow.png"
+    },
+    {
+      "catalogId": "thebearhouse-zivo-pk",
+      "name": "Peach Geometric Knit Polo",
+      "why": "pairs well with brown trousers",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-zivo-pk.jpg",
+      "url": "https://thebearhouse.com/products/zivo-pk",
+      "productTitle": "Peach Geometric Knit Regular Fit Polo with Zip Placket & Solid Collar",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899,
+      "cutout": "cutout/thebearhouse-zivo-pk.png"
+    },
+    {
+      "catalogId": "thebearhouse-arsino-br",
+      "name": "Brown Textured Casual Trousers",
+      "why": "gives structure to warm fits",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-arsino-br.jpg",
+      "url": "https://thebearhouse.com/products/arsino-br",
+      "productTitle": "Brown Textured Regular Fit Casual Trousers with Front Pleats",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699,
+      "cutout": "cutout/thebearhouse-arsino-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-beardrift-dkbr",
+      "name": "Dark Brown Canvas Casual Sneakers",
+      "why": "ties the warm outfit together",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-beardrift-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/beardrift-dkbr",
+      "productTitle": "Dark Brown Lace-Up Canvas Casual Panels Sneakers with TPR Gum Sole",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-beardrift-dkbr.png"
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_ddf5bf9edf.mp3",
+  "coverSeconds": 10.93,
+  "qc": {
+    "pass": false,
+    "score": 3,
+    "issues": [
+      "The 'YOU' outfit grid is visually broken with two different model cutouts awkwardly overlapping each other (pink polo model stacked over a red shirt model)."
+    ],
+    "improvements": [
+      "Clean up product cutouts to cleanly isolate individual garments without overlapping extra model tops or mismatched bodies.",
+      "Ensure consistent image framing and alignment across both sides of the comparison grid."
+    ],
+    "at": "2026-12-14T20:08:05.606Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/which-fit-wins-clean-casual-3.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/which-fit-wins-clean-casual-3.cover.jpg",
+  "postCaption": "two clean casual fits compared side by side\n\n1. Blue Oversized Crew Neck T-Shirt – ₹1,199 (The Bear House)\n2. Navy Loose Fit Casual Trouser – ₹1,689 (The Bear House)\n3. Off White Canvas Casual Sneakers – ₹2,599 (The Bear House)\n4. Peach Geometric Knit Polo – ₹1,519 (The Bear House)\n5. Brown Textured Casual Trousers – ₹1,359 (The Bear House)\n6. Dark Brown Canvas Casual Sneakers – ₹2,599 (The Bear House)\nFit 1: ₹5,487 · Fit 2: ₹5,477 · prices checked 15 Dec\n\nComment 1 or 2 · LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensfashion #streetwearindia #casualfits #outfitideas #fitcheck",
+  "publishedAt": "2026-12-14T20:08:07.394Z"
+}
