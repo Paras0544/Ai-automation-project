@@ -51,3 +51,4 @@ Steal the look: streetwear under ₹5,499 | streetwear | 5499 | steal  ->  steal
 Guess the price: polos | polo | 1999 | guess  ->  guess-the-price-polos-3
 Flannel shirts under ₹1,999 | flannel | 1999 | finds  ->  flannel-shirts-under-1-999
 Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual-3
+Trousers every man should have | trouser | 1999 | drop  ->  trousers-every-man-should-have-3

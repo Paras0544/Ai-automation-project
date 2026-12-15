@@ -1,0 +1,153 @@
+{
+  "id": "trousers-every-man-should-have-3",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Trousers every man should have",
+  "type": "trouser",
+  "budget": 1999,
+  "hook": "Trousers every man should have",
+  "subhook": "in bottomwear se style upgrade karo",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential trousers to upgrade your everyday style",
+  "hashtags": [
+    "trousers",
+    "streetstyle",
+    "ootd"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-15T03:50:11.887Z",
+  "createdAt": "2026-12-15T03:50:11.887Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-arsino-br",
+      "name": "Brown Textured Casual Trousers",
+      "why": "Pair with clean white sneakers",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-arsino-br.jpg",
+      "url": "https://thebearhouse.com/products/arsino-br",
+      "productTitle": "Brown Textured Regular Fit Casual Trousers with Front Pleats",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699,
+      "cutout": "cutout/thebearhouse-arsino-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-looper-mt",
+      "name": "Mustard Loose Fit Casual Trouser",
+      "why": "Style with fitted black tees",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-looper-mt.jpg",
+      "url": "https://thebearhouse.com/products/looper-mt",
+      "productTitle": "Mustard Solid Loose Fit Casual Trouser",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-looper-mt.png"
+    },
+    {
+      "catalogId": "thebearhouse-talon-bl",
+      "name": "Blue Solid Casual Trousers",
+      "why": "Wear with relaxed knit polos",
+      "store": "The Bear House",
+      "price": 1839,
+      "image": "catalog/thebearhouse-talon-bl.jpg",
+      "url": "https://thebearhouse.com/products/talon-bl",
+      "productTitle": "Blue Solid Elevated Regular Fit Casual Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 7,
+      "mrp": 2299,
+      "cutout": "cutout/thebearhouse-talon-bl.png"
+    },
+    {
+      "catalogId": "thebearhouse-besto-bk",
+      "name": "Black Flat-Front Trousers",
+      "why": "Match with dark layer jackets",
+      "store": "The Bear House",
+      "price": 1899,
+      "image": "catalog/thebearhouse-besto-bk.jpg",
+      "url": "https://thebearhouse.com/products/besto-bk",
+      "productTitle": "Black Regular Fit Flat-Front Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-besto-bk.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.93,
+    3.5,
+    2.93,
+    2.88,
+    3.68,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/trousers-every-man-should-have-3-0.wav",
+      "from": 0.1,
+      "seconds": 2.58,
+      "text": "ये 4 trousers हर बंदे के wardrobe में होने चाहिए!"
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-3-1.wav",
+      "from": 3.03,
+      "seconds": 3.15,
+      "text": "Brown textured pair casual outings पर बबाल लगेगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-3-2.wav",
+      "from": 6.53,
+      "seconds": 2.58,
+      "text": "Mustard loose fit वाला chill street style vibe देगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-3-3.wav",
+      "from": 9.46,
+      "seconds": 2.53,
+      "text": "Classic blue solid pair daily wear के लिए sorted है."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-3-4.wav",
+      "from": 12.34,
+      "seconds": 3.33,
+      "text": "लास्ट में black flat-front तुम्हें instant sharp look देगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-3-5.wav",
+      "from": 16.02,
+      "seconds": 2.57,
+      "text": "Prices और buy links के लिए नीचे LINK comment करो!"
+    }
+  ],
+  "music": "music/audio_2dd00a3bbb.mp3",
+  "coverSeconds": 18.47,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Consider highlighting key features like fabric weave or pleated details with small text callouts on product cards.",
+      "Ensure high contrast on the 'Comment LINK' CTA box to maximize comment conversion rate."
+    ],
+    "at": "2026-12-15T03:52:15.808Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-every-man-should-have-3.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-every-man-should-have-3.cover.jpg",
+  "postCaption": "Essential trousers to upgrade your everyday style\n\n1. Brown Textured Casual Trousers – ₹1,359 (The Bear House)\n2. Mustard Loose Fit Casual Trouser – ₹1,689 (The Bear House)\n3. Blue Solid Casual Trousers – ₹1,839 (The Bear House)\n4. Black Flat-Front Trousers – ₹1,899 (The Bear House)\nPrices checked 15 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#trousers #streetstyle #ootd",
+  "publishedAt": "2026-12-15T03:52:18.238Z"
+}
