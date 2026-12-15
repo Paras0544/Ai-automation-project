@@ -1,0 +1,129 @@
+{
+  "id": "guess-the-price-sweaters-3",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: sweaters",
+  "type": "sweater",
+  "budget": 2999,
+  "hook": "She thinks your sweater game is basic",
+  "subhook": "guess the real prices now",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Trending sweaters to elevate your winter looks",
+  "hashtags": [
+    "menswear",
+    "wintersweaters",
+    "mensfashion",
+    "streetwearindia",
+    "fashionbudget"
+  ],
+  "hookStyle": "banter",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-15T23:54:15.119Z",
+  "createdAt": "2026-12-15T23:54:15.119Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-rames-pl",
+      "name": "Purple Flat Knit Turtleneck Sweater",
+      "why": "Pair with black tailored trousers",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-rames-pl.jpg",
+      "url": "https://thebearhouse.com/products/rames-pl",
+      "productTitle": "Purple Elevated Regular Fit Solid Flat Knit Turtleneck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6
+    },
+    {
+      "catalogId": "thebearhouse-ximena-ol",
+      "name": "Olive Fur Knit Pullover Sweater",
+      "why": "Layer over a white shirt",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-ximena-ol.jpg",
+      "url": "https://thebearhouse.com/products/ximena-ol",
+      "productTitle": "Olive Relaxed Fit Solid Fur Knit Pullover Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 5
+    },
+    {
+      "catalogId": "thebearhouse-camila-bg",
+      "name": "Beige Oversized Pullover Hoodie Sweater",
+      "why": "Style with wide denim jeans",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-camila-bg.jpg",
+      "url": "https://thebearhouse.com/products/camila-bg",
+      "productTitle": "Beige Solid Oversized Pullover Hoodie Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.87,
+    2.95,
+    3.34,
+    3.45,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/guess-the-price-sweaters-3-0.wav",
+      "from": 0.1,
+      "seconds": 2.52,
+      "text": "उसको लगता है तुम्हारा sweater game basic है? रुको!"
+    },
+    {
+      "src": "vo/guess-the-price-sweaters-3-1.wav",
+      "from": 2.97,
+      "seconds": 2.6,
+      "text": "purple turtleneck sharp दिखता है, price guess करो?"
+    },
+    {
+      "src": "vo/guess-the-price-sweaters-3-2.wav",
+      "from": 5.92,
+      "seconds": 2.99,
+      "text": "texture मस्त है, olive fur pullover rate बताओ?"
+    },
+    {
+      "src": "vo/guess-the-price-sweaters-3-3.wav",
+      "from": 9.26,
+      "seconds": 3.1,
+      "text": "cozy beige oversized hoodie का price कितना होगा?"
+    },
+    {
+      "src": "vo/guess-the-price-sweaters-3-4.wav",
+      "from": 12.71,
+      "seconds": 1.97,
+      "text": "सारे links के लिए comment करो LINK!"
+    }
+  ],
+  "music": "music/audio_61e89c3339.mp3",
+  "coverSeconds": 15.33,
+  "qc": {
+    "pass": true,
+    "score": 8,
+    "issues": [],
+    "improvements": [
+      "Include MRP strikethroughs alongside prices to emphasize savings and discount value.",
+      "Slightly boost contrast/brightness on the dark purple sweater to make fabric texture pop more on mobile displays.",
+      "Experiment with a Hinglish voiceover hook to boost engagement and watch time."
+    ],
+    "at": "2026-12-15T23:55:41.677Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-sweaters-3.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-sweaters-3.cover.jpg",
+  "postCaption": "Trending sweaters to elevate your winter looks\n\n1. Purple Flat Knit Turtleneck Sweater – ₹2,599 (The Bear House)\n2. Olive Fur Knit Pullover Sweater – ₹2,799 (The Bear House)\n3. Beige Oversized Pullover Hoodie Sweater – ₹2,799 (The Bear House)\nPrices checked 16 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#menswear #wintersweaters #mensfashion #streetwearindia #fashionbudget",
+  "publishedAt": "2026-12-15T23:55:43.986Z"
+}
