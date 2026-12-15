@@ -102,6 +102,33 @@ def garment_only(img, out, cc):
     return out
 
 
+def below_top(img, out):
+    """Fallback when the trouser mask is unreliable: keep the plain cut-out only from where the model's top ends.
+    14 Dec 2026: arsino-br's garment mask was rejected, so the full model (red shirt included) stood under the
+    peach polo in a versus outfit stack ("two models overlapping", QC 3/10). Returns None if the top can't be found."""
+    u = np.array(cloth().predict(img, cc="upper")[0]) > 128
+    sub = np.array(out.getchannel("A")) > 128
+    w = u.sum(1)
+    if w.max() == 0 or not sub.any():
+        return None
+    rows = np.where(w > 0.2 * w.max())[0]
+    srows = np.where(sub.any(1))[0]
+    cut = rows.max() + 1 + int(0.015 * (srows.max() - srows.min()))  # skip the shirt's soft hem edge
+    keep = sub[cut:].sum()
+    # the top must end in the upper half of the subject and leave most of the trousers below it
+    if cut > srows.min() + 0.6 * (srows.max() - srows.min()) or keep < 0.3 * sub.sum():
+        return None
+    m = np.zeros_like(sub)
+    m[cut:] = sub[cut:]
+    m = flat_waist(m)
+    a = np.array(out.getchannel("A")).copy()
+    a[~ndimage.binary_dilation(m, iterations=2)] = 0
+    a[:cut] = 0
+    out = out.copy()
+    out.putalpha(Image.fromarray(a))
+    return out
+
+
 args = sys.argv[1:]
 jobs, cc = [], None
 while args:
@@ -126,9 +153,14 @@ for src, dst, cc in jobs:
         if cc:
             try:
                 g = garment_only(img, out, cc)
+                if g is None and cc == "lower":
+                    g = below_top(img, out)
+                    if g is not None:
+                        print(f"cutout garment {cc} (below the top) {src}")
+                elif g is not None:
+                    print(f"cutout garment {cc} {src}")
                 if g is not None:
                     out = g
-                    print(f"cutout garment {cc} {src}")
             except Exception as e:  # cloth model missing or failed: the plain cut-out is still usable
                 print(f"cutout garment skipped {src}: {e}")
         out = drop_specks(out)

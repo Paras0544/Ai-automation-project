@@ -39,6 +39,7 @@ Every reel, change and review is checked against this list. It comes from Paras'
 ## Links (Paras, 28 Nov 2026: long links look ugly and land on the homepage)
 - Links people see (DMs, bio, captions) are short and readable on our domain: wellpriced.pages.dev/go/<product>-<code>.
 - Every link must land on the exact product page. Test new stores' affiliate links end to end before using them; if a network drops deep links, flag it and get it fixed.
+- While a network can't deep-link a store (campaign paused, links land on the homepage), send that store's links straight to the product page (data/affiliate.json "directLinks"): a working link that earns nothing beats an affiliate link to the homepage. Remove the entry once the network confirms deep links work (15 Dec 2026: Cuelinks paused The Bear House).
 - DM replies should arrive within ~10 minutes of the comment.
 
 ## Affiliate programs

@@ -27,10 +27,15 @@ export function affiliateUrl(url, cfg = affiliateConfig(), subid = "") {
   }
   const key = Object.keys(cfg.templates || {}).find((k) => host.endsWith(k) && cfg.templates[k]);
   if (!key) return url;
+  // Network paused the campaign or drops deep links: send people straight to the product page
+  // (principles.md: every link lands on the exact product). The store stays in the catalogue.
+  if ((cfg.directLinks || {})[key]) return url;
   let out = cfg.templates[key].replaceAll("{url_encoded}", encodeURIComponent(url)).replaceAll("{url}", url);
   // Cuelinks reports earnings per subid: tag each link with the look it came from
   if (subid && /linksredirect\.com/.test(out) && !/[?&]subid=/.test(out)) out += `&subid=${encodeURIComponent(subid.slice(0, 60))}`;
   return out;
 }
 
-export const isEarning = (url, cfg = affiliateConfig()) => affiliateUrl(url, cfg) !== url;
+// "Has an approved program" (feeds the catalogue), even while its links are temporarily direct.
+export const isEarning = (url, cfg = affiliateConfig()) => affiliateUrl(url, { ...cfg, directLinks: {} }) !== url;
+export const linksDirect = (url, cfg = affiliateConfig()) => isEarning(url, cfg) && affiliateUrl(url, cfg) === url;

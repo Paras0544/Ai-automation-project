@@ -21,5 +21,9 @@
     "thebearhouse.com": true,
     "tatacliq.com": true,
     "myntra.com": true
+  },
+  "directLinks": {
+    "_help": "Stores whose affiliate links are temporarily off: links go straight to the product page (no commission) but the store keeps feeding reels. Remove the entry when the network confirms deep links work again.",
+    "thebearhouse.com": "15 Dec 2026: Cuelinks support (ticket 149287, 14 Dec) says the Bear House campaign is paused, so deep links land on the homepage and earn nothing."
   }
 }
