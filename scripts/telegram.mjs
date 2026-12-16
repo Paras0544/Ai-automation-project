@@ -8,6 +8,7 @@ import path from "node:path";
 import { paths } from "./lib/env.mjs";
 import { affiliateUrl, affiliateConfig } from "./lib/affiliate.mjs";
 import { liveProduct } from "./lib/shopify.mjs";
+import { rampAllowance } from "./ig-post.mjs";
 
 const token = (process.env.TELEGRAM_BOT_TOKEN || "").trim();
 const chat = (process.env.TELEGRAM_CHAT_ID || "").trim();
@@ -56,7 +57,16 @@ if (!token || !chat) {
   // links keep working during a lock (6 Dec 2026 weekly review: day 4 of the lock, nothing went out anywhere).
   // Instagram can still post the same reel later; the live price re-check below applies either way.
   const blocked = (() => { try { return JSON.parse(fs.readFileSync(path.join(paths.root, "data", "learning", "dm.json"), "utf8")).accountBlocked?.since; } catch { return null; } })();
-  if (!queue.length && blocked && process.env.TG_WHEN_IG_BLOCKED !== "0") {
+  // Same account-safety timing as Instagram (rampAllowance: no posts 00:00-08:00 IST, per-day cap, 3 h gap),
+  // counting Telegram-only posts: 11/14/16 Dec 2026 GitHub's late crons put lock-mode posts out at 00:07-05:25 IST.
+  let strategy = {};
+  try { strategy = JSON.parse(fs.readFileSync(path.join(paths.root, "data", "strategy.json"), "utf8")); } catch {}
+  const tgOnly = Object.fromEntries(Object.entries(posted).filter(([, p]) => p.telegram?.id && !p.instagram).map(([k, p]) => [k, { instagram: { at: p.telegram.at } }]));
+  const ramp = rampAllowance(tgOnly, strategy);
+  if (!queue.length && blocked && process.env.TG_WHEN_IG_BLOCKED !== "0" && !ramp.left) {
+    console.log(ramp.quiet ? "Telegram: Instagram blocked and it's quiet hours (00:00-08:00 IST); the reel waits for the next run."
+      : `Telegram: Instagram blocked; ramp guard: ${ramp.todayCount}/${ramp.cap} Telegram-only posts today (IST), last ${ramp.gapH.toFixed(1)} h ago. Not posting.`);
+  } else if (!queue.length && blocked && process.env.TG_WHEN_IG_BLOCKED !== "0") {
     const fresh = fs.readdirSync(paths.looks).filter((f) => f.endsWith(".json"))
       .map((f) => { try { return JSON.parse(fs.readFileSync(path.join(paths.looks, f), "utf8")); } catch { return null; } })
       .filter((l) => l && l.kind && l.kind !== "outfit" && l.videoUrl && !l.retired && l.qc?.pass === true && !posted[l.id]?.telegram && Date.now() - Date.parse(l.createdAt || 0) < 5 * 864e5)
