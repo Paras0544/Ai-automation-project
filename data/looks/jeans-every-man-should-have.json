@@ -1,0 +1,138 @@
+{
+  "id": "jeans-every-man-should-have",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Jeans every man should have",
+  "type": "jeans",
+  "budget": 1999,
+  "hook": "Jeans every man should have",
+  "subhook": "upgrade your daily denim rotation",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential relaxed fit mid blue jeans for men.",
+  "hashtags": [
+    "mensjeans",
+    "relaxedfitjeans",
+    "streetwearindia",
+    "mensfashion",
+    "denimoutfit"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-16T14:58:49.433Z",
+  "createdAt": "2026-12-16T14:58:49.433Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-hareo-mb",
+      "name": "Mid Blue Washed Relaxed Jeans",
+      "why": "Pair with black loafers",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-hareo-mb.jpg",
+      "url": "https://thebearhouse.com/products/hareo-mb",
+      "productTitle": "Mid Blue Washed Mid-Rise Relaxed Fit Jeans with Light Fade",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-hareo-mb.png"
+    },
+    {
+      "catalogId": "thebearhouse-sleet-mb",
+      "name": "Mid Blue Relaxed Fit Jeans",
+      "why": "Style with cream knit sweater",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-sleet-mb.jpg",
+      "url": "https://thebearhouse.com/products/sleet-mb",
+      "productTitle": "Mid Blue Washed Mid-Rise Relaxed Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2299,
+      "cutout": "cutout/thebearhouse-sleet-mb.png"
+    },
+    {
+      "catalogId": "thebearhouse-wavel-mb",
+      "name": "Mid Blue Mid-Rise Relaxed Jeans",
+      "why": "Wear with boxy brown jacket",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-wavel-mb.jpg",
+      "url": "https://thebearhouse.com/products/wavel-mb",
+      "productTitle": "Mid Blue Mid-Rise Relaxed Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-wavel-mb.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.6,
+    3.23,
+    3.03,
+    3.22,
+    3.2
+  ],
+  "voiceoverLang": "en",
+  "vo": [
+    {
+      "src": "vo/jeans-every-man-should-have-0.wav",
+      "from": 0.1,
+      "seconds": 1.63,
+      "text": "Jeans every man should have"
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-1.wav",
+      "from": 2.7,
+      "seconds": 2.88,
+      "text": "Mid Blue Washed Relaxed, sixteen eighty nine."
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-2.wav",
+      "from": 5.93,
+      "seconds": 2.68,
+      "text": "Mid Blue Relaxed Fit, fourteen ninety four."
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-3.wav",
+      "from": 8.96,
+      "seconds": 2.87,
+      "text": "Mid Blue Mid-Rise Relaxed, sixteen eighty nine."
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-4.wav",
+      "from": 12.18,
+      "seconds": 1.65,
+      "text": "Comment LINK for every link."
+    }
+  ],
+  "music": "music/audio_9f2f77bd17.mp3",
+  "coverSeconds": 14.6,
+  "qc": {
+    "pass": false,
+    "score": 6,
+    "issues": [
+      "Product #1 cut-out has visible background/tag artifacts along the outer left seam across all frames.",
+      "Inconsistent cut-out style on the final frame: Product #3 includes model hands and sneakers while Products #1 and #2 are isolated garment cut-outs."
+    ],
+    "improvements": [
+      "Refine the image background removal on Product #1 to eliminate stray background artifacts.",
+      "Ensure consistent imagery style across products (either all flat-lay garment cut-outs or all model wearing cut-outs).",
+      "Add fit notes or subtle fabric callouts on the individual product cards to increase purchase intent."
+    ],
+    "at": "2026-12-16T15:03:05.024Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/jeans-every-man-should-have.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/jeans-every-man-should-have.cover.jpg",
+  "postCaption": "Essential relaxed fit mid blue jeans for men.\n\n1. Mid Blue Washed Relaxed Jeans – ₹1,689 (The Bear House)\n2. Mid Blue Relaxed Fit Jeans – ₹1,494 (The Bear House)\n3. Mid Blue Mid-Rise Relaxed Jeans – ₹1,689 (The Bear House)\nPrices checked 16 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensjeans #relaxedfitjeans #streetwearindia #mensfashion #denimoutfit",
+  "publishedAt": "2026-12-16T15:03:08.483Z"
+}
