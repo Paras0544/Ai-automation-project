@@ -55,3 +55,4 @@ Trousers every man should have | trouser | 1999 | drop  ->  trousers-every-man-s
 Guess the price: sweaters | sweater | 2999 | guess  ->  guess-the-price-sweaters-3
 Which fit wins: date night | date night | 5499 | versus  ->  which-fit-wins-date-night-3
 Jeans every man should have | jeans | 1999 | drop  ->  jeans-every-man-should-have
+Polos under ₹1,999 | polo | 1999 | finds  ->  polos-under-1-999
