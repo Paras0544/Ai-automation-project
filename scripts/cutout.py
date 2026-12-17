@@ -124,6 +124,20 @@ def below_top(img, out):
     a = np.array(out.getchannel("A")).copy()
     a[~ndimage.binary_dilation(m, iterations=2)] = 0
     a[:cut] = 0
+    # 16 Dec 2026: wavel-mb's jeans kept the model's hands and white sneakers (jeans drop, QC 6/10 "includes model
+    # hands and sneakers"). The trouser mask is too jagged to use as the cut-out, but its box is reliable: drop
+    # everything outside it (hands beside the hips, shoes under the hem).
+    try:
+        g = np.array(cloth().predict(img, cc="lower")[0]) > 128
+        if g.mean() > 0.05:
+            gl, gr = np.where(g.any(0))[0][[0, -1]]
+            gb = np.where(g.any(1))[0][-1]
+            pad = int(0.01 * a.shape[1])
+            a[gb + 1 + pad:] = 0
+            a[:, :max(0, gl - pad)] = 0
+            a[:, gr + 1 + pad:] = 0
+    except Exception:
+        pass
     out = out.copy()
     out.putalpha(Image.fromarray(a))
     return out
