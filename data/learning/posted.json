@@ -133,5 +133,10 @@
       "at": "2026-12-17T03:51:56.123Z"
     }
   },
-  "cargos-every-man-should-have": {}
+  "cargos-every-man-should-have": {
+    "telegram": {
+      "id": 21,
+      "at": "2026-12-18T05:16:48.279Z"
+    }
+  }
 }
