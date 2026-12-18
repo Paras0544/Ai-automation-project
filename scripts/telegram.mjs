@@ -25,6 +25,19 @@ function fitCaption(html, limit = 1024) {
   return lines.join("\n");
 }
 
+// One network blip ("fetch failed", 18 Dec 2026) cost that day's only lock-mode post: retry connection errors
+// (not API errors) twice with a short wait, and log the underlying cause.
+export async function fetchRetry(url, opts, tries = 3) {
+  for (let n = 1; ; n++) {
+    try { return await fetch(url, opts); } catch (e) {
+      const why = `${e.message}${e.cause ? ` (${e.cause.code || e.cause.message})` : ""}`;
+      if (n >= tries) throw new Error(why);
+      console.log(`  network error (${why}), retry ${n}/${tries - 1}`);
+      await new Promise((r) => setTimeout(r, Number(process.env.TG_RETRY_MS || 5000) * n));
+    }
+  }
+}
+
 async function tg(method, body) {
   const url = `${process.env.TELEGRAM_API || "https://api.telegram.org"}/bot${token}/${method}`;
   let res;
@@ -33,9 +46,9 @@ async function tg(method, body) {
     const form = new FormData();
     for (const [k, v] of Object.entries(body)) if (k !== "photoFile") form.append(k, String(v));
     form.append("photo", new Blob([body.photoFile], { type: "image/jpeg" }), "cover.jpg");
-    res = await fetch(url, { method: "POST", body: form });
+    res = await fetchRetry(url, { method: "POST", body: form });
   } else {
-    res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
+    res = await fetchRetry(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   }
   const data = await res.json().catch(() => ({}));
   if (!data.ok) throw new Error(data.description || `HTTP ${res.status}`);
@@ -107,8 +120,8 @@ if (!token || !chat) {
       const local = path.join(paths.out, `${id}.cover.jpg`);
       if (fs.existsSync(local)) photoFile = fs.readFileSync(local);
       else if (look.coverUrl) {
-        const r = await fetch(look.coverUrl); // follows GitHub's redirect
-        if (r.ok) photoFile = Buffer.from(await r.arrayBuffer());
+        const r = await fetchRetry(look.coverUrl).catch(() => null); // follows GitHub's redirect; no cover -> text post
+        if (r?.ok) photoFile = Buffer.from(await r.arrayBuffer());
       }
       const msg = photoFile
         ? await tg("sendPhoto", { chat_id: chat, photoFile, caption, parse_mode: "HTML" })

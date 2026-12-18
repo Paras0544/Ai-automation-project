@@ -19,6 +19,7 @@ Every reel, change and review is checked against this list. It comes from Paras'
 
 ## Accuracy (never compromise)
 - Every product, photo, name and price comes from the store's live data. Labels can't add or drop colours or invent features.
+- Labels read like a person wrote them: colour + garment, no filler ("solid", "fit") and never a dangling word (17 Dec 2026: "Dark brown fit utility cargo").
 - Hooks describe only what's shown: no occasion ("office trousers") the topic and photos don't back up.
 - Re-check price and stock right before posting; a reel with a changed price or sold-out item is retired, never posted.
 - Captions list exact prices with a "prices checked <date>" note. Always disclose affiliate links (#affiliate).

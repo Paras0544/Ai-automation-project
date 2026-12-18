@@ -20,8 +20,8 @@ export const readSources = () => (fs.existsSync(sourcesFile()) ? JSON.parse(fs.r
 // "Black Regular Fit Pleated Formal Trousers with Tab Waist" -> "Black pleated formal trousers"
 export function shortName(s) {
   let t = String(s || "")
-    .replace(/\b(men'?s|for men|mens|regular|slim|relaxed|oversized|boxy|straight|tapered|comfort)\s+fit\b/gi, "")
-    .replace(/\b(men'?s|mens|men|for men|casual|premium|pure)\b/gi, "")
+    .replace(/\b(men'?s|for men|mens|regular|slim|relaxed|relax|oversized|boxy|straight|tapered|comfort)\s+fit\b/gi, "")
+    .replace(/\b(men'?s|mens|men|for men|casual|premium|pure|solid)\b/gi, "")
     .replace(/\bwith\b.*$/i, "")
     .replace(/\s{2,}/g, " ")
     .trim();
@@ -31,7 +31,9 @@ export function shortName(s) {
     const colourish = /^(&|and|light|dark|off|navy|black|white|cream|beige|blue|green|olive|brown|tan|grey|gray|charcoal|maroon|red|pink|purple|lilac|yellow|mustard|orange|rust|teal|khaki|camel|ecru|sage|sky|wine|stone|sand|indigo)$/i;
     const lead = [];
     for (const w of words) { if (colourish.test(w) && lead.length < 3) lead.push(w); else break; }
+    // never start the garment part on a dangling "Fit" ("Dark Brown Solid Relax Fit Utility Cargo" gave "Dark brown fit utility cargo", 17 Dec 2026)
     const tail = words.slice(-3).filter((w) => !lead.includes(w));
+    while (tail.length > 1 && /^(fit|solid)$/i.test(tail[0])) tail.shift();
     t = [...lead, ...tail].join(" ");
   }
   return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
