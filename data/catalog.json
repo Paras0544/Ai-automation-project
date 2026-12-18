@@ -1601,10 +1601,10 @@
       "jacket"
     ],
     "price": 1874,
-    "sizesInStock": 1,
+    "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-WH_1_47dd4309-cf88-49e7-8e81-2c41c27906c4.jpg?v=1766993846",
-    "checkedAt": "2026-12-18T03:48:45.552Z",
+    "checkedAt": "2026-12-18T10:06:37.253Z",
     "mrp": 2499,
     "offReason": "sold out"
   },
@@ -1625,7 +1625,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-GY_1.jpg?v=1766994135",
-    "checkedAt": "2026-12-18T03:48:45.550Z",
+    "checkedAt": "2026-12-18T10:06:37.251Z",
     "mrp": null
   },
   "thebearhouse-jude-cr": {
@@ -1645,7 +1645,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-CR_1.jpg?v=1767778619",
-    "checkedAt": "2026-12-18T03:48:45.544Z",
+    "checkedAt": "2026-12-18T10:06:37.244Z",
     "mrp": null
   },
   "thebearhouse-jude-bk": {
@@ -1665,7 +1665,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-BK_1.jpg?v=1769750782",
-    "checkedAt": "2026-12-18T03:48:45.546Z",
+    "checkedAt": "2026-12-18T10:06:37.246Z",
     "mrp": null
   },
   "thebearhouse-dark": {
@@ -1675,17 +1675,17 @@
     "url": "https://thebearhouse.com/products/dark",
     "store": "The Bear House",
     "title": "Men Black Solid Relaxed Fit Hoodie",
-    "name": "Black solid hoodie",
+    "name": "Black hoodie",
     "type": "hoodie",
     "category": "outerwear",
     "tags": [
       "hoodie"
     ],
     "price": 1949,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-DARK-BK_6.jpg?v=1757343340",
-    "checkedAt": "2026-12-18T03:48:46.563Z",
+    "checkedAt": "2026-12-18T10:06:38.376Z",
     "mrp": 2999
   },
   "thebearhouse-shell": {
@@ -1705,7 +1705,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SHELL-GY_1.jpg?v=1753866066",
-    "checkedAt": "2026-12-18T03:48:46.561Z",
+    "checkedAt": "2026-12-18T10:06:38.371Z",
     "lastUsed": "2026-11-28T13:31:08.010Z",
     "mrp": 2999
   },
@@ -1716,20 +1716,19 @@
     "url": "https://thebearhouse.com/products/emote",
     "store": "The Bear House",
     "title": "Men Purple Solid Relaxed Fit Hoodie",
-    "name": "Purple solid hoodie",
+    "name": "Purple hoodie",
     "type": "hoodie",
     "category": "outerwear",
     "tags": [
       "hoodie"
     ],
     "price": 1259,
-    "sizesInStock": 1,
-    "inStock": false,
+    "sizesInStock": 6,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-EMOTE-PL_1.jpg?v=1757343331",
-    "checkedAt": "2026-12-18T03:48:46.567Z",
+    "checkedAt": "2026-12-18T10:06:38.380Z",
     "lastUsed": "2026-11-28T13:31:08.010Z",
-    "mrp": 2999,
-    "offReason": "sold out"
+    "mrp": 2999
   },
   "thebearhouse-tarboke": {
     "id": "thebearhouse-tarboke",
@@ -1748,7 +1747,7 @@
     "sizesInStock": 3,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-TARBOKE-BG_1.jpg?v=1759910583",
-    "checkedAt": "2026-12-18T03:49:00.794Z",
+    "checkedAt": "2026-12-18T10:06:52.816Z",
     "lastUsed": "2026-11-28T13:31:08.010Z",
     "mrp": null,
     "offReason": "₹2599 is over the ₹2499 cap"
@@ -1833,14 +1832,14 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/products/TBH-TIMON-YL_4.jpg?v=1753868642",
-    "checkedAt": "2026-12-18T03:48:47.522Z",
+    "checkedAt": "2026-12-18T10:06:39.343Z",
     "mrp": 2590,
     "lastUsed": "2026-12-04T04:53:21.551Z",
     "offReason": "sold out"
   },
   "thebearhouse-pharoh-wh": {
     "id": "thebearhouse-pharoh-wh",
-    "timesUsed": 2,
+    "timesUsed": 3,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/pharoh-wh",
     "store": "The Bear House",
@@ -1855,9 +1854,9 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHAROH-WH_1.jpg?v=1765275519",
-    "checkedAt": "2026-12-18T03:48:47.527Z",
+    "checkedAt": "2026-12-18T10:06:39.369Z",
     "mrp": 1999,
-    "lastUsed": "2026-12-12T03:48:27.333Z"
+    "lastUsed": "2026-12-18T10:07:44.214Z"
   },
   "thebearhouse-blend": {
     "id": "thebearhouse-blend",
@@ -1873,13 +1872,12 @@
       "sweatshirt"
     ],
     "price": 2099,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 6,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BLEND-WH_1.jpg?v=1753866051",
-    "checkedAt": "2026-12-18T03:48:47.523Z",
+    "checkedAt": "2026-12-18T10:06:39.345Z",
     "mrp": 2999,
-    "lastUsed": "2026-12-08T14:57:41.935Z",
-    "offReason": "sold out"
+    "lastUsed": "2026-12-08T14:57:41.935Z"
   },
   "thebearhouse-blend-wh": {
     "id": "thebearhouse-blend-wh",
@@ -1917,10 +1915,10 @@
       "sweatshirt"
     ],
     "price": 1299,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHAROH-BK_1.jpg?v=1765273993",
-    "checkedAt": "2026-12-18T03:48:47.522Z",
+    "checkedAt": "2026-12-18T10:06:39.343Z",
     "mrp": 1999,
     "lastUsed": "2026-12-13T03:48:16.964Z"
   },
@@ -1941,7 +1939,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHILIS-DKBR_1.webp?v=1790075570",
-    "checkedAt": "2026-12-18T03:48:47.520Z",
+    "checkedAt": "2026-12-18T10:06:39.341Z",
     "mrp": null,
     "lastUsed": "2026-12-08T14:57:41.935Z"
   },
@@ -1959,10 +1957,10 @@
       "sweatshirt"
     ],
     "price": 2499,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHILIS-OW_1.webp?v=1790075078",
-    "checkedAt": "2026-12-18T03:48:47.528Z",
+    "checkedAt": "2026-12-18T10:06:39.371Z",
     "mrp": null,
     "lastUsed": "2026-12-08T14:57:41.935Z"
   },
@@ -1983,7 +1981,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/1_948dd46b-d3e6-41f0-b19c-d157842a82ac.webp?v=1792667603",
-    "checkedAt": "2026-12-18T03:48:47.533Z",
+    "checkedAt": "2026-12-18T10:06:39.376Z",
     "mrp": null
   },
   "thebearhouse-gordon-bk": {
@@ -2000,10 +1998,10 @@
       "sweatshirt"
     ],
     "price": 2299,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/6_1a3632aa-515a-4af6-b800-7db3061917f4.webp?v=1792656367",
-    "checkedAt": "2026-12-18T03:48:47.531Z",
+    "checkedAt": "2026-12-18T10:06:39.374Z",
     "mrp": null
   },
   "thebearhouse-killercroc-gy": {
@@ -2020,10 +2018,10 @@
       "sweatshirt"
     ],
     "price": 2299,
-    "sizesInStock": 3,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/7_9d4c83cd-e63f-4938-8b0d-b7b033943a57.webp?v=1792667854",
-    "checkedAt": "2026-12-18T03:48:47.525Z",
+    "checkedAt": "2026-12-18T10:06:39.365Z",
     "mrp": null
   },
   "thebearhouse-bane-bk": {
@@ -2040,10 +2038,10 @@
       "sweatshirt"
     ],
     "price": 2299,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/7.webp?v=1792666943",
-    "checkedAt": "2026-12-18T03:48:47.530Z",
+    "checkedAt": "2026-12-18T10:06:39.373Z",
     "mrp": null
   },
   "thebearhouse-bricc": {
@@ -2060,10 +2058,10 @@
       "sweatshirt"
     ],
     "price": 1087,
-    "sizesInStock": 1,
+    "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/products/TBH-BRICC-RD_1.jpg?v=1753868640",
-    "checkedAt": "2026-12-18T03:48:47.522Z",
+    "checkedAt": "2026-12-18T10:06:39.343Z",
     "mrp": 2590,
     "lastUsed": "2026-12-05T03:50:28.655Z",
     "offReason": "sold out"
@@ -2085,7 +2083,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CHEKA-MC_1.jpg?v=1753864595",
-    "checkedAt": "2026-12-18T03:48:49.544Z",
+    "checkedAt": "2026-12-18T10:06:41.393Z",
     "mrp": 3299
   },
   "thebearhouse-chaze": {
@@ -2145,7 +2143,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-TALLY-BK1.jpg?v=1753869624",
-    "checkedAt": "2026-12-18T03:48:50.565Z",
+    "checkedAt": "2026-12-18T10:06:42.454Z",
     "mrp": 2495,
     "lastUsed": "2026-12-14T03:48:45.321Z"
   },
@@ -2848,10 +2846,10 @@
       "flannel"
     ],
     "price": 1329,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CORUMA-MC_1.jpg?v=1766475161",
-    "checkedAt": "2026-12-18T03:48:50.562Z",
+    "checkedAt": "2026-12-18T10:06:42.451Z",
     "mrp": 1899,
     "lastUsed": "2026-12-14T03:48:45.321Z"
   },
@@ -2913,7 +2911,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-WOLTA-RD_1.webp?v=1793865911",
-    "checkedAt": "2026-12-18T03:48:50.563Z",
+    "checkedAt": "2026-12-18T10:06:42.453Z",
     "mrp": 2599
   },
   "thebearhouse-lera-gr": {
@@ -3116,7 +3114,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ANDREI-CR_1.jpg?v=1757335859",
-    "checkedAt": "2026-12-18T03:48:51.575Z",
+    "checkedAt": "2026-12-18T10:06:43.471Z",
     "mrp": 1699,
     "offReason": "sold out"
   },
@@ -3127,17 +3125,17 @@
     "url": "https://thebearhouse.com/products/armose-pk",
     "store": "The Bear House",
     "title": "Pink Slim Fit Solid Casual Woven Shirt",
-    "name": "Pink solid woven shirt",
+    "name": "Pink woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
       "overshirt-linen"
     ],
     "price": 2499,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-PK_1.webp?v=1795595690",
-    "checkedAt": "2026-12-18T03:48:51.554Z",
+    "checkedAt": "2026-12-18T10:06:43.452Z",
     "mrp": null
   },
   "thebearhouse-unam": {
@@ -3271,7 +3269,7 @@
     "url": "https://thebearhouse.com/products/astron-pk",
     "store": "The Bear House",
     "title": "Light Pink Solid Oxford Regular Fit Casual Shirt",
-    "name": "Light pink solid oxford shirt",
+    "name": "Light pink oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -3281,7 +3279,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-PK_1.webp?v=1780061601",
-    "checkedAt": "2026-12-18T03:48:52.544Z",
+    "checkedAt": "2026-12-18T10:06:44.470Z",
     "mrp": null
   },
   "thebearhouse-astron-gr": {
@@ -3291,7 +3289,7 @@
     "url": "https://thebearhouse.com/products/astron-gr",
     "store": "The Bear House",
     "title": "Light Green Solid Oxford Regular Fit Casual Shirt",
-    "name": "Light green solid oxford shirt",
+    "name": "Light green oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -3301,7 +3299,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-GR_1.webp?v=1780315302",
-    "checkedAt": "2026-12-18T03:48:52.553Z",
+    "checkedAt": "2026-12-18T10:06:44.486Z",
     "mrp": null
   },
   "thebearhouse-astron-yl": {
@@ -3311,7 +3309,7 @@
     "url": "https://thebearhouse.com/products/astron-yl",
     "store": "The Bear House",
     "title": "Light Yellow Solid Oxford Regular Fit Casual Shirt",
-    "name": "Light yellow solid oxford shirt",
+    "name": "Light yellow oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -3321,7 +3319,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-YL_1.webp?v=1780061835",
-    "checkedAt": "2026-12-18T03:48:52.532Z",
+    "checkedAt": "2026-12-18T10:06:44.454Z",
     "mrp": null
   },
   "thebearhouse-astron-ny": {
@@ -3331,17 +3329,17 @@
     "url": "https://thebearhouse.com/products/astron-ny",
     "store": "The Bear House",
     "title": "Navy Solid Oxford Regular Fit Casual Shirt",
-    "name": "Navy solid oxford shirt",
+    "name": "Navy oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
       "oxford"
     ],
     "price": 2299,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-NY_1.webp?v=1786518392",
-    "checkedAt": "2026-12-18T03:48:52.549Z",
+    "checkedAt": "2026-12-18T10:06:44.478Z",
     "mrp": null
   },
   "thebearhouse-astron-ltbl": {
@@ -3351,17 +3349,17 @@
     "url": "https://thebearhouse.com/products/astron-ltbl",
     "store": "The Bear House",
     "title": "Light Blue Solid Oxford Regular Fit Casual Shirt",
-    "name": "Light blue solid oxford shirt",
+    "name": "Light blue oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
       "oxford"
     ],
     "price": 2299,
-    "sizesInStock": 5,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-LTBL_1.webp?v=1782288357",
-    "checkedAt": "2026-12-18T03:48:52.539Z",
+    "checkedAt": "2026-12-18T10:06:44.462Z",
     "mrp": null
   },
   "thebearhouse-astron-pl": {
@@ -3371,17 +3369,17 @@
     "url": "https://thebearhouse.com/products/astron-pl",
     "store": "The Bear House",
     "title": "Light Purple Solid Oxford Regular Fit Casual Shirt",
-    "name": "Light purple solid oxford shirt",
+    "name": "Light purple oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
       "oxford"
     ],
     "price": 2299,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-PL_1.webp?v=1780315427",
-    "checkedAt": "2026-12-18T03:48:52.525Z",
+    "checkedAt": "2026-12-18T10:06:44.442Z",
     "mrp": null
   },
   "thebearhouse-astron-bg": {
@@ -3391,17 +3389,17 @@
     "url": "https://thebearhouse.com/products/astron-bg",
     "store": "The Bear House",
     "title": "Beige Solid Oxford Regular Fit Casual Shirt",
-    "name": "Beige solid oxford shirt",
+    "name": "Beige oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
       "oxford"
     ],
     "price": 2299,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-BG_1.webp?v=1780315134",
-    "checkedAt": "2026-12-18T03:48:52.528Z",
+    "checkedAt": "2026-12-18T10:06:44.444Z",
     "mrp": null
   },
   "thebearhouse-astron-bk": {
@@ -3411,7 +3409,7 @@
     "url": "https://thebearhouse.com/products/astron-bk",
     "store": "The Bear House",
     "title": "Black Solid Oxford Regular Fit Casual Shirt",
-    "name": "Black solid oxford shirt",
+    "name": "Black oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -3421,7 +3419,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-BK_1.webp?v=1786695957",
-    "checkedAt": "2026-12-18T03:48:52.541Z",
+    "checkedAt": "2026-12-18T10:06:44.465Z",
     "mrp": null
   },
   "thebearhouse-astron-or": {
@@ -3431,17 +3429,17 @@
     "url": "https://thebearhouse.com/products/astron-or",
     "store": "The Bear House",
     "title": "Light Orange Solid Oxford Regular Fit Casual Shirt",
-    "name": "Light orange solid oxford shirt",
+    "name": "Light orange oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
       "oxford"
     ],
     "price": 2299,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-OR_1.webp?v=1780061313",
-    "checkedAt": "2026-12-18T03:48:52.534Z",
+    "checkedAt": "2026-12-18T10:06:44.456Z",
     "mrp": null
   },
   "thebearhouse-astrat-bg": {
@@ -3482,7 +3480,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-RAIL-OW_1.webp?v=1783072214",
-    "checkedAt": "2026-12-18T03:48:53.545Z",
+    "checkedAt": "2026-12-18T10:06:45.481Z",
     "lastUsed": "2026-12-10T03:49:22.522Z",
     "mrp": 1899
   },
@@ -3503,7 +3501,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/1_5685e4d9-4009-447a-ac6e-312b38f6fe72.jpg?v=1753864339",
-    "checkedAt": "2026-12-18T03:48:53.556Z",
+    "checkedAt": "2026-12-18T10:06:45.493Z",
     "lastUsed": "2026-12-17T03:50:01.626Z",
     "mrp": 2599
   },
@@ -3514,7 +3512,7 @@
     "url": "https://thebearhouse.com/products/mifroa-bl",
     "store": "The Bear House",
     "title": "Dark Blue Solid Regular Fit Polo with Printed Trim Detailing",
-    "name": "Dark blue solid polo",
+    "name": "Dark blue polo",
     "type": "polo",
     "category": "top",
     "tags": [
@@ -3524,7 +3522,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-MIFROA-BL_2.jpg?v=1783410709",
-    "checkedAt": "2026-12-18T03:48:53.542Z",
+    "checkedAt": "2026-12-18T10:06:45.478Z",
     "mrp": 1699,
     "lastUsed": "2026-12-17T03:50:01.626Z"
   },
@@ -3628,7 +3626,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-BG_1.webp?v=1795601177",
-    "checkedAt": "2026-12-18T03:48:53.540Z",
+    "checkedAt": "2026-12-18T10:06:45.476Z",
     "mrp": null
   },
   "thebearhouse-asiat-tl": {
@@ -3648,7 +3646,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-ASIAT-TL_1.jpg?v=1772520242",
-    "checkedAt": "2026-12-18T03:48:54.629Z",
+    "checkedAt": "2026-12-18T10:06:46.532Z",
     "mrp": 1499,
     "lastUsed": "2026-12-11T03:48:38.649Z"
   },
@@ -3669,7 +3667,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-TARAKAN-PC__1.jpg?v=1775137296",
-    "checkedAt": "2026-12-18T03:48:54.627Z",
+    "checkedAt": "2026-12-18T10:06:46.530Z",
     "mrp": 1499,
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
@@ -3690,7 +3688,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-QORTOG-BL_1.jpg?v=1770717540",
-    "checkedAt": "2026-12-18T03:48:54.633Z",
+    "checkedAt": "2026-12-18T10:06:46.542Z",
     "mrp": 1499,
     "lastUsed": "2026-12-14T20:05:54.027Z"
   },
@@ -3711,7 +3709,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SARGASO-GR_1.jpg?v=1771315354",
-    "checkedAt": "2026-12-18T03:48:54.630Z",
+    "checkedAt": "2026-12-18T10:06:46.534Z",
     "mrp": 1499,
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
@@ -3732,7 +3730,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-THRUM-MR__1.jpg?v=1775135740",
-    "checkedAt": "2026-12-18T03:48:54.624Z",
+    "checkedAt": "2026-12-18T10:06:46.527Z",
     "mrp": 1999
   },
   "thebearhouse-spire-bk": {
@@ -3752,7 +3750,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SPIRE-BK-M_1.jpg?v=1768288109",
-    "checkedAt": "2026-12-18T03:48:54.639Z",
+    "checkedAt": "2026-12-18T10:06:46.547Z",
     "mrp": 1999,
     "lastUsed": "2026-12-11T03:48:38.649Z"
   },
@@ -3790,10 +3788,10 @@
       "oversized-tee"
     ],
     "price": 1199,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WILHE-RD_1.jpg?v=1767952240",
-    "checkedAt": "2026-12-18T03:48:54.643Z",
+    "checkedAt": "2026-12-18T10:06:46.550Z",
     "mrp": 1499
   },
   "thebearhouse-markos-gr": {
@@ -3813,7 +3811,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MARKOS-GR_1.jpg?v=1767951789",
-    "checkedAt": "2026-12-18T03:48:54.646Z",
+    "checkedAt": "2026-12-18T10:06:46.553Z",
     "mrp": 1499,
     "lastUsed": "2026-12-11T03:48:38.649Z"
   },
@@ -3854,7 +3852,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-CELTIC-PL_1.jpg?v=1768634263",
-    "checkedAt": "2026-12-18T03:48:54.636Z",
+    "checkedAt": "2026-12-18T10:06:46.544Z",
     "mrp": 1499
   },
   "thebearhouse-ojos-br": {
@@ -3871,10 +3869,10 @@
       "oversized-tee"
     ],
     "price": 1199,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-OJOS-BR_1.jpg?v=1767860452",
-    "checkedAt": "2026-12-18T03:48:54.648Z",
+    "checkedAt": "2026-12-18T10:06:46.554Z",
     "mrp": 1499
   },
   "thebearhouse-sibuyan-bg": {
@@ -3894,7 +3892,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SIBUYAN-BG_1.jpg?v=1767952847",
-    "checkedAt": "2026-12-18T03:48:54.641Z",
+    "checkedAt": "2026-12-18T10:06:46.549Z",
     "mrp": 1499
   },
   "thebearhouse-nuuk-ol": {
@@ -3914,7 +3912,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-NUUK-OL_1.jpg?v=1767860236",
-    "checkedAt": "2026-12-18T03:48:54.650Z",
+    "checkedAt": "2026-12-18T10:06:46.556Z",
     "mrp": 1499
   },
   "thebearhouse-spill": {
@@ -3994,7 +3992,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SAKAH-WH_1.jpg?v=1767952027",
-    "checkedAt": "2026-12-18T03:48:54.645Z",
+    "checkedAt": "2026-12-18T10:06:46.551Z",
     "mrp": 1499
   },
   "thebearhouse-thrum-bk": {
@@ -4014,7 +4012,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-THRUM-BK__1.jpg?v=1776334951",
-    "checkedAt": "2026-12-18T03:48:54.626Z",
+    "checkedAt": "2026-12-18T10:06:46.529Z",
     "mrp": 1999
   },
   "thebearhouse-quand-bg": {
@@ -4034,7 +4032,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-QUAND-BG_1.jpg?v=1762252839",
-    "checkedAt": "2026-12-18T03:48:54.655Z",
+    "checkedAt": "2026-12-18T10:06:46.563Z",
     "mrp": 1999
   },
   "thebearhouse-palix-bk": {
@@ -4075,7 +4073,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-GIZA-GY_1_1aeba042-38da-408c-8873-404c193b99a6.jpg?v=1760077984",
-    "checkedAt": "2026-12-18T03:48:54.675Z",
+    "checkedAt": "2026-12-18T10:06:46.583Z",
     "mrp": 1999
   },
   "thebearhouse-sing": {
@@ -4092,10 +4090,10 @@
       "oversized-tee"
     ],
     "price": 1499,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SING-PL_1.jpg?v=1761636133",
-    "checkedAt": "2026-12-18T03:48:54.666Z",
+    "checkedAt": "2026-12-18T10:06:46.576Z",
     "mrp": 1999
   },
   "thebearhouse-bril-cr": {
@@ -4115,7 +4113,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-BRIL-CR_1.jpg?v=1769685718",
-    "checkedAt": "2026-12-18T03:48:54.634Z",
+    "checkedAt": "2026-12-18T10:06:46.543Z",
     "mrp": 1999,
     "lastUsed": "2026-12-04T04:53:21.551Z"
   },
@@ -4133,10 +4131,10 @@
       "oversized-tee"
     ],
     "price": 1599,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-STERO-CR_1.jpg?v=1762246776",
-    "checkedAt": "2026-12-18T03:48:54.658Z",
+    "checkedAt": "2026-12-18T10:06:46.569Z",
     "mrp": 1999
   },
   "thebearhouse-coast": {
@@ -4176,7 +4174,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WANT-GY_1.jpg?v=1761650415",
-    "checkedAt": "2026-12-18T03:48:54.664Z",
+    "checkedAt": "2026-12-18T10:06:46.574Z",
     "mrp": 1999
   },
   "thebearhouse-wave": {
@@ -4196,7 +4194,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WAVE-BG_1.jpg?v=1761630956",
-    "checkedAt": "2026-12-18T03:48:54.668Z",
+    "checkedAt": "2026-12-18T10:06:46.577Z",
     "mrp": 1999
   },
   "thebearhouse-ryol": {
@@ -4214,7 +4212,7 @@
     ],
     "price": 1499,
     "sizesInStock": 5,
-    "inStock": true,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-RYOL-GY_1_29be6e09-3775-4c1f-80de-a2e7a540a8f9.jpg?v=1758891037",
     "checkedAt": "2026-12-18T03:48:54.680Z",
     "mrp": 1999
@@ -4233,12 +4231,11 @@
       "oversized-tee"
     ],
     "price": 1499,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 5,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DSC05002.jpg?v=1762334294",
-    "checkedAt": "2026-12-18T03:48:54.657Z",
-    "mrp": 1999,
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:46.566Z",
+    "mrp": 1999
   },
   "thebearhouse-taxus-bk": {
     "id": "thebearhouse-taxus-bk",
@@ -4298,7 +4295,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MALI-BL_1.jpg?v=1770719579",
-    "checkedAt": "2026-12-18T03:48:54.631Z",
+    "checkedAt": "2026-12-18T10:06:46.538Z",
     "mrp": 1499
   },
   "thebearhouse-lerom": {
@@ -4315,12 +4312,11 @@
       "oversized-tee"
     ],
     "price": 1599,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 5,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-LEROM-GY_1.jpg?v=1762252633",
-    "checkedAt": "2026-12-18T03:48:54.657Z",
-    "mrp": 1999,
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:46.565Z",
+    "mrp": 1999
   },
   "thebearhouse-molo": {
     "id": "thebearhouse-molo",
@@ -4336,10 +4332,10 @@
       "oversized-tee"
     ],
     "price": 1499,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MOLO-OL_1.jpg?v=1761651391",
-    "checkedAt": "2026-12-18T03:48:54.661Z",
+    "checkedAt": "2026-12-18T10:06:46.572Z",
     "mrp": 1999
   },
   "thebearhouse-toyam": {
@@ -4397,10 +4393,10 @@
       "oversized-tee"
     ],
     "price": 1599,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-ALMO-CR_1.jpg?v=1761286756",
-    "checkedAt": "2026-12-18T03:48:54.673Z",
+    "checkedAt": "2026-12-18T10:06:46.581Z",
     "mrp": 1999
   },
   "thebearhouse-cayo-1": {
@@ -4420,7 +4416,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-CAYO-CR_1.jpg?v=1759138967",
-    "checkedAt": "2026-12-18T03:48:54.677Z",
+    "checkedAt": "2026-12-18T10:06:46.584Z",
     "mrp": 1999
   },
   "thebearhouse-spoy": {
@@ -4438,7 +4434,7 @@
     ],
     "price": 1599,
     "sizesInStock": 4,
-    "inStock": true,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SPOY_2.jpg?v=1762334131",
     "checkedAt": "2026-12-18T03:48:54.682Z",
     "mrp": 1999
@@ -4450,7 +4446,7 @@
     "url": "https://thebearhouse.com/products/carbonne-bk",
     "store": "The Bear House",
     "title": "Black Solid Loose Fit Utility Cargo",
-    "name": "Black fit utility cargo",
+    "name": "Black loose fit utility cargo",
     "type": "cargo",
     "category": "bottom",
     "tags": [
@@ -4460,7 +4456,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-BK-32_1.webp?v=1788939250",
-    "checkedAt": "2026-12-18T03:48:55.676Z",
+    "checkedAt": "2026-12-18T10:06:47.584Z",
     "mrp": 2599,
     "lastUsed": "2026-11-30T03:49:19.008Z"
   },
@@ -4471,17 +4467,17 @@
     "url": "https://thebearhouse.com/products/carbonne-br",
     "store": "The Bear House",
     "title": "Brown Solid Loose Fit Utility Cargo",
-    "name": "Brown fit utility cargo",
+    "name": "Brown loose fit utility cargo",
     "type": "cargo",
     "category": "bottom",
     "tags": [
       "cargo"
     ],
     "price": 1689,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-BR-32_1.webp?v=1788938917",
-    "checkedAt": "2026-12-18T03:48:55.679Z",
+    "checkedAt": "2026-12-18T10:06:47.587Z",
     "mrp": 2599,
     "lastUsed": "2026-12-05T03:50:28.655Z"
   },
@@ -4492,7 +4488,7 @@
     "url": "https://thebearhouse.com/products/carbonne-bg",
     "store": "The Bear House",
     "title": "Beige Solid Loose Fit Utility Cargo",
-    "name": "Beige fit utility cargo",
+    "name": "Beige loose fit utility cargo",
     "type": "cargo",
     "category": "bottom",
     "tags": [
@@ -4502,29 +4498,30 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-BG-32_1.webp?v=1788938053",
-    "checkedAt": "2026-12-18T03:48:55.677Z",
+    "checkedAt": "2026-12-18T10:06:47.586Z",
     "mrp": 2599,
     "lastUsed": "2026-12-17T10:38:25.409Z"
   },
   "thebearhouse-carbonne-ol": {
     "id": "thebearhouse-carbonne-ol",
-    "timesUsed": 0,
+    "timesUsed": 1,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/carbonne-ol",
     "store": "The Bear House",
     "title": "Olive Solid Loose Fit Utility Cargo",
-    "name": "Olive fit utility cargo",
+    "name": "Olive loose fit utility cargo",
     "type": "cargo",
     "category": "bottom",
     "tags": [
       "cargo"
     ],
     "price": 1689,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-OL-32_1.webp?v=1788939085",
-    "checkedAt": "2026-12-18T03:48:55.674Z",
-    "mrp": 2599
+    "checkedAt": "2026-12-18T10:06:47.583Z",
+    "mrp": 2599,
+    "lastUsed": "2026-12-18T10:07:44.214Z"
   },
   "thebearhouse-scove-ol": {
     "id": "thebearhouse-scove-ol",
@@ -4533,7 +4530,7 @@
     "url": "https://thebearhouse.com/products/scove-ol",
     "store": "The Bear House",
     "title": "Olive Solid Straight Fit Cargo Trousers with Flap Pockets",
-    "name": "Olive solid cargo trousers",
+    "name": "Olive cargo trousers",
     "type": "cargo",
     "category": "bottom",
     "tags": [
@@ -4543,7 +4540,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-SCOVE-OL_1.jpg?v=1776664985",
-    "checkedAt": "2026-12-18T03:48:55.680Z",
+    "checkedAt": "2026-12-18T10:06:47.589Z",
     "mrp": 2799,
     "lastUsed": "2026-11-30T03:49:19.008Z"
   },
@@ -4564,7 +4561,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-SARA-GY_1.jpg?v=1757335119",
-    "checkedAt": "2026-12-18T03:48:55.682Z",
+    "checkedAt": "2026-12-18T10:06:47.590Z",
     "mrp": 1699,
     "lastUsed": "2026-12-17T10:38:25.409Z"
   },
@@ -4575,17 +4572,17 @@
     "url": "https://thebearhouse.com/products/harlow-dkbr",
     "store": "The Bear House",
     "title": "Dark Brown Solid Relax Fit Utility Cargo with Panel Stitch Detailing",
-    "name": "Dark brown fit utility cargo",
+    "name": "Dark brown utility cargo",
     "type": "cargo",
     "category": "bottom",
     "tags": [
       "cargo"
     ],
     "price": 1689,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-HARLOW-DKBR_2.jpg?v=1784113895",
-    "checkedAt": "2026-12-18T03:48:55.685Z",
+    "checkedAt": "2026-12-18T10:06:47.593Z",
     "mrp": 2599,
     "lastUsed": "2026-12-17T10:38:25.409Z"
   },
@@ -4596,19 +4593,18 @@
     "url": "https://thebearhouse.com/products/canbe-gy",
     "store": "The Bear House",
     "title": "Light Brown Solid Straight Fit Cargo Trousers with Flap Pockets",
-    "name": "Light brown solid cargo trousers",
+    "name": "Light brown cargo trousers",
     "type": "cargo",
     "category": "bottom",
     "tags": [
       "cargo"
     ],
     "price": 2239,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CANBE-GY_1.jpg?v=1776665184",
-    "checkedAt": "2026-12-18T03:48:55.689Z",
-    "mrp": 2799,
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:47.597Z",
+    "mrp": 2799
   },
   "thebearhouse-dinbe": {
     "id": "thebearhouse-dinbe",
@@ -4624,11 +4620,12 @@
       "cargo"
     ],
     "price": 2239,
-    "sizesInStock": 3,
+    "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-DINBE-BK_1.jpg?v=1763027284",
-    "checkedAt": "2026-12-17T10:37:56.364Z",
-    "mrp": 2799
+    "checkedAt": "2026-12-18T10:06:47.603Z",
+    "mrp": 2799,
+    "offReason": "sold out"
   },
   "thebearhouse-athen": {
     "id": "thebearhouse-athen",
@@ -4647,7 +4644,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-ATHEN-BG_1.jpg?v=1763027126",
-    "checkedAt": "2026-12-18T03:48:55.689Z",
+    "checkedAt": "2026-12-18T10:06:47.597Z",
     "mrp": 2799,
     "offReason": "sold out"
   },
@@ -4688,7 +4685,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-SUEDE-DB-SIS-32_1.webp?v=1786095776",
-    "checkedAt": "2026-12-18T03:48:56.644Z",
+    "checkedAt": "2026-12-18T10:06:48.546Z",
     "mrp": 2599,
     "lastUsed": "2026-11-29T04:41:41.792Z"
   },
@@ -4706,10 +4703,10 @@
       "jeans"
     ],
     "price": 1494,
-    "sizesInStock": 3,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-ELYRA-LB1.webp?v=1785304433",
-    "checkedAt": "2026-12-18T03:48:56.646Z",
+    "checkedAt": "2026-12-18T10:06:48.548Z",
     "mrp": 2299,
     "lastUsed": "2026-11-29T04:41:41.792Z"
   },
@@ -4727,10 +4724,10 @@
       "jeans"
     ],
     "price": 1689,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-KELRA-MB_2.jpg?v=1784113364",
-    "checkedAt": "2026-12-18T03:48:56.647Z",
+    "checkedAt": "2026-12-18T10:06:48.549Z",
     "mrp": 2599,
     "lastUsed": "2026-11-29T04:41:41.792Z"
   },
@@ -4751,7 +4748,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-HAREO-MB_2.jpg?v=1784113068",
-    "checkedAt": "2026-12-18T03:48:56.649Z",
+    "checkedAt": "2026-12-18T10:06:48.551Z",
     "mrp": 2599,
     "lastUsed": "2026-12-16T14:58:49.436Z"
   },
@@ -4769,10 +4766,10 @@
       "jeans"
     ],
     "price": 1494,
-    "sizesInStock": 6,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-SLEET-MB_2.jpg?v=1784111325",
-    "checkedAt": "2026-12-18T03:48:56.650Z",
+    "checkedAt": "2026-12-18T10:06:48.554Z",
     "mrp": 2299,
     "lastUsed": "2026-12-16T14:58:49.436Z"
   },
@@ -4793,7 +4790,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-WAVEL-MB_2.jpg?v=1780905993",
-    "checkedAt": "2026-12-18T03:48:56.653Z",
+    "checkedAt": "2026-12-18T10:06:48.556Z",
     "mrp": 2599,
     "lastUsed": "2026-12-16T14:58:49.436Z"
   },
@@ -4804,7 +4801,7 @@
     "url": "https://thebearhouse.com/products/talon-bl",
     "store": "The Bear House",
     "title": "Blue Solid Elevated Regular Fit Casual Trousers",
-    "name": "Blue solid elevated trousers",
+    "name": "Blue elevated trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -4814,7 +4811,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-TALON-BL_1.webp?v=1787728986",
-    "checkedAt": "2026-12-18T03:48:57.896Z",
+    "checkedAt": "2026-12-18T10:06:49.948Z",
     "mrp": 2299,
     "lastUsed": "2026-12-15T03:50:11.890Z"
   },
@@ -4846,7 +4843,7 @@
     "url": "https://thebearhouse.com/products/looper-mt",
     "store": "The Bear House",
     "title": "Mustard Solid Loose Fit Casual Trouser",
-    "name": "Mustard solid loose fit trouser",
+    "name": "Mustard loose fit trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -4856,7 +4853,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LOOPER-MT-32_1.webp?v=1785309119",
-    "checkedAt": "2026-12-18T03:48:57.892Z",
+    "checkedAt": "2026-12-18T10:06:49.943Z",
     "mrp": 2599,
     "lastUsed": "2026-12-15T03:50:11.890Z"
   },
@@ -4867,7 +4864,7 @@
     "url": "https://thebearhouse.com/products/talon-ol",
     "store": "The Bear House",
     "title": "Olive Solid Elevated Regular Fit Casual Trousers",
-    "name": "Olive solid elevated trousers",
+    "name": "Olive elevated trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -4877,7 +4874,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-TALON-OL_1.webp?v=1787729350",
-    "checkedAt": "2026-12-18T03:48:57.895Z",
+    "checkedAt": "2026-12-18T10:06:49.946Z",
     "mrp": 2299
   },
   "thebearhouse-looper-bg": {
@@ -4887,7 +4884,7 @@
     "url": "https://thebearhouse.com/products/looper-bg",
     "store": "The Bear House",
     "title": "Beige Solid Loose Fit Casual Trouser",
-    "name": "Beige solid loose fit trouser",
+    "name": "Beige loose fit trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -4897,7 +4894,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LOOPER-BG-32_1.webp?v=1785151576",
-    "checkedAt": "2026-12-18T03:48:57.893Z",
+    "checkedAt": "2026-12-18T10:06:49.945Z",
     "mrp": 2599,
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
@@ -4928,7 +4925,7 @@
     "url": "https://thebearhouse.com/products/looper-ny",
     "store": "The Bear House",
     "title": "Navy Solid Loose Fit Casual Trouser",
-    "name": "Navy solid loose fit trouser",
+    "name": "Navy loose fit trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -4938,7 +4935,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LOOPER-NY-32_1.webp?v=1785152309",
-    "checkedAt": "2026-12-18T03:48:57.888Z",
+    "checkedAt": "2026-12-18T10:06:49.940Z",
     "mrp": 2599,
     "lastUsed": "2026-12-14T20:05:54.027Z"
   },
@@ -4990,7 +4987,7 @@
     "url": "https://thebearhouse.com/products/ledge-ny",
     "store": "The Bear House",
     "title": "Navy Solid Flat Front Straight Fit Casual Trousers",
-    "name": "Navy solid flat front trousers",
+    "name": "Navy flat front trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -5000,7 +4997,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LEDGE-NY_1.webp?v=1788876114",
-    "checkedAt": "2026-12-18T03:48:57.907Z",
+    "checkedAt": "2026-12-18T10:06:49.959Z",
     "mrp": 2599
   },
   "thebearhouse-poise-ny": {
@@ -5040,7 +5037,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-ZIMB-NY_1.webp?v=1786432580",
-    "checkedAt": "2026-12-18T03:48:57.901Z",
+    "checkedAt": "2026-12-18T10:06:49.952Z",
     "mrp": 2599,
     "lastUsed": "2026-12-01T03:48:24.675Z"
   },
@@ -5175,7 +5172,7 @@
     "url": "https://thebearhouse.com/products/ludek-bl",
     "store": "The Bear House",
     "title": "Navy Solid Pleated Regular Fit Formal Trousers",
-    "name": "Navy solid pleated formal trousers",
+    "name": "Navy pleated formal trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -5185,7 +5182,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LUDEK-BL_1.webp?v=1786431092",
-    "checkedAt": "2026-12-18T03:48:57.928Z",
+    "checkedAt": "2026-12-18T10:06:49.977Z",
     "mrp": 1699,
     "lastUsed": "2026-11-29T12:42:36.631Z"
   },
@@ -5196,7 +5193,7 @@
     "url": "https://thebearhouse.com/products/ledge-gy",
     "store": "The Bear House",
     "title": "Grey Solid Flat Front Straight Fit Casual Trousers",
-    "name": "Grey solid flat front trousers",
+    "name": "Grey flat front trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -5206,7 +5203,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LEDGE-GY_1.webp?v=1788875501",
-    "checkedAt": "2026-12-18T03:48:57.890Z",
+    "checkedAt": "2026-12-18T10:06:49.942Z",
     "mrp": 2599
   },
   "thebearhouse-aurel-bl": {
@@ -5226,7 +5223,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-AUREL-BL_1.webp?v=1786528557",
-    "checkedAt": "2026-12-18T03:48:57.915Z",
+    "checkedAt": "2026-12-18T10:06:49.966Z",
     "mrp": 1699
   },
   "thebearhouse-ensly-bk": {
@@ -5276,19 +5273,18 @@
     "url": "https://thebearhouse.com/products/bilthe",
     "store": "The Bear House",
     "title": "Men Black Solid Slim Fit Formal Trouser",
-    "name": "Black solid formal trouser",
+    "name": "Black formal trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
       "trouser"
     ],
     "price": 978,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BILTHE-BK_1.jpg?v=1753865855",
-    "checkedAt": "2026-12-18T03:48:57.950Z",
-    "mrp": 2795,
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:50.003Z",
+    "mrp": 2795
   },
   "thebearhouse-arsino-br": {
     "id": "thebearhouse-arsino-br",
@@ -5348,7 +5344,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SUSAK-GR_1.jpg?v=1753865382",
-    "checkedAt": "2026-12-18T03:48:57.948Z",
+    "checkedAt": "2026-12-18T10:06:50.001Z",
     "mrp": 2799
   },
   "thebearhouse-zyren-br": {
@@ -5492,7 +5488,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-UNIJE-MR_1.jpg?v=1753865379",
-    "checkedAt": "2026-12-18T03:48:57.946Z",
+    "checkedAt": "2026-12-18T10:06:49.997Z",
     "mrp": 2799
   },
   "thebearhouse-confeti": {
@@ -5884,7 +5880,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-RARE-BL_6.jpg?v=1757343192",
-    "checkedAt": "2026-12-18T03:48:58.893Z",
+    "checkedAt": "2026-12-18T10:06:50.955Z",
     "mrp": 4999,
     "offReason": "sold out"
   },
@@ -6106,10 +6102,10 @@
     ],
     "price": 2799,
     "mrp": null,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NISABA-BK_1.webp?v=1795260743",
-    "checkedAt": "2026-12-18T03:48:48.538Z"
+    "checkedAt": "2026-12-18T10:06:40.393Z"
   },
   "thebearhouse-camila-bg": {
     "id": "thebearhouse-camila-bg",
@@ -6118,7 +6114,7 @@
     "url": "https://thebearhouse.com/products/camila-bg",
     "store": "The Bear House",
     "title": "Beige Solid Oversized Pullover Hoodie Sweater",
-    "name": "Beige pullover hoodie sweater",
+    "name": "Beige oversized pullover hoodie sweater",
     "type": "sweater",
     "category": "outerwear",
     "tags": [
@@ -6129,7 +6125,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-CAMILA-BG_1.webp?v=1794026296",
-    "checkedAt": "2026-12-18T03:48:48.540Z",
+    "checkedAt": "2026-12-18T10:06:40.394Z",
     "lastUsed": "2026-12-15T23:54:15.121Z"
   },
   "thebearhouse-swt-camila-dkol": {
@@ -6150,7 +6146,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-CAMILA-DKOL_1.webp?v=1793944897",
-    "checkedAt": "2026-12-18T03:48:48.541Z"
+    "checkedAt": "2026-12-18T10:06:40.396Z"
   },
   "thebearhouse-amarsin-br": {
     "id": "thebearhouse-amarsin-br",
@@ -6170,7 +6166,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-AMARSIN-BR_1.webp?v=1793942893",
-    "checkedAt": "2026-12-18T03:48:48.543Z",
+    "checkedAt": "2026-12-18T10:06:40.398Z",
     "lastUsed": "2026-12-09T03:50:48.503Z"
   },
   "thebearhouse-anubis-bk": {
@@ -6191,7 +6187,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ANUBIS-BK_1.webp?v=1793873947",
-    "checkedAt": "2026-12-18T03:48:48.544Z"
+    "checkedAt": "2026-12-18T10:06:40.399Z"
   },
   "thebearhouse-amarsin-tl": {
     "id": "thebearhouse-amarsin-tl",
@@ -6208,10 +6204,10 @@
     ],
     "price": 2599,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-AMARSIN-TL_1.webp?v=1793871134",
-    "checkedAt": "2026-12-18T03:48:48.546Z"
+    "checkedAt": "2026-12-18T10:06:40.401Z"
   },
   "thebearhouse-nanna-gy": {
     "id": "thebearhouse-nanna-gy",
@@ -6231,7 +6227,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NANNA-GY_1.webp?v=1793869865",
-    "checkedAt": "2026-12-18T03:48:48.548Z",
+    "checkedAt": "2026-12-18T10:06:40.404Z",
     "lastUsed": "2026-11-29T12:42:20.318Z"
   },
   "thebearhouse-porfirio-rd": {
@@ -6252,7 +6248,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-PORFIRIO-RD_1.webp?v=1793855013",
-    "checkedAt": "2026-12-18T03:48:48.550Z"
+    "checkedAt": "2026-12-18T10:06:40.405Z"
   },
   "thebearhouse-porfirio-bl": {
     "id": "thebearhouse-porfirio-bl",
@@ -6269,10 +6265,10 @@
     ],
     "price": 2599,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-PORFIRIO-BL_1.webp?v=1793854615",
-    "checkedAt": "2026-12-18T03:48:48.552Z"
+    "checkedAt": "2026-12-18T10:06:40.407Z"
   },
   "thebearhouse-rames-bk": {
     "id": "thebearhouse-rames-bk",
@@ -6292,7 +6288,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-BK_1.webp?v=1793853928",
-    "checkedAt": "2026-12-18T03:48:48.553Z",
+    "checkedAt": "2026-12-18T10:06:40.408Z",
     "lastUsed": "2026-11-29T12:42:20.318Z"
   },
   "thebearhouse-rames-pl": {
@@ -6313,7 +6309,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-PL_1.webp?v=1793795349",
-    "checkedAt": "2026-12-18T03:48:48.555Z",
+    "checkedAt": "2026-12-18T10:06:40.410Z",
     "lastUsed": "2026-12-15T23:54:15.121Z"
   },
   "thebearhouse-rames-tl": {
@@ -6334,7 +6330,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-TL_1.webp?v=1793783699",
-    "checkedAt": "2026-12-18T03:48:48.556Z"
+    "checkedAt": "2026-12-18T10:06:40.411Z"
   },
   "thebearhouse-rames-ow": {
     "id": "thebearhouse-rames-ow",
@@ -6354,7 +6350,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-OW_1.webp?v=1793766554",
-    "checkedAt": "2026-12-18T03:48:48.558Z"
+    "checkedAt": "2026-12-18T10:06:40.413Z"
   },
   "thebearhouse-diaz-bk": {
     "id": "thebearhouse-diaz-bk",
@@ -6374,7 +6370,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-DIAZ-BK_1.webp?v=1793702139",
-    "checkedAt": "2026-12-18T03:48:48.559Z"
+    "checkedAt": "2026-12-18T10:06:40.415Z"
   },
   "thebearhouse-ximena-ol": {
     "id": "thebearhouse-ximena-ol",
@@ -6383,7 +6379,7 @@
     "url": "https://thebearhouse.com/products/ximena-ol",
     "store": "The Bear House",
     "title": "Olive Relaxed Fit Solid Fur Knit Pullover Sweater",
-    "name": "Olive knit pullover sweater",
+    "name": "Olive fur knit pullover sweater",
     "type": "sweater",
     "category": "outerwear",
     "tags": [
@@ -6394,7 +6390,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-XIMENA-OL_1.webp?v=1793699533",
-    "checkedAt": "2026-12-18T03:48:48.561Z",
+    "checkedAt": "2026-12-18T10:06:40.417Z",
     "lastUsed": "2026-12-15T23:54:15.121Z"
   },
   "thebearhouse-selena-ny": {
@@ -6415,7 +6411,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-SELENA-NY_1.webp?v=1793698867",
-    "checkedAt": "2026-12-18T03:48:48.563Z"
+    "checkedAt": "2026-12-18T10:06:40.419Z"
   },
   "thebearhouse-rames-br": {
     "id": "thebearhouse-rames-br",
@@ -6435,7 +6431,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-BR_1.webp?v=1793698186",
-    "checkedAt": "2026-12-18T03:48:48.566Z"
+    "checkedAt": "2026-12-18T10:06:40.420Z"
   },
   "thebearhouse-porfirio-ow": {
     "id": "thebearhouse-porfirio-ow",
@@ -6455,7 +6451,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-PORFIRIO-OW_1.webp?v=1793696740",
-    "checkedAt": "2026-12-18T03:48:48.568Z"
+    "checkedAt": "2026-12-18T10:06:40.422Z"
   },
   "thebearhouse-balam-bk": {
     "id": "thebearhouse-balam-bk",
@@ -6464,7 +6460,7 @@
     "url": "https://thebearhouse.com/products/balam-bk",
     "store": "The Bear House",
     "title": "Black Regular Fit Solid Zip-Front Sweater",
-    "name": "Black solid zip-front sweater",
+    "name": "Black zip-front sweater",
     "type": "sweater",
     "category": "outerwear",
     "tags": [
@@ -6475,7 +6471,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-BALAM-BK_1.webp?v=1793695907",
-    "checkedAt": "2026-12-18T03:48:48.570Z"
+    "checkedAt": "2026-12-18T10:06:40.423Z"
   },
   "thebearhouse-alejandro-dkol": {
     "id": "thebearhouse-alejandro-dkol",
@@ -6495,7 +6491,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ALEJANDRO-DKOL_1.webp?v=1793692490",
-    "checkedAt": "2026-12-18T03:48:48.571Z",
+    "checkedAt": "2026-12-18T10:06:40.424Z",
     "lastUsed": "2026-12-09T03:50:48.503Z"
   },
   "thebearhouse-adad-ol": {
@@ -6516,7 +6512,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ADAD-OL_1.webp?v=1793690529",
-    "checkedAt": "2026-12-18T03:48:48.573Z",
+    "checkedAt": "2026-12-18T10:06:40.426Z",
     "lastUsed": "2026-11-29T12:42:20.318Z"
   },
   "thebearhouse-narmer-gr": {
@@ -6537,7 +6533,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-GR_1.webp?v=1793686982",
-    "checkedAt": "2026-12-18T03:48:48.574Z"
+    "checkedAt": "2026-12-18T10:06:40.427Z"
   },
   "thebearhouse-narmer-dsbl": {
     "id": "thebearhouse-narmer-dsbl",
@@ -6557,7 +6553,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-DSBL_1.webp?v=1793686605",
-    "checkedAt": "2026-12-18T03:48:48.576Z",
+    "checkedAt": "2026-12-18T10:06:40.429Z",
     "lastUsed": "2026-12-03T03:20:52.947Z"
   },
   "thebearhouse-narmer-bk": {
@@ -6578,7 +6574,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-BK_1.webp?v=1793686361",
-    "checkedAt": "2026-12-18T03:48:48.577Z"
+    "checkedAt": "2026-12-18T10:06:40.430Z"
   },
   "thebearhouse-narmer-bg": {
     "id": "thebearhouse-narmer-bg",
@@ -6595,10 +6591,10 @@
     ],
     "price": 2599,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-BG_1.webp?v=1793685873",
-    "checkedAt": "2026-12-18T03:48:48.578Z"
+    "checkedAt": "2026-12-18T10:06:40.432Z"
   },
   "thebearhouse-juan-ny": {
     "id": "thebearhouse-juan-ny",
@@ -6618,7 +6614,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-JUAN-NY_1_af731b2e-ebfd-442f-bfb5-214a8ba53259.webp?v=1793424507",
-    "checkedAt": "2026-12-18T03:48:48.580Z"
+    "checkedAt": "2026-12-18T10:06:40.433Z"
   },
   "thebearhouse-nisaba-br": {
     "id": "thebearhouse-nisaba-br",
@@ -6635,10 +6631,10 @@
     ],
     "price": 2799,
     "mrp": null,
-    "sizesInStock": 3,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NISABA-BR_1.webp?v=1793269764",
-    "checkedAt": "2026-12-18T03:48:48.582Z",
+    "checkedAt": "2026-12-18T10:06:40.435Z",
     "lastUsed": "2026-11-29T12:42:20.318Z"
   },
   "thebearhouse-benito-br": {
@@ -6659,7 +6655,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-BENITO-BR_1.webp?v=1793268610",
-    "checkedAt": "2026-12-18T03:48:48.583Z",
+    "checkedAt": "2026-12-18T10:06:40.436Z",
     "lastUsed": "2026-12-12T19:00:19.511Z"
   },
   "thebearhouse-swt-lugal-bk": {
@@ -6680,7 +6676,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-LUGAL-BK_1.webp?v=1793268068",
-    "checkedAt": "2026-12-18T03:48:48.585Z",
+    "checkedAt": "2026-12-18T10:06:40.437Z",
     "lastUsed": "2026-12-09T03:50:48.503Z"
   },
   "thebearhouse-horus-ol": {
@@ -6701,7 +6697,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-OL_1.webp?v=1793008141",
-    "checkedAt": "2026-12-18T03:48:48.586Z"
+    "checkedAt": "2026-12-18T10:06:40.439Z"
   },
   "thebearhouse-horus-br": {
     "id": "thebearhouse-horus-br",
@@ -6718,10 +6714,10 @@
     ],
     "price": 2599,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-BR_1.webp?v=1793007931",
-    "checkedAt": "2026-12-18T03:48:48.587Z"
+    "checkedAt": "2026-12-18T10:06:40.440Z"
   },
   "thebearhouse-horus-bk": {
     "id": "thebearhouse-horus-bk",
@@ -6738,10 +6734,10 @@
     ],
     "price": 2599,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-BK_1.webp?v=1793007800",
-    "checkedAt": "2026-12-18T03:48:48.589Z"
+    "checkedAt": "2026-12-18T10:06:40.446Z"
   },
   "thebearhouse-swt-horus-ow": {
     "id": "thebearhouse-swt-horus-ow",
@@ -6761,7 +6757,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-OW_1.webp?v=1793007383",
-    "checkedAt": "2026-12-18T03:48:48.590Z"
+    "checkedAt": "2026-12-18T10:06:40.448Z"
   },
   "thebearhouse-cardenas-tl": {
     "id": "thebearhouse-cardenas-tl",
@@ -6781,7 +6777,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-CARDENAS-TL_1.webp?v=1792996614",
-    "checkedAt": "2026-12-18T03:48:48.592Z"
+    "checkedAt": "2026-12-18T10:06:40.449Z"
   },
   "thebearhouse-jone-ol": {
     "id": "thebearhouse-jone-ol",
@@ -6798,10 +6794,10 @@
     ],
     "price": 2799,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-JONE-PL_1.webp?v=1792995446",
-    "checkedAt": "2026-12-18T03:48:48.593Z"
+    "checkedAt": "2026-12-18T10:06:40.450Z"
   },
   "thebearhouse-jone-gr": {
     "id": "thebearhouse-jone-gr",
@@ -6818,10 +6814,10 @@
     ],
     "price": 2799,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-JONE-GR_1.webp?v=1792661206",
-    "checkedAt": "2026-12-18T03:48:48.595Z"
+    "checkedAt": "2026-12-18T10:06:40.452Z"
   },
   "thebearhouse-thoth-ny": {
     "id": "thebearhouse-thoth-ny",
@@ -6841,7 +6837,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-THOTH-NY_1_0faaf464-71b0-4120-855c-ae6bf4542c0f.webp?v=1792392224",
-    "checkedAt": "2026-12-18T03:48:48.596Z"
+    "checkedAt": "2026-12-18T10:06:40.453Z"
   },
   "thebearhouse-rimsin-gr": {
     "id": "thebearhouse-rimsin-gr",
@@ -6921,7 +6917,7 @@
     "sizesInStock": 5,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/LUX-SOLANE-BK_1.jpg?v=1757343228",
-    "checkedAt": "2026-12-18T03:48:59.835Z",
+    "checkedAt": "2026-12-18T10:06:51.876Z",
     "offReason": "₹3199 is over the ₹2999 cap"
   },
   "thebearhouse-minosa": {
@@ -6962,7 +6958,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-KROLO-GY_6.jpg?v=1789731544",
-    "checkedAt": "2026-12-18T03:48:59.832Z",
+    "checkedAt": "2026-12-18T10:06:51.873Z",
     "lastUsed": "2026-12-12T03:48:27.333Z"
   },
   "thebearhouse-krolo-ny": {
@@ -6983,7 +6979,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-KROLO-NY_6.jpg?v=1789731134",
-    "checkedAt": "2026-12-18T03:48:59.834Z",
+    "checkedAt": "2026-12-18T10:06:51.875Z",
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
   "thebearhouse-woofy-gr": {
@@ -7004,7 +7000,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WOOFY-GR_1.webp?v=1791524476",
-    "checkedAt": "2026-12-18T03:48:54.621Z"
+    "checkedAt": "2026-12-18T10:06:46.525Z"
   },
   "thebearhouse-woofy-or": {
     "id": "thebearhouse-woofy-or",
@@ -7024,7 +7020,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WOOFY-OR_1.webp?v=1791525310",
-    "checkedAt": "2026-12-18T03:48:54.619Z"
+    "checkedAt": "2026-12-18T10:06:46.523Z"
   },
   "thebearhouse-fiod-bk": {
     "id": "thebearhouse-fiod-bk",
@@ -7105,7 +7101,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-VICENTE-BK_1.webp?v=1795691662",
-    "checkedAt": "2026-12-18T03:48:48.532Z",
+    "checkedAt": "2026-12-18T10:06:40.388Z",
     "lastUsed": "2026-12-12T19:00:19.511Z"
   },
   "thebearhouse-sharru-bg": {
@@ -7126,7 +7122,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-SHARRU-BG_1.webp?v=1795690563",
-    "checkedAt": "2026-12-18T03:48:48.534Z",
+    "checkedAt": "2026-12-18T10:06:40.390Z",
     "lastUsed": "2026-12-12T19:00:19.511Z"
   },
   "thebearhouse-alejandro-ny": {
@@ -7147,7 +7143,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ALEJANDRO-NY_1.webp?v=1795685164",
-    "checkedAt": "2026-12-18T03:48:48.537Z",
+    "checkedAt": "2026-12-18T10:06:40.391Z",
     "lastUsed": "2026-12-12T19:00:19.511Z"
   },
   "thebearhouse-compass": {
@@ -7177,7 +7173,7 @@
     "url": "https://thebearhouse.com/products/armose-bg",
     "store": "The Bear House",
     "title": "Beige Slim Fit Solid Casual Woven Shirt",
-    "name": "Beige solid woven shirt",
+    "name": "Beige woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7188,7 +7184,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-BG_1.webp?v=1795629916",
-    "checkedAt": "2026-12-18T03:48:51.563Z"
+    "checkedAt": "2026-12-18T10:06:43.460Z"
   },
   "thebearhouse-armose-bl": {
     "id": "thebearhouse-armose-bl",
@@ -7197,7 +7193,7 @@
     "url": "https://thebearhouse.com/products/armose-bl",
     "store": "The Bear House",
     "title": "Blue Slim Fit Solid Casual Woven Shirt",
-    "name": "Blue solid woven shirt",
+    "name": "Blue woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7208,7 +7204,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-BL_1.webp?v=1795630136",
-    "checkedAt": "2026-12-18T03:48:51.562Z"
+    "checkedAt": "2026-12-18T10:06:43.459Z"
   },
   "thebearhouse-armose-br": {
     "id": "thebearhouse-armose-br",
@@ -7217,7 +7213,7 @@
     "url": "https://thebearhouse.com/products/armose-br",
     "store": "The Bear House",
     "title": "Brown Slim Fit Solid Casual Woven Shirt",
-    "name": "Brown solid woven shirt",
+    "name": "Brown woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7225,10 +7221,10 @@
     ],
     "price": 2499,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-BR_1.webp?v=1795630332",
-    "checkedAt": "2026-12-18T03:48:51.553Z"
+    "checkedAt": "2026-12-18T10:06:43.450Z"
   },
   "thebearhouse-armose-gr": {
     "id": "thebearhouse-armose-gr",
@@ -7237,7 +7233,7 @@
     "url": "https://thebearhouse.com/products/armose-gr",
     "store": "The Bear House",
     "title": "Green Slim Fit Solid Casual Woven Shirt",
-    "name": "Green solid woven shirt",
+    "name": "Green woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7245,10 +7241,10 @@
     ],
     "price": 2499,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-GR_1.webp?v=1795630457",
-    "checkedAt": "2026-12-18T03:48:51.559Z"
+    "checkedAt": "2026-12-18T10:06:43.456Z"
   },
   "thebearhouse-armose-gy": {
     "id": "thebearhouse-armose-gy",
@@ -7257,7 +7253,7 @@
     "url": "https://thebearhouse.com/products/armose-gy",
     "store": "The Bear House",
     "title": "Grey Slim Fit Solid Casual Woven Shirt",
-    "name": "Grey solid woven shirt",
+    "name": "Grey woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7265,10 +7261,10 @@
     ],
     "price": 2499,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-GY_1.webp?v=1795630605",
-    "checkedAt": "2026-12-18T03:48:51.568Z"
+    "checkedAt": "2026-12-18T10:06:43.465Z"
   },
   "thebearhouse-armose-ny": {
     "id": "thebearhouse-armose-ny",
@@ -7277,7 +7273,27 @@
     "url": "https://thebearhouse.com/products/armose-ny",
     "store": "The Bear House",
     "title": "Navy Slim Fit Solid Casual Woven Shirt",
-    "name": "Navy solid woven shirt",
+    "name": "Navy woven shirt",
+    "type": "overshirt-linen",
+    "category": "top",
+    "tags": [
+      "overshirt-linen"
+    ],
+    "price": 2499,
+    "mrp": null,
+    "sizesInStock": 6,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-NY_1.webp?v=1795630857",
+    "checkedAt": "2026-12-18T10:06:43.462Z"
+  },
+  "thebearhouse-armose-ol": {
+    "id": "thebearhouse-armose-ol",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/armose-ol",
+    "store": "The Bear House",
+    "title": "Olive Slim Fit Solid Casual Woven Shirt",
+    "name": "Olive woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7287,28 +7303,8 @@
     "mrp": null,
     "sizesInStock": 5,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-NY_1.webp?v=1795630857",
-    "checkedAt": "2026-12-18T03:48:51.565Z"
-  },
-  "thebearhouse-armose-ol": {
-    "id": "thebearhouse-armose-ol",
-    "timesUsed": 0,
-    "source": "shopify",
-    "url": "https://thebearhouse.com/products/armose-ol",
-    "store": "The Bear House",
-    "title": "Olive Slim Fit Solid Casual Woven Shirt",
-    "name": "Olive solid woven shirt",
-    "type": "overshirt-linen",
-    "category": "top",
-    "tags": [
-      "overshirt-linen"
-    ],
-    "price": 2499,
-    "mrp": null,
-    "sizesInStock": 4,
-    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-OL_1.webp?v=1795631011",
-    "checkedAt": "2026-12-18T03:48:51.560Z"
+    "checkedAt": "2026-12-18T10:06:43.457Z"
   },
   "thebearhouse-armose-rt": {
     "id": "thebearhouse-armose-rt",
@@ -7317,7 +7313,7 @@
     "url": "https://thebearhouse.com/products/armose-rt",
     "store": "The Bear House",
     "title": "Rust Slim Fit Solid Casual Woven Shirt",
-    "name": "Rust solid woven shirt",
+    "name": "Rust woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7328,7 +7324,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-RT_1.webp?v=1795631138",
-    "checkedAt": "2026-12-18T03:48:51.557Z"
+    "checkedAt": "2026-12-18T10:06:43.454Z"
   },
   "thebearhouse-armose-yl": {
     "id": "thebearhouse-armose-yl",
@@ -7337,27 +7333,7 @@
     "url": "https://thebearhouse.com/products/armose-yl",
     "store": "The Bear House",
     "title": "Yellow Slim Fit Solid Casual Woven Shirt",
-    "name": "Yellow solid woven shirt",
-    "type": "overshirt-linen",
-    "category": "top",
-    "tags": [
-      "overshirt-linen"
-    ],
-    "price": 2499,
-    "mrp": null,
-    "sizesInStock": 4,
-    "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-YL_1.webp?v=1795631320",
-    "checkedAt": "2026-12-18T03:48:51.556Z"
-  },
-  "thebearhouse-armose-dkbl": {
-    "id": "thebearhouse-armose-dkbl",
-    "timesUsed": 0,
-    "source": "shopify",
-    "url": "https://thebearhouse.com/products/armose-dkbl",
-    "store": "The Bear House",
-    "title": "Dark Blue Slim Fit Solid Casual Woven Shirt",
-    "name": "Dark blue solid woven shirt",
+    "name": "Yellow woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7367,8 +7343,28 @@
     "mrp": null,
     "sizesInStock": 5,
     "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-YL_1.webp?v=1795631320",
+    "checkedAt": "2026-12-18T10:06:43.453Z"
+  },
+  "thebearhouse-armose-dkbl": {
+    "id": "thebearhouse-armose-dkbl",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/armose-dkbl",
+    "store": "The Bear House",
+    "title": "Dark Blue Slim Fit Solid Casual Woven Shirt",
+    "name": "Dark blue woven shirt",
+    "type": "overshirt-linen",
+    "category": "top",
+    "tags": [
+      "overshirt-linen"
+    ],
+    "price": 2499,
+    "mrp": null,
+    "sizesInStock": 6,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-DKBL_1.webp?v=1795634169",
-    "checkedAt": "2026-12-18T03:48:51.551Z"
+    "checkedAt": "2026-12-18T10:06:43.449Z"
   },
   "thebearhouse-latin-ltgr": {
     "id": "thebearhouse-latin-ltgr",
@@ -7377,7 +7373,7 @@
     "url": "https://thebearhouse.com/products/latin-ltgr",
     "store": "The Bear House",
     "title": "Light Green Slim Fit Solid Shirt with Button-Down Collar",
-    "name": "Light green solid shirt",
+    "name": "Light green shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -7388,7 +7384,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-LATIN-LTGR_1.webp?v=1795667630",
-    "checkedAt": "2026-12-18T03:48:51.567Z"
+    "checkedAt": "2026-12-18T10:06:43.463Z"
   },
   "thebearhouse-khafre-mr": {
     "id": "thebearhouse-khafre-mr",
@@ -7408,7 +7404,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-MR_1.webp?v=1795668758",
-    "checkedAt": "2026-12-18T03:48:53.538Z"
+    "checkedAt": "2026-12-18T10:06:45.474Z"
   },
   "thebearhouse-khafre-ol": {
     "id": "thebearhouse-khafre-ol",
@@ -7428,7 +7424,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-OL_1.webp?v=1795669526",
-    "checkedAt": "2026-12-18T03:48:53.535Z"
+    "checkedAt": "2026-12-18T10:06:45.472Z"
   },
   "thebearhouse-hexam-ny": {
     "id": "thebearhouse-hexam-ny",
@@ -7528,7 +7524,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SFD-KIMASO-BL_1.jpg?v=1761735712",
-    "checkedAt": "2026-12-18T03:48:50.594Z",
+    "checkedAt": "2026-12-18T10:06:42.483Z",
     "offReason": "sold out"
   },
   "thebearhouse-swayo-yl": {
@@ -7569,7 +7565,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SFD-CHENO-GR_1.jpg?v=1762171299",
-    "checkedAt": "2026-12-18T03:48:50.583Z"
+    "checkedAt": "2026-12-18T10:06:42.472Z"
   },
   "thebearhouse-sanik-ny": {
     "id": "thebearhouse-sanik-ny",
@@ -7589,7 +7585,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-SANIK-NY_1.webp?v=1793862614",
-    "checkedAt": "2026-12-18T03:48:50.566Z"
+    "checkedAt": "2026-12-18T10:06:42.456Z"
   },
   "thebearhouse-boxit-rd": {
     "id": "thebearhouse-boxit-rd",
@@ -7650,7 +7646,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SERAP-BR_1.jpg?v=1762941220",
-    "checkedAt": "2026-12-18T03:48:50.593Z"
+    "checkedAt": "2026-12-18T10:06:42.481Z"
   },
   "thebearhouse-zusan-ol": {
     "id": "thebearhouse-zusan-ol",
@@ -7690,7 +7686,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-PARTO-GR_1.jpg?v=1778147106",
-    "checkedAt": "2026-12-18T03:48:50.580Z",
+    "checkedAt": "2026-12-18T10:06:42.469Z",
     "lastUsed": "2026-12-14T03:48:45.321Z"
   },
   "thebearhouse-comparo": {
@@ -7731,7 +7727,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-NY_1.webp?v=1796126384",
-    "checkedAt": "2026-12-18T03:48:53.533Z"
+    "checkedAt": "2026-12-18T10:06:45.470Z"
   },
   "thebearhouse-zivo-pk": {
     "id": "thebearhouse-zivo-pk",
@@ -7751,7 +7747,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-ZIVO-PK_1.jpg?v=1761125320",
-    "checkedAt": "2026-12-18T03:48:53.552Z",
+    "checkedAt": "2026-12-18T10:06:45.490Z",
     "lastUsed": "2026-12-17T03:50:01.626Z"
   },
   "thebearhouse-zivo-bl": {
@@ -7772,7 +7768,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-ZIVO-BL_1_fc712e3b-a822-4e44-87f3-715f024d3c3c.jpg?v=1761123642",
-    "checkedAt": "2026-12-18T03:48:53.554Z"
+    "checkedAt": "2026-12-18T10:06:45.491Z"
   },
   "thebearhouse-fleu-br": {
     "id": "thebearhouse-fleu-br",
@@ -7792,7 +7788,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-FLEU-BR_1.jpg?v=1768289530",
-    "checkedAt": "2026-12-18T03:48:54.638Z"
+    "checkedAt": "2026-12-18T10:06:46.546Z"
   },
   "thebearhouse-colca-cr": {
     "id": "thebearhouse-colca-cr",
@@ -7832,7 +7828,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-BINE-WH_1.jpg?v=1763114438",
-    "checkedAt": "2026-12-18T03:48:54.652Z"
+    "checkedAt": "2026-12-18T10:06:46.558Z"
   },
   "thebearhouse-quen": {
     "id": "thebearhouse-quen",
@@ -7852,7 +7848,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-QUEN-BR_1.jpg?v=1761653005",
-    "checkedAt": "2026-12-18T03:48:54.660Z"
+    "checkedAt": "2026-12-18T10:06:46.570Z"
   },
   "thebearhouse-aeros-bk": {
     "id": "thebearhouse-aeros-bk",
@@ -7869,11 +7865,10 @@
     ],
     "price": 1689,
     "mrp": 2599,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 4,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-AEROS-BK_2.jpg?v=1784111642",
-    "checkedAt": "2026-12-18T03:48:56.650Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:48.553Z"
   },
   "thebearhouse-narli-gy": {
     "id": "thebearhouse-narli-gy",
@@ -7882,7 +7877,7 @@
     "url": "https://thebearhouse.com/products/narli-gy",
     "store": "The Bear House",
     "title": "Grey Solid Regular Fit Pleated Trousers with Button Tab",
-    "name": "Grey solid pleated trousers",
+    "name": "Grey pleated trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -7893,7 +7888,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NARLI-GY_1.webp?v=1791290348",
-    "checkedAt": "2026-12-18T03:48:57.902Z"
+    "checkedAt": "2026-12-18T10:06:49.953Z"
   },
   "thebearhouse-narli-bk": {
     "id": "thebearhouse-narli-bk",
@@ -7902,7 +7897,7 @@
     "url": "https://thebearhouse.com/products/narli-bk",
     "store": "The Bear House",
     "title": "Black Solid Regular Fit Pleated Trousers with Button Tab",
-    "name": "Black solid pleated trousers",
+    "name": "Black pleated trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -7913,7 +7908,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NARLI-BK_1.webp?v=1791290895",
-    "checkedAt": "2026-12-18T03:48:57.917Z"
+    "checkedAt": "2026-12-18T10:06:49.968Z"
   },
   "thebearhouse-subaro-wh": {
     "id": "thebearhouse-subaro-wh",
@@ -7933,7 +7928,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-WH_1.webp?v=1791285911",
-    "checkedAt": "2026-12-18T03:48:57.899Z"
+    "checkedAt": "2026-12-18T10:06:49.950Z"
   },
   "thebearhouse-kloro-gy": {
     "id": "thebearhouse-kloro-gy",
@@ -7953,7 +7948,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-GY_1.webp?v=1791224467",
-    "checkedAt": "2026-12-18T03:48:57.908Z"
+    "checkedAt": "2026-12-18T10:06:49.961Z"
   },
   "thebearhouse-subaro-cr": {
     "id": "thebearhouse-subaro-cr",
@@ -7973,7 +7968,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-CR_1.webp?v=1791285733",
-    "checkedAt": "2026-12-18T03:48:57.904Z"
+    "checkedAt": "2026-12-18T10:06:49.955Z"
   },
   "thebearhouse-narli-bk-copy": {
     "id": "thebearhouse-narli-bk-copy",
@@ -7982,7 +7977,7 @@
     "url": "https://thebearhouse.com/products/narli-bk-copy",
     "store": "The Bear House",
     "title": "Khaki Solid Regular Fit Pleated Trousers with Button Tab",
-    "name": "Khaki solid pleated trousers",
+    "name": "Khaki pleated trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -7993,7 +7988,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NARLI-KH_1.webp?v=1791894867",
-    "checkedAt": "2026-12-18T03:48:57.905Z"
+    "checkedAt": "2026-12-18T10:06:49.957Z"
   },
   "thebearhouse-grat-dkgy": {
     "id": "thebearhouse-grat-dkgy",
@@ -8013,7 +8008,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-GRAT-DK-GY_1.webp?v=1791895923",
-    "checkedAt": "2026-12-18T03:48:57.921Z"
+    "checkedAt": "2026-12-18T10:06:49.970Z"
   },
   "thebearhouse-talon-bg": {
     "id": "thebearhouse-talon-bg",
@@ -8022,7 +8017,7 @@
     "url": "https://thebearhouse.com/products/talon-bg",
     "store": "The Bear House",
     "title": "Beige Solid Elevated Regular Fit Casual Trousers",
-    "name": "Beige solid elevated trousers",
+    "name": "Beige elevated trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8033,7 +8028,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-TALON-BG_1.webp?v=1788874011",
-    "checkedAt": "2026-12-18T03:48:57.912Z"
+    "checkedAt": "2026-12-18T10:06:49.963Z"
   },
   "thebearhouse-talon-bk": {
     "id": "thebearhouse-talon-bk",
@@ -8042,7 +8037,7 @@
     "url": "https://thebearhouse.com/products/talon-bk",
     "store": "The Bear House",
     "title": "Black Solid Elevated Regular Fit Casual Trousers",
-    "name": "Black solid elevated trousers",
+    "name": "Black elevated trousers",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8053,7 +8048,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/tro-talon-black_1.webp?v=1788874563",
-    "checkedAt": "2026-12-18T03:48:57.910Z"
+    "checkedAt": "2026-12-18T10:06:49.962Z"
   },
   "thebearhouse-flenk-ny": {
     "id": "thebearhouse-flenk-ny",
@@ -8062,7 +8057,7 @@
     "url": "https://thebearhouse.com/products/flenk-ny",
     "store": "The Bear House",
     "title": "Navy Solid Flat Front Slim Fit Casual Trouser",
-    "name": "Navy solid flat front trouser",
+    "name": "Navy flat front trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8073,7 +8068,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-FLENK-NY_1.jpg?v=1789974903",
-    "checkedAt": "2026-12-18T03:48:57.919Z"
+    "checkedAt": "2026-12-18T10:06:49.969Z"
   },
   "thebearhouse-kloro-bg": {
     "id": "thebearhouse-kloro-bg",
@@ -8093,7 +8088,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-BG_1.webp?v=1791206961",
-    "checkedAt": "2026-12-18T03:48:57.925Z"
+    "checkedAt": "2026-12-18T10:06:49.975Z"
   },
   "thebearhouse-sobete-ol": {
     "id": "thebearhouse-sobete-ol",
@@ -8113,7 +8108,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SOBETE-OL_1.webp?v=1789032202",
-    "checkedAt": "2026-12-18T03:48:57.922Z"
+    "checkedAt": "2026-12-18T10:06:49.972Z"
   },
   "thebearhouse-flenk-bg": {
     "id": "thebearhouse-flenk-bg",
@@ -8122,7 +8117,7 @@
     "url": "https://thebearhouse.com/products/flenk-bg",
     "store": "The Bear House",
     "title": "Beige Solid Flat Front Slim Fit Casual Trouser",
-    "name": "Beige solid flat front trouser",
+    "name": "Beige flat front trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8133,7 +8128,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-FLENK-BG_1.webp?v=1789974383",
-    "checkedAt": "2026-12-18T03:48:57.940Z"
+    "checkedAt": "2026-12-18T10:06:49.989Z"
   },
   "thebearhouse-flenk-bk": {
     "id": "thebearhouse-flenk-bk",
@@ -8142,7 +8137,7 @@
     "url": "https://thebearhouse.com/products/flenk-bk",
     "store": "The Bear House",
     "title": "Black Solid Flat Front Slim Fit Casual Trouser",
-    "name": "Black solid flat front trouser",
+    "name": "Black flat front trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8153,7 +8148,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-FLENK-BK_1.webp?v=1789974650",
-    "checkedAt": "2026-12-18T03:48:57.931Z"
+    "checkedAt": "2026-12-18T10:06:49.981Z"
   },
   "thebearhouse-briu-ny": {
     "id": "thebearhouse-briu-ny",
@@ -8162,7 +8157,7 @@
     "url": "https://thebearhouse.com/products/briu-ny",
     "store": "The Bear House",
     "title": "Navy Solid Flat Front Straight Fit Casual Trouser",
-    "name": "Navy solid flat front trouser",
+    "name": "Navy flat front trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8173,7 +8168,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BRIU-NY_1.webp?v=1789973233",
-    "checkedAt": "2026-12-18T03:48:57.938Z"
+    "checkedAt": "2026-12-18T10:06:49.987Z"
   },
   "thebearhouse-tro-plune-ol": {
     "id": "thebearhouse-tro-plune-ol",
@@ -8193,7 +8188,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-PLUNE-OL_1.webp?v=1795258474",
-    "checkedAt": "2026-12-18T03:48:57.914Z"
+    "checkedAt": "2026-12-18T10:06:49.965Z"
   },
   "thebearhouse-briu-bl": {
     "id": "thebearhouse-briu-bl",
@@ -8202,7 +8197,7 @@
     "url": "https://thebearhouse.com/products/briu-bl",
     "store": "The Bear House",
     "title": "Blue Solid Flat Front Straight Fit Casual Trouser",
-    "name": "Blue solid flat front trouser",
+    "name": "Blue flat front trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8213,7 +8208,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BRIU-BL_1_0966b366-b19c-45b4-b1cc-b58a5fd11586.webp?v=1789974196",
-    "checkedAt": "2026-12-18T03:48:57.930Z"
+    "checkedAt": "2026-12-18T10:06:49.979Z"
   },
   "thebearhouse-subaro-ny": {
     "id": "thebearhouse-subaro-ny",
@@ -8233,7 +8228,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-NY_1.webp?v=1791286152",
-    "checkedAt": "2026-12-18T03:48:57.924Z"
+    "checkedAt": "2026-12-18T10:06:49.973Z"
   },
   "thebearhouse-briu-ol": {
     "id": "thebearhouse-briu-ol",
@@ -8273,7 +8268,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-PLUNE-BK_1.webp?v=1795257889",
-    "checkedAt": "2026-12-18T03:48:57.936Z"
+    "checkedAt": "2026-12-18T10:06:49.986Z"
   },
   "thebearhouse-aadiky-ny": {
     "id": "thebearhouse-aadiky-ny",
@@ -8282,7 +8277,7 @@
     "url": "https://thebearhouse.com/products/aadiky-ny",
     "store": "The Bear House",
     "title": "Navy Solid Flat Front Slim Fit Casual Trouser",
-    "name": "Navy solid flat front trouser",
+    "name": "Navy flat front trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -8293,7 +8288,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-AADIKY-NY_1.jpg?v=1791450056",
-    "checkedAt": "2026-12-18T03:48:57.933Z"
+    "checkedAt": "2026-12-18T10:06:49.983Z"
   },
   "thebearhouse-tro-kloro-br": {
     "id": "thebearhouse-tro-kloro-br",
@@ -8313,7 +8308,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-BR_1.webp?v=1791224255",
-    "checkedAt": "2026-12-18T03:48:57.943Z"
+    "checkedAt": "2026-12-18T10:06:49.991Z"
   },
   "thebearhouse-plune-ny": {
     "id": "thebearhouse-plune-ny",
@@ -8333,7 +8328,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-PLUNE-NY_1.webp?v=1795259352",
-    "checkedAt": "2026-12-18T03:48:57.942Z"
+    "checkedAt": "2026-12-18T10:06:49.990Z"
   },
   "thebearhouse-kloro-bk": {
     "id": "thebearhouse-kloro-bk",
@@ -8353,7 +8348,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-BK_1.webp?v=1791224757",
-    "checkedAt": "2026-12-18T03:48:57.945Z"
+    "checkedAt": "2026-12-18T10:06:49.993Z"
   },
   "thebearhouse-subaro-bk": {
     "id": "thebearhouse-subaro-bk",
@@ -8373,7 +8368,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-BK_1.webp?v=1791285110",
-    "checkedAt": "2026-12-18T03:48:57.927Z"
+    "checkedAt": "2026-12-18T10:06:49.976Z"
   },
   "thebearhouse-luton-1": {
     "id": "thebearhouse-luton-1",
@@ -8422,7 +8417,7 @@
     "url": "https://thebearhouse.com/products/homi",
     "store": "The Bear House",
     "title": "Men Pink Solid Relaxed Fit Hoodie",
-    "name": "Pink solid hoodie",
+    "name": "Pink hoodie",
     "type": "hoodie",
     "category": "outerwear",
     "tags": [
@@ -8433,7 +8428,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-HOMI-PK_1.jpg?v=1757343344",
-    "checkedAt": "2026-12-18T03:48:46.565Z",
+    "checkedAt": "2026-12-18T10:06:38.378Z",
     "lastUsed": "2026-12-04T03:49:59.268Z"
   },
   "thebearhouse-sho-bearsky-rd": {
@@ -8454,7 +8449,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3JPG_JPG.webp?v=1794032555",
-    "checkedAt": "2026-12-18T03:48:58.878Z"
+    "checkedAt": "2026-12-18T10:06:50.939Z"
   },
   "thebearhouse-bearcourt-dkbr": {
     "id": "thebearhouse-bearcourt-dkbr",
@@ -8474,12 +8469,12 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/32.webp?v=1793083034",
-    "checkedAt": "2026-12-18T03:48:58.880Z",
+    "checkedAt": "2026-12-18T10:06:50.941Z",
     "lastUsed": "2026-12-13T03:48:16.964Z"
   },
   "thebearhouse-beardrift-ow": {
     "id": "thebearhouse-beardrift-ow",
-    "timesUsed": 4,
+    "timesUsed": 5,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/beardrift-ow",
     "store": "The Bear House",
@@ -8495,8 +8490,8 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_87c3b30c-0e07-44bd-80dd-6c6038f0f720.webp?v=1793040389",
-    "checkedAt": "2026-12-18T03:48:58.881Z",
-    "lastUsed": "2026-12-14T20:05:54.027Z"
+    "checkedAt": "2026-12-18T10:06:50.943Z",
+    "lastUsed": "2026-12-18T10:07:44.214Z"
   },
   "thebearhouse-bearterrain-ol": {
     "id": "thebearhouse-bearterrain-ol",
@@ -8516,7 +8511,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/7_3_008b019e-e1bc-486e-a298-9c7978885d6b.webp?v=1793082906",
-    "checkedAt": "2026-12-18T03:48:58.883Z",
+    "checkedAt": "2026-12-18T10:06:50.944Z",
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
   "thebearhouse-bearsky-ltbl": {
@@ -8537,11 +8532,11 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_536d4325-be16-4cf0-bef4-f51ca668671d.webp?v=1793082963",
-    "checkedAt": "2026-12-18T03:48:58.884Z"
+    "checkedAt": "2026-12-18T10:06:50.946Z"
   },
   "thebearhouse-beardrift-dkbr": {
     "id": "thebearhouse-beardrift-dkbr",
-    "timesUsed": 3,
+    "timesUsed": 4,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/beardrift-dkbr",
     "store": "The Bear House",
@@ -8557,8 +8552,8 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_ba0f324a-6721-4e22-9844-1abeedc9ba57.webp?v=1793040765",
-    "checkedAt": "2026-12-18T03:48:58.886Z",
-    "lastUsed": "2026-12-14T20:05:54.027Z"
+    "checkedAt": "2026-12-18T10:06:50.948Z",
+    "lastUsed": "2026-12-18T10:07:44.214Z"
   },
   "thebearhouse-sho-bearcourt-bl": {
     "id": "thebearhouse-sho-bearcourt-bl",
@@ -8578,7 +8573,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_a4866429-c375-4661-a5bc-65e68de4d91d.webp?v=1793014873",
-    "checkedAt": "2026-12-18T03:48:58.887Z"
+    "checkedAt": "2026-12-18T10:06:50.949Z"
   },
   "thebearhouse-bearterrain-br": {
     "id": "thebearhouse-bearterrain-br",
@@ -8598,7 +8593,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_b3c3c0e5-f879-4d27-b84e-408cd2e252f5.webp?v=1793082877",
-    "checkedAt": "2026-12-18T03:48:58.889Z",
+    "checkedAt": "2026-12-18T10:06:50.950Z",
     "lastUsed": "2026-12-10T06:40:16.734Z"
   },
   "thebearhouse-huzza-br": {
@@ -8608,7 +8603,7 @@
     "url": "https://thebearhouse.com/products/huzza-br",
     "store": "The Bear House",
     "title": "Brown Solid Relaxed Fit Hoodie with Bold BEAR Embroidery",
-    "name": "Brown solid hoodie",
+    "name": "Brown hoodie",
     "type": "hoodie",
     "category": "outerwear",
     "tags": [
@@ -8616,11 +8611,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 1,
-    "inStock": false,
+    "sizesInStock": 5,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-HUZZA-BR_1.webp?v=1791523076",
-    "checkedAt": "2026-12-11T03:48:13.554Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:38.391Z"
   },
   "thebearhouse-besto-bk": {
     "id": "thebearhouse-besto-bk",
@@ -8640,7 +8634,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BESTO-BK_1.jpg?v=1796126063",
-    "checkedAt": "2026-12-18T03:48:57.898Z",
+    "checkedAt": "2026-12-18T10:06:49.949Z",
     "lastUsed": "2026-12-15T03:50:11.890Z"
   },
   "thebearhouse-delt": {
@@ -8723,7 +8717,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-OFFTE-MR_1.webp?v=1796282797",
-    "checkedAt": "2026-12-18T03:48:50.569Z"
+    "checkedAt": "2026-12-18T10:06:42.458Z"
   },
   "thebearhouse-boms-gr": {
     "id": "thebearhouse-boms-gr",
@@ -8743,7 +8737,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-BOMS-GR_1.webp?v=1796278395",
-    "checkedAt": "2026-12-18T03:48:50.592Z"
+    "checkedAt": "2026-12-18T10:06:42.480Z"
   },
   "thebearhouse-beartrack-dkgy": {
     "id": "thebearhouse-beartrack-dkgy",
@@ -8763,7 +8757,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SKU-B_1_side_profile.webp?v=1796293618",
-    "checkedAt": "2026-12-18T03:48:58.892Z"
+    "checkedAt": "2026-12-18T10:06:50.953Z"
   },
   "thebearhouse-beartrack-bg": {
     "id": "thebearhouse-beartrack-bg",
@@ -8783,7 +8777,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SKU-A_1_side_profile.webp?v=1796293220",
-    "checkedAt": "2026-12-18T03:48:58.890Z",
+    "checkedAt": "2026-12-18T10:06:50.952Z",
     "lastUsed": "2026-12-04T03:49:59.268Z"
   },
   "thebearhouse-gloy": {
@@ -8802,7 +8796,7 @@
     "price": 1599,
     "mrp": 1999,
     "sizesInStock": 3,
-    "inStock": true,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-GLOY-OL_1.jpg?v=1758544035",
     "checkedAt": "2026-12-18T03:48:54.684Z"
   },
@@ -8824,7 +8818,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-ARLAN-GY_1.jpg?v=1774087230",
-    "checkedAt": "2026-12-18T03:48:53.549Z",
+    "checkedAt": "2026-12-18T10:06:45.486Z",
     "offReason": "sold out"
   },
   "thebearhouse-zeal-1": {
@@ -8863,10 +8857,10 @@
     ],
     "price": 2441,
     "mrp": 3299,
-    "sizesInStock": 0,
+    "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-ARDI-BK_1.jpg?v=1757336550",
-    "checkedAt": "2026-12-17T10:37:56.366Z",
+    "checkedAt": "2026-12-18T10:06:47.603Z",
     "offReason": "sold out"
   },
   "thebearhouse-malise": {
@@ -8876,7 +8870,7 @@
     "url": "https://thebearhouse.com/products/malise",
     "store": "The Bear House",
     "title": "Cream Solid Straight Fit Cargo Trousers with Flap Pockets",
-    "name": "Cream solid cargo trousers",
+    "name": "Cream cargo trousers",
     "type": "cargo",
     "category": "bottom",
     "tags": [
@@ -8887,7 +8881,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-MALISE-CR_1.jpg?v=1763026986",
-    "checkedAt": "2026-12-18T03:48:55.691Z"
+    "checkedAt": "2026-12-18T10:06:47.600Z"
   },
   "thebearhouse-capet": {
     "id": "thebearhouse-capet",
@@ -8970,7 +8964,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-GWENI-BR_1.jpg?v=1765277067",
-    "checkedAt": "2026-12-18T03:48:57.934Z"
+    "checkedAt": "2026-12-18T10:06:49.984Z"
   },
   "thebearhouse-robig": {
     "id": "thebearhouse-robig",
@@ -8979,7 +8973,7 @@
     "url": "https://thebearhouse.com/products/robig",
     "store": "The Bear House",
     "title": "Light Green Cotton Linen Slim Fit Solid Casual Shirt",
-    "name": "Light green linen solid shirt",
+    "name": "Light green cotton linen shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -8990,7 +8984,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ROBIG-GR_1.jpg?v=1757337630",
-    "checkedAt": "2026-12-18T03:48:51.576Z"
+    "checkedAt": "2026-12-18T10:06:43.471Z"
   },
   "thebearhouse-astron-mr": {
     "id": "thebearhouse-astron-mr",
@@ -8999,7 +8993,7 @@
     "url": "https://thebearhouse.com/products/astron-mr",
     "store": "The Bear House",
     "title": "Light Maroon Solid Oxford Regular Fit Casual Shirt",
-    "name": "Light maroon solid oxford shirt",
+    "name": "Light maroon oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -9010,7 +9004,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-MR_1.webp?v=1786518226",
-    "checkedAt": "2026-12-18T03:48:52.529Z"
+    "checkedAt": "2026-12-18T10:06:44.448Z"
   },
   "thebearhouse-astrale-ny": {
     "id": "thebearhouse-astrale-ny",
@@ -9030,7 +9024,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-NY1.webp?v=1785222389",
-    "checkedAt": "2026-12-18T03:48:52.531Z"
+    "checkedAt": "2026-12-18T10:06:44.450Z"
   },
   "thebearhouse-astron-dkgr": {
     "id": "thebearhouse-astron-dkgr",
@@ -9039,7 +9033,7 @@
     "url": "https://thebearhouse.com/products/astron-dkgr",
     "store": "The Bear House",
     "title": "Dark Green Solid Oxford Regular Fit Casual Shirt",
-    "name": "Dark green solid oxford shirt",
+    "name": "Dark green oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -9050,7 +9044,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBHASTRON-DKGR_1.webp?v=1788868807",
-    "checkedAt": "2026-12-18T03:48:52.535Z"
+    "checkedAt": "2026-12-18T10:06:44.457Z"
   },
   "thebearhouse-onl-hinter-rd": {
     "id": "thebearhouse-onl-hinter-rd",
@@ -9070,7 +9064,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-HINTER-RD_1.webp?v=1796635865",
-    "checkedAt": "2026-12-18T03:48:50.587Z"
+    "checkedAt": "2026-12-18T10:06:42.476Z"
   },
   "thebearhouse-form-ny": {
     "id": "thebearhouse-form-ny",
@@ -9090,7 +9084,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-FORM-NY_1.webp?v=1796638839",
-    "checkedAt": "2026-12-18T03:48:50.589Z"
+    "checkedAt": "2026-12-18T10:06:42.477Z"
   },
   "thebearhouse-formy-ny": {
     "id": "thebearhouse-formy-ny",
@@ -9110,7 +9104,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-FORMY-NY_1.webp?v=1796639326",
-    "checkedAt": "2026-12-18T03:48:50.578Z",
+    "checkedAt": "2026-12-18T10:06:42.466Z",
     "lastUsed": "2026-12-14T03:48:45.321Z"
   },
   "thebearhouse-limori-br": {
@@ -9128,20 +9122,19 @@
     ],
     "price": 1609,
     "mrp": 2299,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-LIMORI-BR_1.jpg?v=1771312959",
-    "checkedAt": "2026-12-18T03:48:53.552Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:45.487Z"
   },
   "thebearhouse-methe-mb": {
     "id": "thebearhouse-methe-mb",
-    "timesUsed": 0,
+    "timesUsed": 1,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/methe-mb",
     "store": "The Bear House",
     "title": "Mid Blue Mid-Rise Relax Fit Jeans",
-    "name": "Relax fit jeans",
+    "name": "Mid blue mid-rise jeans",
     "type": "jeans",
     "category": "bottom",
     "tags": [
@@ -9149,10 +9142,11 @@
     ],
     "price": 1494,
     "mrp": 2299,
-    "sizesInStock": 3,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-METHE-MB_1.webp?v=1787726703",
-    "checkedAt": "2026-12-18T03:48:56.642Z"
+    "checkedAt": "2026-12-18T10:06:48.544Z",
+    "lastUsed": "2026-12-18T10:07:44.214Z"
   },
   "thebearhouse-jude-tl": {
     "id": "thebearhouse-jude-tl",
@@ -9169,19 +9163,19 @@
     ],
     "price": 1874,
     "mrp": 2499,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-TL_1.jpg?v=1767778409",
-    "checkedAt": "2026-12-18T03:48:45.549Z"
+    "checkedAt": "2026-12-18T10:06:37.249Z"
   },
   "thebearhouse-cozy": {
     "id": "thebearhouse-cozy",
-    "timesUsed": 0,
+    "timesUsed": 1,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/cozy",
     "store": "The Bear House",
     "title": "Men Grey Solid Relaxed Fit Hoodie",
-    "name": "Grey solid hoodie",
+    "name": "Grey hoodie",
     "type": "hoodie",
     "category": "outerwear",
     "tags": [
@@ -9189,11 +9183,11 @@
     ],
     "price": 1199,
     "mrp": 2999,
-    "sizesInStock": 0,
-    "inStock": false,
+    "sizesInStock": 4,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-COZY-GY_1.jpg?v=1757341804",
-    "checkedAt": "2026-12-17T10:37:46.309Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:38.386Z",
+    "lastUsed": "2026-12-18T10:07:44.214Z"
   },
   "thebearhouse-jrom-rd": {
     "id": "thebearhouse-jrom-rd",
@@ -9213,7 +9207,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-JROM-RD_1.webp?v=1796713426",
-    "checkedAt": "2026-12-18T03:48:50.586Z"
+    "checkedAt": "2026-12-18T10:06:42.474Z"
   },
   "thebearhouse-onl-kairo-gr": {
     "id": "thebearhouse-onl-kairo-gr",
@@ -9233,7 +9227,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-KAIRO-GR_1.webp?v=1796731717",
-    "checkedAt": "2026-12-18T03:48:50.573Z"
+    "checkedAt": "2026-12-18T10:06:42.461Z"
   },
   "thebearhouse-astrale-ltbl": {
     "id": "thebearhouse-astrale-ltbl",
@@ -9250,10 +9244,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-LTBL_1.webp?v=1782286928",
-    "checkedAt": "2026-12-18T03:48:52.537Z"
+    "checkedAt": "2026-12-18T10:06:44.459Z"
   },
   "thebearhouse-astrat-bk": {
     "id": "thebearhouse-astrat-bk",
@@ -9270,10 +9264,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-BK_1.webp?v=1782294433",
-    "checkedAt": "2026-12-18T03:48:52.543Z"
+    "checkedAt": "2026-12-18T10:06:44.466Z"
   },
   "thebearhouse-astrale-pk": {
     "id": "thebearhouse-astrale-pk",
@@ -9290,11 +9284,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 4,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-PK_1.webp?v=1782287973",
-    "checkedAt": "2026-12-18T03:48:52.544Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:44.469Z"
   },
   "thebearhouse-astrat-pl": {
     "id": "thebearhouse-astrat-pl",
@@ -9311,10 +9304,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 3,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-PL_1.webp?v=1782295334",
-    "checkedAt": "2026-12-18T03:48:52.547Z"
+    "checkedAt": "2026-12-18T10:06:44.475Z"
   },
   "thebearhouse-birao-mr": {
     "id": "thebearhouse-birao-mr",
@@ -9331,10 +9324,10 @@
     ],
     "price": 1199,
     "mrp": 1499,
-    "sizesInStock": 1,
+    "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-BIRAO-MR_1.jpg?v=1767857585",
-    "checkedAt": "2026-12-18T03:48:54.652Z",
+    "checkedAt": "2026-12-18T10:06:46.557Z",
     "offReason": "sold out"
   },
   "thebearhouse-velore-db": {
@@ -9364,7 +9357,7 @@
     "url": "https://thebearhouse.com/products/mesat",
     "store": "The Bear House",
     "title": "Men Grey Solid Slim Fit Formal Trouser",
-    "name": "Grey solid formal trouser",
+    "name": "Grey formal trouser",
     "type": "trouser",
     "category": "bottom",
     "tags": [
@@ -9375,7 +9368,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-MESAT-GY_2.jpg?v=1753866648",
-    "checkedAt": "2026-12-18T03:48:57.949Z"
+    "checkedAt": "2026-12-18T10:06:50.002Z"
   },
   "thebearhouse-fir": {
     "id": "thebearhouse-fir",
@@ -9393,7 +9386,7 @@
     "price": 978,
     "mrp": 2795,
     "sizesInStock": 4,
-    "inStock": true,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-FIR-BR_1.jpg?v=1753865851",
     "checkedAt": "2026-12-18T03:48:57.951Z"
   },
@@ -9404,7 +9397,7 @@
     "url": "https://thebearhouse.com/products/moloser",
     "store": "The Bear House",
     "title": "Maroon Solid Relax Fit Pullover Hoodie with Kangaroo Pocket",
-    "name": "Maroon fit pullover hoodie",
+    "name": "Maroon pullover hoodie",
     "type": "hoodie",
     "category": "outerwear",
     "tags": [
@@ -9415,7 +9408,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-MOLOSER-MR_1.jpg?v=1759561410",
-    "checkedAt": "2026-12-18T03:48:46.567Z"
+    "checkedAt": "2026-12-18T10:06:38.384Z"
   },
   "thebearhouse-tbh-olula-bl": {
     "id": "thebearhouse-tbh-olula-bl",
@@ -9435,7 +9428,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-OLULA-BL_1.jpg?v=1767012184",
-    "checkedAt": "2026-12-18T03:48:50.594Z",
+    "checkedAt": "2026-12-18T10:06:42.483Z",
     "lastUsed": "2026-12-10T18:59:50.860Z",
     "offReason": "sold out"
   },
@@ -9457,7 +9450,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ZELLA-BR_1.webp?v=1795418364",
-    "checkedAt": "2026-12-18T03:48:50.568Z"
+    "checkedAt": "2026-12-18T10:06:42.457Z"
   },
   "thebearhouse-frytem-br": {
     "id": "thebearhouse-frytem-br",
@@ -9477,7 +9470,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-FRYTEM-BR_1.webp?v=1796793566",
-    "checkedAt": "2026-12-18T03:48:50.575Z"
+    "checkedAt": "2026-12-18T10:06:42.464Z"
   },
   "thebearhouse-velin-rd": {
     "id": "thebearhouse-velin-rd",
@@ -9497,7 +9490,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-VELIN-RD_1.jpg?v=1784793082",
-    "checkedAt": "2026-12-18T03:48:52.532Z",
+    "checkedAt": "2026-12-18T10:06:44.454Z",
     "offReason": "sold out"
   },
   "thebearhouse-harlow-ol": {
@@ -9507,7 +9500,7 @@
     "url": "https://thebearhouse.com/products/harlow-ol",
     "store": "The Bear House",
     "title": "Olive Solid Relax Fit Utility Cargo with Panel Stitch Detailing",
-    "name": "Olive fit utility cargo",
+    "name": "Olive utility cargo",
     "type": "cargo",
     "category": "bottom",
     "tags": [
@@ -9515,10 +9508,10 @@
     ],
     "price": 1689,
     "mrp": 2599,
-    "sizesInStock": 3,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-HARLOW-OL_1.webp?v=1781763632",
-    "checkedAt": "2026-12-18T03:48:55.686Z"
+    "checkedAt": "2026-12-18T10:06:47.595Z"
   },
   "thebearhouse-everlys-ol": {
     "id": "thebearhouse-everlys-ol",
@@ -9527,7 +9520,7 @@
     "url": "https://thebearhouse.com/products/everlys-ol",
     "store": "The Bear House",
     "title": "Olive Solid Loose Fit Utility Cargo with Panel Stitch Detailing",
-    "name": "Olive fit utility cargo",
+    "name": "Olive loose fit utility cargo",
     "type": "cargo",
     "category": "bottom",
     "tags": [
@@ -9538,7 +9531,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-EVERLYS-OL_1.webp?v=1781682098",
-    "checkedAt": "2026-12-18T03:48:55.688Z",
+    "checkedAt": "2026-12-18T10:06:47.596Z",
     "lastUsed": "2026-12-17T10:38:25.409Z"
   },
   "thebearhouse-hint": {
@@ -9579,7 +9572,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CROC-MR_1.webp?v=1796816591",
-    "checkedAt": "2026-12-18T03:48:50.572Z"
+    "checkedAt": "2026-12-18T10:06:42.460Z"
   },
   "thebearhouse-nthos": {
     "id": "thebearhouse-nthos",
@@ -9596,11 +9589,10 @@
     ],
     "price": 1424,
     "mrp": 1899,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-NTHOS-GR_1.jpg?v=1763448792",
-    "checkedAt": "2026-12-18T03:48:50.595Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:42.483Z"
   },
   "thebearhouse-tavren-rd": {
     "id": "thebearhouse-tavren-rd",
@@ -9620,7 +9612,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-TAVREN-RD_1.jpg?v=1796794903",
-    "checkedAt": "2026-12-18T03:48:50.590Z"
+    "checkedAt": "2026-12-18T10:06:42.479Z"
   },
   "thebearhouse-frytem-ny": {
     "id": "thebearhouse-frytem-ny",
@@ -9640,7 +9632,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-FRYTEM-NY_1.webp?v=1796965544",
-    "checkedAt": "2026-12-18T03:48:50.576Z"
+    "checkedAt": "2026-12-18T10:06:42.465Z"
   },
   "thebearhouse-bulak-ol": {
     "id": "thebearhouse-bulak-ol",
@@ -9660,7 +9652,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BULAK-OL_1.webp?v=1796969797",
-    "checkedAt": "2026-12-18T03:48:50.582Z"
+    "checkedAt": "2026-12-18T10:06:42.471Z"
   },
   "thebearhouse-ciekol-br": {
     "id": "thebearhouse-ciekol-br",
@@ -9669,7 +9661,7 @@
     "url": "https://thebearhouse.com/products/ciekol-br",
     "store": "The Bear House",
     "title": "Brown Slim Fit Solid Casual Shirt",
-    "name": "Brown solid shirt",
+    "name": "Brown shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -9680,7 +9672,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CIEKOL-BR_1.webp?v=1796969148",
-    "checkedAt": "2026-12-18T03:48:51.570Z"
+    "checkedAt": "2026-12-18T10:06:43.466Z"
   },
   "thebearhouse-jumble": {
     "id": "thebearhouse-jumble",
@@ -9700,7 +9692,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-JUMBLE-GR_2_a429575e-3d33-4361-b161-7b92880cc413.jpg?v=1762334253",
-    "checkedAt": "2026-12-18T03:48:54.654Z"
+    "checkedAt": "2026-12-18T10:06:46.561Z"
   },
   "thebearhouse-recor": {
     "id": "thebearhouse-recor",
@@ -9717,10 +9709,10 @@
     ],
     "price": 1599,
     "mrp": 1999,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-RECOR-BG_1.jpg?v=1761565183",
-    "checkedAt": "2026-12-18T03:48:54.669Z"
+    "checkedAt": "2026-12-18T10:06:46.579Z"
   },
   "thebearhouse-ouzo-1": {
     "id": "thebearhouse-ouzo-1",
@@ -9740,7 +9732,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-OUZO-BL_1.jpg?v=1759137322",
-    "checkedAt": "2026-12-18T03:48:54.678Z"
+    "checkedAt": "2026-12-18T10:06:46.591Z"
   },
   "thebearhouse-bislo": {
     "id": "thebearhouse-bislo",
@@ -9757,10 +9749,10 @@
     ],
     "price": 2474,
     "mrp": 3299,
-    "sizesInStock": 4,
+    "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-BISLO-BL-M_1.jpg?v=1757336532",
-    "checkedAt": "2026-12-18T03:48:55.683Z"
+    "checkedAt": "2026-12-18T10:06:47.592Z"
   },
   "thebearhouse-ciekol-bk": {
     "id": "thebearhouse-ciekol-bk",
@@ -9769,7 +9761,7 @@
     "url": "https://thebearhouse.com/products/ciekol-bk",
     "store": "The Bear House",
     "title": "Black Slim Fit Solid Casual Shirt",
-    "name": "Black solid shirt",
+    "name": "Black shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -9780,7 +9772,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CIEKOL-BK_1.jpg?v=1797225651",
-    "checkedAt": "2026-12-18T03:48:51.574Z"
+    "checkedAt": "2026-12-18T10:06:43.470Z"
   },
   "thebearhouse-armose-ow": {
     "id": "thebearhouse-armose-ow",
@@ -9789,7 +9781,7 @@
     "url": "https://thebearhouse.com/products/armose-ow",
     "store": "The Bear House",
     "title": "Off White Slim Fit Solid Casual Woven Shirt",
-    "name": "Off white solid woven shirt",
+    "name": "Off white woven shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -9800,7 +9792,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-OW_1.webp?v=1797227089",
-    "checkedAt": "2026-12-18T03:48:51.571Z"
+    "checkedAt": "2026-12-18T10:06:43.467Z"
   },
   "thebearhouse-jorum-bk": {
     "id": "thebearhouse-jorum-bk",
@@ -9809,7 +9801,7 @@
     "url": "https://thebearhouse.com/products/jorum-bk",
     "store": "The Bear House",
     "title": "Black Solid Elevated Regular Fit Casual Shirt",
-    "name": "Black solid elevated shirt",
+    "name": "Black elevated shirt",
     "type": "overshirt-linen",
     "category": "top",
     "tags": [
@@ -9820,7 +9812,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-JORUM-BK_1.webp?v=1797228631",
-    "checkedAt": "2026-12-18T03:48:51.573Z"
+    "checkedAt": "2026-12-18T10:06:43.469Z"
   },
   "thebearhouse-bravia-gr-1": {
     "id": "thebearhouse-bravia-gr-1",
@@ -9840,7 +9832,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BRAVIA-GR_2.jpg?v=1783584508",
-    "checkedAt": "2026-12-18T03:48:50.595Z"
+    "checkedAt": "2026-12-18T10:06:42.486Z"
   },
   "thebearhouse-astron-gy": {
     "id": "thebearhouse-astron-gy",
@@ -9849,7 +9841,7 @@
     "url": "https://thebearhouse.com/products/astron-gy",
     "store": "The Bear House",
     "title": "Grey Solid Oxford Regular Fit Casual Shirt",
-    "name": "Grey solid oxford shirt",
+    "name": "Grey oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -9860,7 +9852,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-GY_1.webp?v=1786944913",
-    "checkedAt": "2026-12-18T03:48:52.557Z"
+    "checkedAt": "2026-12-18T10:06:44.492Z"
   },
   "thebearhouse-baman-gy": {
     "id": "thebearhouse-baman-gy",
@@ -9877,10 +9869,10 @@
     ],
     "price": 1424,
     "mrp": 1899,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-BAMAN-GY_1.webp?v=1779974949",
-    "checkedAt": "2026-12-18T03:48:53.547Z",
+    "checkedAt": "2026-12-18T10:06:45.484Z",
     "lastUsed": "2026-12-17T03:50:01.626Z"
   },
   "thebearhouse-mero-1": {
@@ -9898,10 +9890,10 @@
     ],
     "price": 1599,
     "mrp": 1999,
-    "sizesInStock": 3,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MERO-PK_1.jpg?v=1762247568",
-    "checkedAt": "2026-12-18T03:48:54.657Z"
+    "checkedAt": "2026-12-18T10:06:46.568Z"
   },
   "thebearhouse-asto": {
     "id": "thebearhouse-asto",
@@ -9918,10 +9910,10 @@
     ],
     "price": 1599,
     "mrp": 1999,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-ASTO-BL_1.jpg?v=1761558040",
-    "checkedAt": "2026-12-18T03:48:54.671Z"
+    "checkedAt": "2026-12-18T10:06:46.580Z"
   },
   "thebearhouse-car-accer": {
     "id": "thebearhouse-car-accer",
@@ -9941,7 +9933,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-ACCER-MR_1.jpg?v=1757335116",
-    "checkedAt": "2026-12-18T03:48:55.689Z"
+    "checkedAt": "2026-12-18T10:06:47.599Z"
   },
   "thebearhouse-oracle-bk": {
     "id": "thebearhouse-oracle-bk",
@@ -9958,10 +9950,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 3,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/6_1e7f1187-01a4-47ec-98e3-f49901c61b90.webp?v=1792653480",
-    "checkedAt": "2026-12-18T03:48:47.523Z"
+    "checkedAt": "2026-12-18T10:06:39.359Z"
   },
   "thebearhouse-priz": {
     "id": "thebearhouse-priz",
@@ -9981,7 +9973,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/1_ab5dd3b0-530c-41c0-a790-7bd88640edde.jpg?v=1753865414",
-    "checkedAt": "2026-12-18T03:48:49.545Z"
+    "checkedAt": "2026-12-18T10:06:41.395Z"
   },
   "thebearhouse-rhian-gr": {
     "id": "thebearhouse-rhian-gr",
@@ -10001,7 +9993,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-RHIAN-GR_1.jpg?v=1772620788",
-    "checkedAt": "2026-12-18T03:48:50.579Z"
+    "checkedAt": "2026-12-18T10:06:42.468Z"
   },
   "thebearhouse-velin-ny": {
     "id": "thebearhouse-velin-ny",
@@ -10010,7 +10002,7 @@
     "url": "https://thebearhouse.com/products/velin-ny",
     "store": "The Bear House",
     "title": "Navy Solid Oxford Regular Fit Casual Shirt",
-    "name": "Navy solid oxford shirt",
+    "name": "Navy oxford shirt",
     "type": "oxford",
     "category": "top",
     "tags": [
@@ -10018,11 +10010,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-VELIN-NY_1.webp?v=1785232685",
-    "checkedAt": "2026-12-18T03:48:52.529Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:44.446Z"
   },
   "thebearhouse-astrale-gr": {
     "id": "thebearhouse-astrale-gr",
@@ -10039,10 +10030,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-GR_1.webp?v=1783084802",
-    "checkedAt": "2026-12-18T03:48:52.546Z"
+    "checkedAt": "2026-12-18T10:06:44.473Z"
   },
   "thebearhouse-astrat-pk": {
     "id": "thebearhouse-astrat-pk",
@@ -10059,10 +10050,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-PK_1.webp?v=1782295184",
-    "checkedAt": "2026-12-18T03:48:52.550Z"
+    "checkedAt": "2026-12-18T10:06:44.479Z"
   },
   "thebearhouse-astrale-mr": {
     "id": "thebearhouse-astrale-mr",
@@ -10082,7 +10073,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-MR_1.webp?v=1783403520",
-    "checkedAt": "2026-12-18T03:48:52.552Z"
+    "checkedAt": "2026-12-18T10:06:44.485Z"
   },
   "thebearhouse-astrat-dkgr": {
     "id": "thebearhouse-astrat-dkgr",
@@ -10102,7 +10093,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-DKGR_1.webp?v=1782294719",
-    "checkedAt": "2026-12-18T03:48:52.555Z"
+    "checkedAt": "2026-12-18T10:06:44.490Z"
   },
   "thebearhouse-astrale-bg": {
     "id": "thebearhouse-astrale-bg",
@@ -10119,10 +10110,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 3,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-BG_1.webp?v=1783084941",
-    "checkedAt": "2026-12-18T03:48:52.558Z"
+    "checkedAt": "2026-12-18T10:06:44.493Z"
   },
   "thebearhouse-marlam-bk": {
     "id": "thebearhouse-marlam-bk",
@@ -10142,7 +10133,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-MARLAM-BK_1.jpg?v=1774078505",
-    "checkedAt": "2026-12-18T03:48:53.549Z",
+    "checkedAt": "2026-12-18T10:06:45.486Z",
     "offReason": "sold out"
   },
   "thebearhouse-wolvo-wh": {
@@ -10163,7 +10154,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-WOLVO-WH_1.jpg?v=1771313166",
-    "checkedAt": "2026-12-18T03:48:53.549Z"
+    "checkedAt": "2026-12-18T10:06:45.486Z"
   },
   "thebearhouse-astrat-or": {
     "id": "thebearhouse-astrat-or",
@@ -10180,10 +10171,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-OR_1.webp?v=1783084674",
-    "checkedAt": "2026-12-18T03:48:52.538Z"
+    "checkedAt": "2026-12-18T10:06:44.461Z"
   },
   "thebearhouse-linke": {
     "id": "thebearhouse-linke",
@@ -10203,7 +10194,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-LINKE-BG_1.jpg?v=1753865730",
-    "checkedAt": "2026-12-18T03:48:49.547Z"
+    "checkedAt": "2026-12-18T10:06:41.396Z"
   },
   "thebearhouse-bigbo-bl": {
     "id": "thebearhouse-bigbo-bl",
@@ -10220,10 +10211,10 @@
     ],
     "price": 1519,
     "mrp": 1899,
-    "sizesInStock": 1,
+    "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-BIGBO-BL_1.jpg?v=1774085398",
-    "checkedAt": "2026-12-18T03:48:53.549Z",
+    "checkedAt": "2026-12-18T10:06:45.486Z",
     "offReason": "sold out"
   },
   "thebearhouse-kharis": {
@@ -10233,7 +10224,7 @@
     "url": "https://thebearhouse.com/products/kharis",
     "store": "The Bear House",
     "title": "Brown Solid Straight Fit Cargo Trousers with Flap Pockets",
-    "name": "Brown solid cargo trousers",
+    "name": "Brown cargo trousers",
     "type": "cargo",
     "category": "bottom",
     "tags": [
@@ -10241,11 +10232,10 @@
     ],
     "price": 2239,
     "mrp": 2799,
-    "sizesInStock": 1,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-KHARIS-BR_1.jpg?v=1763026592",
-    "checkedAt": "2026-12-18T03:48:55.692Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-18T10:06:47.601Z"
   },
   "thebearhouse-jolt-1": {
     "id": "thebearhouse-jolt-1",
@@ -10265,6 +10255,326 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-JOLT-BL_1.jpg?v=1761650733",
-    "checkedAt": "2026-12-18T03:48:54.663Z"
+    "checkedAt": "2026-12-18T10:06:46.573Z"
+  },
+  "thebearhouse-tranq": {
+    "id": "thebearhouse-tranq",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/tranq",
+    "store": "The Bear House",
+    "title": "Men Navy Blue Solid Relaxed Fit Hoodie",
+    "name": "Navy blue hoodie",
+    "type": "hoodie",
+    "category": "outerwear",
+    "tags": [
+      "hoodie"
+    ],
+    "price": 1259,
+    "mrp": 2999,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-TRANQ-NG_1.jpg?v=1757343098",
+    "checkedAt": "2026-12-18T10:06:38.388Z"
+  },
+  "thebearhouse-berro-rt": {
+    "id": "thebearhouse-berro-rt",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/berro-rt",
+    "store": "The Bear House",
+    "title": "Rust Relaxed Fit Hoodie with Tonal Bear Back Embroidery",
+    "name": "Rust hoodie",
+    "type": "hoodie",
+    "category": "outerwear",
+    "tags": [
+      "hoodie"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 4,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-BERRO-RT_1.jpg?v=1770990709",
+    "checkedAt": "2026-12-18T10:06:38.389Z"
+  },
+  "thebearhouse-kivo-wh": {
+    "id": "thebearhouse-kivo-wh",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/kivo-wh",
+    "store": "The Bear House",
+    "title": "White Relaxed Fit Crew Neck Sweatshirt with BEAR Letter Applique",
+    "name": "White crew neck sweatshirt",
+    "type": "sweatshirt",
+    "category": "outerwear",
+    "tags": [
+      "sweatshirt"
+    ],
+    "price": 1899,
+    "mrp": null,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-KIVO-WH_1.jpg?v=1770992208",
+    "checkedAt": "2026-12-18T10:06:39.361Z"
+  },
+  "thebearhouse-capue-gr": {
+    "id": "thebearhouse-capue-gr",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/capue-gr",
+    "store": "The Bear House",
+    "title": "Green & Grey Woven Block Checked Flannel Relaxed Fit Casual Shirt",
+    "name": "Green & grey checked flannel shirt",
+    "type": "flannel",
+    "category": "top",
+    "tags": [
+      "flannel"
+    ],
+    "price": 1609,
+    "mrp": 2299,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CAPUE-GR_1.webp?v=1780318574",
+    "checkedAt": "2026-12-18T10:06:42.484Z"
+  },
+  "thebearhouse-somit-gy": {
+    "id": "thebearhouse-somit-gy",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/somit-gy",
+    "store": "The Bear House",
+    "title": "Grey Checked Slim Fit Flannel Casual Shirt",
+    "name": "Grey checked flannel shirt",
+    "type": "flannel",
+    "category": "top",
+    "tags": [
+      "flannel"
+    ],
+    "price": 1609,
+    "mrp": 2299,
+    "sizesInStock": 4,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SOMIT-GY1.webp?v=1785738558",
+    "checkedAt": "2026-12-18T10:06:42.487Z"
+  },
+  "thebearhouse-astrale-gy": {
+    "id": "thebearhouse-astrale-gy",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrale-gy",
+    "store": "The Bear House",
+    "title": "Grey Oxford Vertical Pinstripe Regular Fit Casual Shirt",
+    "name": "Grey oxford vertical pinstripe shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 4,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-GY_1.webp?v=1780654837",
+    "checkedAt": "2026-12-18T10:06:44.464Z"
+  },
+  "thebearhouse-astrat-ny": {
+    "id": "thebearhouse-astrat-ny",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrat-ny",
+    "store": "The Bear House",
+    "title": "Navy Oxford Micro Check Regular Fit Casual Shirt",
+    "name": "Navy oxford micro check shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 4,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-NY_1.webp?v=1783084718",
+    "checkedAt": "2026-12-18T10:06:44.468Z"
+  },
+  "thebearhouse-astrat-yl": {
+    "id": "thebearhouse-astrat-yl",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrat-yl",
+    "store": "The Bear House",
+    "title": "Yellow Oxford Micro Check Regular Fit Casual Shirt",
+    "name": "Yellow oxford micro check shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-YL_1.webp?v=1783082678",
+    "checkedAt": "2026-12-18T10:06:44.476Z"
+  },
+  "thebearhouse-astrat-gr": {
+    "id": "thebearhouse-astrat-gr",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrat-gr",
+    "store": "The Bear House",
+    "title": "Green Oxford Micro Check Regular Fit Casual Shirt",
+    "name": "Green oxford micro check shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 5,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-GR_1.webp?v=1782294856",
+    "checkedAt": "2026-12-18T10:06:44.481Z"
+  },
+  "thebearhouse-astrale-pl": {
+    "id": "thebearhouse-astrale-pl",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrale-pl",
+    "store": "The Bear House",
+    "title": "Purple Oxford Vertical Pinstripes Regular Fit Casual Shirt",
+    "name": "Purple oxford vertical pinstripes shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 4,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-PL_1.webp?v=1785749276",
+    "checkedAt": "2026-12-18T10:06:44.482Z"
+  },
+  "thebearhouse-astrale-yl": {
+    "id": "thebearhouse-astrale-yl",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrale-yl",
+    "store": "The Bear House",
+    "title": "Yellow Oxford Vertical Pinstripes Regular Fit Casual Shirt",
+    "name": "Yellow oxford vertical pinstripes shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-YL_1.webp?v=1785223873",
+    "checkedAt": "2026-12-18T10:06:44.483Z"
+  },
+  "thebearhouse-astrat-gy": {
+    "id": "thebearhouse-astrat-gy",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrat-gy",
+    "store": "The Bear House",
+    "title": "Grey Oxford Micro Check Regular Fit Casual Shirt",
+    "name": "Grey oxford micro check shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 4,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-GY_1.webp?v=1785224091",
+    "checkedAt": "2026-12-18T10:06:44.488Z"
+  },
+  "thebearhouse-astrale-dkgr": {
+    "id": "thebearhouse-astrale-dkgr",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/astrale-dkgr",
+    "store": "The Bear House",
+    "title": "Dark Green Oxford Vertical Pinstripes Regular Fit Casual Shirt",
+    "name": "Dark green vertical pinstripes shirt",
+    "type": "oxford",
+    "category": "top",
+    "tags": [
+      "oxford"
+    ],
+    "price": 2299,
+    "mrp": null,
+    "sizesInStock": 4,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-DKGR_1.webp?v=1785223688",
+    "checkedAt": "2026-12-18T10:06:44.495Z"
+  },
+  "thebearhouse-bria": {
+    "id": "thebearhouse-bria",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/bria",
+    "store": "The Bear House",
+    "title": "Green Textured Knit Polo Regular Fit with V-Notch Placket & Semi-Transparent Effect",
+    "name": "Green textured knit polo",
+    "type": "polo",
+    "category": "top",
+    "tags": [
+      "polo"
+    ],
+    "price": 1424,
+    "mrp": 1899,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-BRIA-GR_1.jpg?v=1761133825",
+    "checkedAt": "2026-12-18T10:06:45.489Z"
+  },
+  "thebearhouse-jungle-1": {
+    "id": "thebearhouse-jungle-1",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/jungle-1",
+    "store": "The Bear House",
+    "title": "Cream Oversized T-Shirt with “BEAR” Front Text and Artistic Animal Collage Back Print",
+    "name": "Cream oversized t-shirt",
+    "type": "oversized-tee",
+    "category": "top",
+    "tags": [
+      "oversized-tee"
+    ],
+    "price": 1599,
+    "mrp": 1999,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-JUNGLE-CR_1.jpg?v=1764072035",
+    "checkedAt": "2026-12-18T10:06:46.557Z"
+  },
+  "thebearhouse-drego": {
+    "id": "thebearhouse-drego",
+    "timesUsed": 0,
+    "source": "shopify",
+    "url": "https://thebearhouse.com/products/drego",
+    "store": "The Bear House",
+    "title": "Teal Green Oversized T-Shirt with “Dare to Dream Big” Typography and Floral Graphic Back Print",
+    "name": "Teal green oversized t-shirt",
+    "type": "oversized-tee",
+    "category": "top",
+    "tags": [
+      "oversized-tee"
+    ],
+    "price": 1599,
+    "mrp": 1999,
+    "sizesInStock": 3,
+    "inStock": true,
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-DREGO-GR_1.jpg?v=1762259542",
+    "checkedAt": "2026-12-18T10:06:46.560Z"
   }
 }
