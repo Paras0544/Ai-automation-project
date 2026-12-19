@@ -59,3 +59,4 @@ Polos under ₹1,999 | polo | 1999 | finds  ->  polos-under-1-999
 Cargos every man should have | cargo | 1999 | drop  ->  cargos-every-man-should-have
 Which fit wins: streetwear | streetwear | 5499 | versus  ->  which-fit-wins-streetwear
 Guess the price: flannel shirts | flannel | 1999 | guess  ->  guess-the-price-flannel-shirts-3
+Sweaters every man should have | sweater | 2999 | drop  ->  sweaters-every-man-should-have-2

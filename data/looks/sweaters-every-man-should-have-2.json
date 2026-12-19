@@ -1,0 +1,148 @@
+{
+  "id": "sweaters-every-man-should-have-2",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweaters every man should have",
+  "type": "sweater",
+  "budget": 2999,
+  "hook": "Sweaters every man should have this season",
+  "subhook": "essential knits for your wardrobe",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "winter sweater essentials to elevate your everyday looks",
+  "hashtags": [
+    "winterwear",
+    "sweaters",
+    "streetstyle"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-19T09:41:28.078Z",
+  "createdAt": "2026-12-19T09:41:28.078Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-benito-br",
+      "name": "Brown Ribbed Crew Neck Sweater",
+      "why": "layer with dark pleated trousers",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-benito-br.jpg",
+      "url": "https://thebearhouse.com/products/benito-br",
+      "productTitle": "Brown Elevated Regular Fit Self-Design Ribbed Crew-Neck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-benito-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-rames-tl",
+      "name": "Teal Flat Knit Turtleneck Sweater",
+      "why": "style under a relaxed jacket",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-rames-tl.jpg",
+      "url": "https://thebearhouse.com/products/rames-tl",
+      "productTitle": "Teal Elevated Regular Fit Solid Flat Knit Turtleneck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-rames-tl.png"
+    },
+    {
+      "catalogId": "thebearhouse-adad-ol",
+      "name": "Olive Fuzzy Knit Polo Sweater",
+      "why": "pair with straight blue denim",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-adad-ol.jpg",
+      "url": "https://thebearhouse.com/products/adad-ol",
+      "productTitle": "Olive Relaxed Fit Color-blocked Fuzzy Knit Polo Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 5,
+      "cutout": "cutout/thebearhouse-adad-ol.png"
+    },
+    {
+      "catalogId": "thebearhouse-nanna-gy",
+      "name": "Grey Oversized Knitted Sweater",
+      "why": "wear with washed black jeans",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-nanna-gy.jpg",
+      "url": "https://thebearhouse.com/products/nanna-gy",
+      "productTitle": "Grey Oversized Fit Knitted Sweater with Tonal Houndstooth Design",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-nanna-gy.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.6,
+    3.03,
+    3.13,
+    2.61,
+    3.07,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweaters-every-man-should-have-2-0.wav",
+      "from": 0.1,
+      "seconds": 2.11,
+      "text": "इस season ये चार sweaters हर बंदे को चाहिए."
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-2-1.wav",
+      "from": 2.7,
+      "seconds": 2.68,
+      "text": "Brown ribbed वाला सत्ताइस सौ निन्यानवे में solid लगेगा."
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-2-2.wav",
+      "from": 5.73,
+      "seconds": 2.78,
+      "text": "पच्चीस सौ निन्यानवे में teal turtleneck crisp look देगा."
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-2-3.wav",
+      "from": 8.86,
+      "seconds": 2.26,
+      "text": "College के लिए olive polo सत्ताइस सौ निन्यानवे का है."
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-2-4.wav",
+      "from": 11.47,
+      "seconds": 2.72,
+      "text": "Relaxed look चाहिए? Grey oversized पच्चीस सौ निन्यानवे का है."
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-2-5.wav",
+      "from": 14.54,
+      "seconds": 1.78,
+      "text": "सबके links के लिए comment करो LINK."
+    }
+  ],
+  "music": "music/audio_9f2f77bd17.mp3",
+  "coverSeconds": 16.97,
+  "qc": {
+    "pass": true,
+    "score": 10,
+    "issues": [],
+    "improvements": [],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-19T09:54:52.876Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have-2.cover.jpg",
+  "postCaption": "winter sweater essentials to elevate your everyday looks\n\n1. Brown Ribbed Crew Neck Sweater – ₹2,799 (The Bear House)\n2. Teal Flat Knit Turtleneck Sweater – ₹2,599 (The Bear House)\n3. Olive Fuzzy Knit Polo Sweater – ₹2,799 (The Bear House)\n4. Grey Oversized Knitted Sweater – ₹2,599 (The Bear House)\nPrices checked 19 Dec; they can change.\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#winterwear #sweaters #streetstyle",
+  "publishedAt": "2026-12-19T09:54:55.147Z"
+}
