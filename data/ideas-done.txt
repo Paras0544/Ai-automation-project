@@ -58,3 +58,4 @@ Jeans every man should have | jeans | 1999 | drop  ->  jeans-every-man-should-ha
 Polos under ₹1,999 | polo | 1999 | finds  ->  polos-under-1-999
 Cargos every man should have | cargo | 1999 | drop  ->  cargos-every-man-should-have
 Which fit wins: streetwear | streetwear | 5499 | versus  ->  which-fit-wins-streetwear
+Guess the price: flannel shirts | flannel | 1999 | guess  ->  guess-the-price-flannel-shirts-3

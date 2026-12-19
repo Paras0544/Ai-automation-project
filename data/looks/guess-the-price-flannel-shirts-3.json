@@ -1,0 +1,87 @@
+{
+  "id": "guess-the-price-flannel-shirts-3",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: flannel shirts",
+  "type": "flannel",
+  "budget": 1999,
+  "hook": "She said I have zero fashion sense",
+  "subhook": "guess the price of these flannels",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Testing your price guessing skills on these premium flannel shirts.",
+  "hashtags": [],
+  "hookStyle": "banter",
+  "hashtagStyle": "none",
+  "voiceover": "off",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-19T03:52:33.330Z",
+  "createdAt": "2026-12-19T03:52:33.330Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-rhian-gr",
+      "name": "Green & Cream Striped Flannel",
+      "why": "Layer over a white tee",
+      "store": "The Bear House",
+      "price": 1709,
+      "image": "catalog/thebearhouse-rhian-gr.jpg",
+      "url": "https://thebearhouse.com/products/rhian-gr",
+      "productTitle": "Green & Cream Woven Striped Flannel Regular Fit Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899
+    },
+    {
+      "catalogId": "thebearhouse-parto-gr",
+      "name": "Dark Green Checked Flannel Shirt",
+      "why": "Pair with dark grey trousers",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-parto-gr.jpg",
+      "url": "https://thebearhouse.com/products/parto-gr",
+      "productTitle": "Dark Green Checked Regular Fit Flannel Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899
+    },
+    {
+      "catalogId": "thebearhouse-offte-mr",
+      "name": "Maroon Checked Flannel Shirt",
+      "why": "Style with black denim jeans",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-offte-mr.jpg",
+      "url": "https://thebearhouse.com/products/offte-mr",
+      "productTitle": "Maroon Slim Fit Checked Flannel Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2599
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_ddf5bf9edf.mp3",
+  "coverSeconds": 12.53,
+  "qc": {
+    "pass": false,
+    "score": 4,
+    "issues": [
+      "Hook screen opens on text ('She said I have zero fashion sense') instead of a product, violating the rule: 'never open on a text-only screen'."
+    ],
+    "improvements": [
+      "Use a full-screen product photo with the hook text overlaid for the first frame.",
+      "Ensure the opening frame always leads with the product itself."
+    ],
+    "at": "2026-12-19T03:53:30.279Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts-3.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts-3.cover.jpg",
+  "postCaption": "Testing your price guessing skills on these premium flannel shirts.\n\n1. Green & Cream Striped Flannel – ₹1,709 (The Bear House)\n2. Dark Green Checked Flannel Shirt – ₹1,519 (The Bear House)\n3. Maroon Checked Flannel Shirt – ₹1,819 (The Bear House)\nPrices checked 19 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.",
+  "publishedAt": "2026-12-19T03:53:32.856Z"
+}
