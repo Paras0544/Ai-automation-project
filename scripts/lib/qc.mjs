@@ -3,7 +3,8 @@
 // A failed reel is never posted; the reasons are logged so the reviews can fix the cause.
 import fs from "node:fs";
 import path from "node:path";
-import { generateJson } from "./gemini.mjs";
+import { generateJson, model } from "./gemini.mjs";
+import * as gemini from "./gemini.mjs";
 import { paths } from "./env.mjs";
 
 const S = (type, extra = {}) => ({ type, ...extra });
@@ -43,7 +44,20 @@ ${look.priceDisplay === "dm-only" ? `This reel is in the "prices in DM" experime
 Brand standards:
 ${principles.slice(0, 8000)}`;
   try {
-    return await generateJson(prompt, schema, { temperature: 0.2, images });
+    const first = await generateJson(prompt, schema, { temperature: 0.2, images });
+    // A FAIL from the busy-server backup (lite) model is unreliable: on 19 Dec 2026 flash-lite failed
+    // guess-the-price-flannel-shirts-3 for "opens on a text-only screen" while frame 1 was a full-screen
+    // product photo with the hook on it. Ask the main model once more; if it's still busy, the fail stands.
+    const by = gemini.lastModel;
+    if (first && first.pass === false && by && by !== model()) {
+      try {
+        const again = await generateJson(prompt, schema, { temperature: 0.2, images, mainOnly: true });
+        return { ...again, recheckedFrom: { model: by, score: first.score, issues: first.issues } };
+      } catch {
+        return { ...first, model: by };
+      }
+    }
+    return by && by !== model() ? { ...first, model: by } : first;
   } catch (e) {
     // a QC outage shouldn't stop posting; the pre-post live price check still runs
     return { pass: true, score: null, issues: [`QC unavailable: ${e.message.split("\n")[0]}`], improvements: [], unavailable: true };
