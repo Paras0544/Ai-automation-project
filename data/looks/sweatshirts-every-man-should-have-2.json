@@ -1,0 +1,134 @@
+{
+  "id": "sweatshirts-every-man-should-have-2",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweatshirts every man should have",
+  "type": "sweatshirt",
+  "budget": 2499,
+  "hook": "Sweatshirts every man should have under ₹2,499",
+  "subhook": "upgrade your winter rotation",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential sweatshirts every man needs in his rotation",
+  "hashtags": [
+    "menswear",
+    "sweatshirts",
+    "winterfashion",
+    "streetwear",
+    "budgetfashion"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-20T09:47:09.753Z",
+  "createdAt": "2026-12-20T09:47:09.753Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-pharoh",
+      "name": "Black Relaxed Fit High-Neck Knitted Sweatshirt",
+      "why": "layer under a jacket",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-pharoh.jpg",
+      "url": "https://thebearhouse.com/products/pharoh",
+      "productTitle": "Black Relaxed Fit High-Neck Knitted Sweatshirt with Classic Stripe Design",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "mrp": 1999,
+      "cutout": "cutout/thebearhouse-pharoh.png"
+    },
+    {
+      "catalogId": "thebearhouse-killercroc-gy",
+      "name": "Grey Relaxed Fit Crew Neck Sweatshirt",
+      "why": "pair with straight jeans",
+      "store": "The Bear House",
+      "price": 2299,
+      "image": "catalog/thebearhouse-killercroc-gy.jpg",
+      "url": "https://thebearhouse.com/products/killercroc-gy",
+      "productTitle": "Grey Relaxed Fit Crew Neck Sweatshirt with Vintage Batmobile Print",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-killercroc-gy.png"
+    },
+    {
+      "catalogId": "thebearhouse-philis-dkbr",
+      "name": "Dark brown graphic crew-neck sweatshirt",
+      "why": "wear with relaxed trousers",
+      "store": "The Bear House",
+      "price": 2499,
+      "image": "catalog/thebearhouse-philis-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/philis-dkbr",
+      "productTitle": "Dark Brown Relaxed Fit Graphic Crew-Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-philis-dkbr.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.07,
+    2.6,
+    2.3,
+    2.6,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweatshirts-every-man-should-have-2-0.wav",
+      "from": 0.1,
+      "seconds": 2.72,
+      "text": "ये 3 sweatshirts तुम्हारा winter style elevate कर देंगे."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-2-1.wav",
+      "from": 3.17,
+      "seconds": 2.25,
+      "text": "ये black high-neck date night पर बवाल लगेगा."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-2-2.wav",
+      "from": 5.77,
+      "seconds": 1.95,
+      "text": "Everyday wear के लिए grey crew-neck best है."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-2-3.wav",
+      "from": 8.07,
+      "seconds": 2.25,
+      "text": "Streetwear look चाहिए तो dark brown graphic पहनो."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-2-4.wav",
+      "from": 10.67,
+      "seconds": 2.15,
+      "text": "Prices और links के लिए नीचे LINK comment करो."
+    }
+  ],
+  "music": "music/audio_c5530410a2.mp3",
+  "coverSeconds": 13.1,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the drop poster grid layout tightly crops all product cut-outs consistently without edge artifacts",
+      "Monitor Instagram reach for the 'prices in DM' experiment to compare comment-to-click conversion rates against price-on-screen reels",
+      "Maintain high-contrast typography across all product card slides to ensure effortless readability on mobile screens"
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-20T09:50:00.179Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-every-man-should-have-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-every-man-should-have-2.cover.jpg",
+  "postCaption": "Essential sweatshirts every man needs in his rotation\n\n1. Black Relaxed Fit High-Neck Knitted Sweatshirt – ₹1,299 (The Bear House)\n2. Grey Relaxed Fit Crew Neck Sweatshirt – ₹2,299 (The Bear House)\n3. Dark brown graphic crew-neck sweatshirt – ₹2,499 (The Bear House)\nPrices checked 20 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#menswear #sweatshirts #winterfashion #streetwear #budgetfashion",
+  "publishedAt": "2026-12-20T09:50:04.401Z"
+}
