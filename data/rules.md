@@ -14,3 +14,5 @@ Keep each rule one line, starting with "- ".
 ## Products
 - Slim-fit shirts are fillers, not trend picks: at most 1 per reel, never a whole reel of them.
 - Never put sneakers with ethnic wear; use juttis/mojaris or loafers.
+- "Flannel" reels use checked/plaid flannels; a striped shirt sold as flannel doesn't read as one on screen (19 Dec guess reel).
+- Licensed character prints (Batman, Batmobile, Marvel, Disney…) never appear, even when the label hides the print.

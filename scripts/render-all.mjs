@@ -61,6 +61,9 @@ function writeCaption(look) {
     "",
     "#affiliate · I may earn a small commission from these links.",
     ...((look.fitImages || []).length ? ["Images created using AI. Products are real."] : []),
+    // Instagram (2 Dec 2026): unlabeled realistic AI content, which some reports say includes realistic AI audio, loses
+    // recommendations; the label itself doesn't cost reach. The Graph API has no AI-label field, so disclose in the caption.
+    ...(look.voiceover === "on" && look.vo?.length ? ["Voiceover is AI-generated. Products, photos and prices are real."] : []),
     tags,
   ];
   const dest = path.join(outDir, `${look.id}.caption.txt`);

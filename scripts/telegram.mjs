@@ -8,7 +8,7 @@ import path from "node:path";
 import { paths } from "./lib/env.mjs";
 import { affiliateUrl, affiliateConfig } from "./lib/affiliate.mjs";
 import { liveProduct } from "./lib/shopify.mjs";
-import { rampAllowance } from "./ig-post.mjs";
+import { rampAllowance, nowOutOfStyle } from "./ig-post.mjs";
 
 const token = (process.env.TELEGRAM_BOT_TOKEN || "").trim();
 const chat = (process.env.TELEGRAM_CHAT_ID || "").trim();
@@ -93,8 +93,8 @@ if (!token || !chat) {
     if (!fs.existsSync(f)) continue;
     const look = JSON.parse(fs.readFileSync(f, "utf8"));
     // same accuracy rule as Instagram: re-check every price now
-    let bad = null;
-    for (const it of look.items) {
+    let bad = nowOutOfStyle(look);
+    if (!bad) for (const it of look.items) {
       try {
         const live = await liveProduct(it.url);
         if (!live.inStock || live.price !== it.price) { bad = `${it.name}: now ${live.inStock ? inr(live.price) : "sold out"}`; break; }

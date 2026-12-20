@@ -6,9 +6,19 @@ import path from "node:path";
 import os from "node:os";
 import { paths } from "./lib/env.mjs";
 import { liveProduct } from "./lib/shopify.mjs";
+import { styleOf } from "./lib/style.mjs";
 
 // Right before posting: every product must still be in stock at exactly the price the reel shows.
+// A piece the style guide has since marked "out" (weekly refresh) never goes out either: the reel was made under
+// older rules (20 Dec 2026: a Batmobile-print sweatshirt waited in the queue after character prints were ruled out).
+export function nowOutOfStyle(look) {
+  const it = (look.items || []).find((i) => styleOf({ title: i.productTitle || "", name: i.name, category: i.category }).verdict === "out");
+  return it ? `${it.name} is off-style now (${styleOf({ title: it.productTitle || "", name: it.name, category: it.category }).why})` : null;
+}
+
 async function stillAccurate(look) {
+  const offStyle = nowOutOfStyle(look);
+  if (offStyle) return offStyle;
   for (const it of look.items) {
     try {
       const live = await liveProduct(it.url);

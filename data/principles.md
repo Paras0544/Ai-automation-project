@@ -23,6 +23,8 @@ Every reel, change and review is checked against this list. It comes from Paras'
 - Hooks describe only what's shown: no occasion ("office trousers") the topic and photos don't back up.
 - Re-check price and stock right before posting; a reel with a changed price or sold-out item is retired, never posted.
 - Captions list exact prices with a "prices checked <date>" note. Always disclose affiliate links (#affiliate).
+- Disclose AI: a reel with the AI voiceover says so in the caption ("Voiceover is AI-generated"). Instagram (2 Dec 2026) pulls unlabeled realistic AI content from recommendations; the label itself costs no reach, and the API has no label field.
+- Style is re-checked right before posting too: a queued reel with a piece the weekly style refresh has since ruled out is retired, not posted (20 Dec 2026: a Batmobile-print sweatshirt).
 - Amazon: no Amazon prices anywhere until they come from Amazon's own API (needs 10 sales/30 days). Tagged search links only.
 
 ## Money

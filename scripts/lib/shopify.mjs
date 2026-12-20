@@ -19,6 +19,10 @@ export const readSources = () => (fs.existsSync(sourcesFile()) ? JSON.parse(fs.r
 
 // "Black Regular Fit Pleated Formal Trousers with Tab Waist" -> "Black pleated formal trousers"
 export function shortName(s) {
+  // a print or embroidery named only in the "with …" tail must survive as one word, or the label drops a feature:
+  // "Grey Relaxed Fit Crew Neck Sweatshirt with Vintage Batmobile Print" read "Grey crew neck sweatshirt" (20 Dec 2026)
+  const tailClause = (String(s || "").match(/\bwith\b(.*)$/i) || [])[1] || "";
+  const feature = /print|graphic/i.test(tailClause) && !/trim|tipping|piping|detailing/i.test(tailClause) ? "graphic" : /embroider/i.test(tailClause) ? "embroidered" : "";
   let t = String(s || "")
     .replace(/\b(men'?s|for men|mens|regular|slim|relaxed|relax|oversized|boxy|straight|tapered|comfort)\s+fit\b/gi, "")
     .replace(/\b(men'?s|mens|men|for men|casual|premium|pure|solid)\b/gi, "")
@@ -35,6 +39,13 @@ export function shortName(s) {
     const tail = words.slice(-3).filter((w) => !lead.includes(w));
     while (tail.length > 1 && /^(fit|solid)$/i.test(tail[0])) tail.shift();
     t = [...lead, ...tail].join(" ");
+  }
+  if (feature && !/print|graphic|embroider/i.test(t)) {
+    const w = t.split(" ");
+    let i = 0;
+    while (i < w.length - 1 && /^(&|and|light|dark|off|navy|black|white|cream|beige|blue|green|olive|brown|tan|grey|gray|charcoal|maroon|red|pink|purple|lilac|lavender|yellow|mustard|orange|rust|teal|khaki|camel|ecru|sage|sky|ice|wine|stone|sand|indigo|dusty|off-white)$/i.test(w[i])) i++;
+    w.splice(i, 0, feature);
+    t = w.join(" ");
   }
   return t.charAt(0).toUpperCase() + t.slice(1).toLowerCase();
 }
