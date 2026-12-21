@@ -1,0 +1,157 @@
+{
+  "id": "trousers-every-man-should-have-4",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Trousers every man should have",
+  "type": "trouser",
+  "budget": 1999,
+  "hook": "Trousers every man should have",
+  "subhook": "upgrade your bottom wear game",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential trousers to elevate your daily style.",
+  "hashtags": [
+    "trousers",
+    "streetwear",
+    "outfitideas"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-21T03:50:37.912Z",
+  "createdAt": "2026-12-21T03:50:37.912Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-brinj-cr",
+      "name": "Cream Textured Stripe Casual Trousers",
+      "why": "Pair with a dark knit",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-brinj-cr.jpg",
+      "url": "https://thebearhouse.com/products/brinj-cr",
+      "productTitle": "Cream Textured Stripe Regular Fit Casual Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 7,
+      "mrp": 2299,
+      "cutout": "cutout/thebearhouse-brinj-cr.png"
+    },
+    {
+      "catalogId": "thebearhouse-aurel-bl",
+      "name": "Dark Blue Pleated Casual Trousers",
+      "why": "Style with a clean shirt",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-aurel-bl.jpg",
+      "url": "https://thebearhouse.com/products/aurel-bl",
+      "productTitle": "Dark Blue Regular Fit Pleated Casual Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 7,
+      "mrp": 1699,
+      "cutout": "cutout/thebearhouse-aurel-bl.png"
+    },
+    {
+      "catalogId": "thebearhouse-bees-bg",
+      "name": "Beige Relax Fit Casual Trousers",
+      "why": "Match with a minimalist polo",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-bees-bg.jpg",
+      "url": "https://thebearhouse.com/products/bees-bg",
+      "productTitle": "Beige Solid Relax Fit Casual Trousers with Utility Pocket",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-bees-bg.png"
+    },
+    {
+      "catalogId": "thebearhouse-talon-ol",
+      "name": "Olive Solid Casual Trousers",
+      "why": "Layer with a black jacket",
+      "store": "The Bear House",
+      "price": 1839,
+      "image": "catalog/thebearhouse-talon-ol.jpg",
+      "url": "https://thebearhouse.com/products/talon-ol",
+      "productTitle": "Olive Solid Elevated Regular Fit Casual Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 7,
+      "mrp": 2299
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.02,
+    2.73,
+    2.94,
+    2.67,
+    2.67,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/trousers-every-man-should-have-4-0.wav",
+      "from": 0.1,
+      "seconds": 2.67,
+      "text": "हर बंदे की wardrobe में ये चार trousers होने चाहिए."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-4-1.wav",
+      "from": 3.12,
+      "seconds": 2.38,
+      "text": "ये cream striped वाला casual dates पर पहनना."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-4-2.wav",
+      "from": 5.85,
+      "seconds": 2.59,
+      "text": "Dark blue pleated pair office में best लगेगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-4-3.wav",
+      "from": 8.79,
+      "seconds": 2.32,
+      "text": "Casual outings पर beige relax fit try करो."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-4-4.wav",
+      "from": 11.46,
+      "seconds": 2.32,
+      "text": "और olive solid pair sneakers के साथ जचेगा."
+    },
+    {
+      "src": "vo/trousers-every-man-should-have-4-5.wav",
+      "from": 14.13,
+      "seconds": 2.29,
+      "text": "Prices और buy link के लिए LINK comment करो."
+    }
+  ],
+  "music": "music/audio_c5530410a2.mp3",
+  "coverSeconds": 16.57,
+  "qc": {
+    "pass": false,
+    "score": 5,
+    "issues": [
+      "Product #2 cutout contains visual artifacts with a black garment fragment attached to the hip.",
+      "Product #4 in the grid frame uses a raw photo with a white box background instead of a clean cutout like the other items."
+    ],
+    "improvements": [
+      "Clean cutout masks to remove extraneous background items like the jacket piece attached to product #2.",
+      "Maintain consistent cutout styling across all grid items so #4 does not display a white background box.",
+      "Show full garments or full outfit styling cutouts rather than flat waist-severed crops for better visual appeal."
+    ],
+    "at": "2026-12-21T03:54:01.376Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-every-man-should-have-4.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/trousers-every-man-should-have-4.cover.jpg",
+  "postCaption": "Essential trousers to elevate your daily style.\n\n1. Cream Textured Stripe Casual Trousers – ₹1,494 (The Bear House)\n2. Dark Blue Pleated Casual Trousers – ₹1,359 (The Bear House)\n3. Beige Relax Fit Casual Trousers – ₹1,689 (The Bear House)\n4. Olive Solid Casual Trousers – ₹1,839 (The Bear House)\nPrices checked 21 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#trousers #streetwear #outfitideas",
+  "publishedAt": "2026-12-21T03:54:05.069Z"
+}
