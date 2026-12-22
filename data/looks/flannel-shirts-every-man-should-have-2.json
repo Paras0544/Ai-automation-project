@@ -1,0 +1,150 @@
+{
+  "id": "flannel-shirts-every-man-should-have-2",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Flannel shirts every man should have",
+  "type": "flannel",
+  "budget": 1999,
+  "hook": "Flannel shirts every man should have",
+  "subhook": "wardrobe essentials under 1999",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "four essential flannel shirts to upgrade your wardrobe",
+  "hashtags": [],
+  "hookStyle": "identity",
+  "hashtagStyle": "none",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-22T10:52:16.380Z",
+  "createdAt": "2026-12-22T10:52:16.380Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-rhian-gr",
+      "name": "Green & Cream Woven Striped Flannel",
+      "why": "layer over a plain white tee",
+      "store": "The Bear House",
+      "price": 1709,
+      "image": "catalog/thebearhouse-rhian-gr.jpg",
+      "url": "https://thebearhouse.com/products/rhian-gr",
+      "productTitle": "Green & Cream Woven Striped Flannel Regular Fit Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899,
+      "cutout": "cutout/thebearhouse-rhian-gr.png"
+    },
+    {
+      "catalogId": "thebearhouse-cheno-1",
+      "name": "Blue & Green Flannel Woven Checked",
+      "why": "pair with relaxed dark jeans",
+      "store": "The Bear House",
+      "price": 1749,
+      "image": "catalog/thebearhouse-cheno-1.jpg",
+      "url": "https://thebearhouse.com/products/cheno-1",
+      "productTitle": "Blue & Green Flannel Woven Checked Slim Fit Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 2499,
+      "cutout": "cutout/thebearhouse-cheno-1.png"
+    },
+    {
+      "catalogId": "thebearhouse-anty-rd",
+      "name": "Red Slim Fit Woven Checked Flannel",
+      "why": "style with black cargo trousers",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-anty-rd.jpg",
+      "url": "https://thebearhouse.com/products/anty-rd",
+      "productTitle": "Red Slim Fit Woven Checked Flannel Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-anty-rd.png"
+    },
+    {
+      "catalogId": "thebearhouse-formy-ny",
+      "name": "Navy & plaid flannel shirt",
+      "why": "match with casual minimal sneakers",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-formy-ny.jpg",
+      "url": "https://thebearhouse.com/products/formy-ny",
+      "productTitle": "Navy & Off-White Plaid Slim Fit Casual Flannel Shirt with Button-Down Collar",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-formy-ny.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.62,
+    2.94,
+    2.76,
+    2.71,
+    2.66,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-2-0.wav",
+      "from": 0.1,
+      "seconds": 2.27,
+      "text": "हर लड़के के पास ये flannels जरूर होने चाहिए।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-2-1.wav",
+      "from": 2.72,
+      "seconds": 2.59,
+      "text": "ये green-cream striped flannel daily wear में जचेगी।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-2-2.wav",
+      "from": 5.66,
+      "seconds": 2.41,
+      "text": "Blue-green checked shirt college look सॉलिड बनाएगी।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-2-3.wav",
+      "from": 8.42,
+      "seconds": 2.36,
+      "text": "Outings के लिए red slim-fit shirt बहुत सही है।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-2-4.wav",
+      "from": 11.13,
+      "seconds": 2.31,
+      "text": "और navy plaid flannel पहनकर classy vibe मिलेगी।"
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-2-5.wav",
+      "from": 13.79,
+      "seconds": 1.88,
+      "text": "Prices और links के लिए कमेंट करो LINK!"
+    }
+  ],
+  "music": "music/audio_c5530410a2.mp3",
+  "coverSeconds": 16.23,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Consider mentioning fabric weight or blend (e.g., 100% cotton flannel) to highlight value.",
+      "Ensure the call-to-action screen allows enough viewing time for users to comment before the reel loops."
+    ],
+    "at": "2026-12-22T10:57:14.920Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/flannel-shirts-every-man-should-have-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/flannel-shirts-every-man-should-have-2.cover.jpg",
+  "postCaption": "four essential flannel shirts to upgrade your wardrobe\n\n1. Green & Cream Woven Striped Flannel – ₹1,709 (The Bear House)\n2. Blue & Green Flannel Woven Checked – ₹1,749 (The Bear House)\n3. Red Slim Fit Woven Checked Flannel – ₹1,819 (The Bear House)\n4. Navy & plaid flannel shirt – ₹1,819 (The Bear House)\nPrices checked 22 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.",
+  "publishedAt": "2026-12-22T10:57:17.519Z"
+}
