@@ -1,0 +1,94 @@
+{
+  "id": "guess-the-price-cargos-2",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: cargos",
+  "type": "cargo",
+  "budget": 1999,
+  "hook": "Bhai: yaar cargo pants are so boring. Me:",
+  "subhook": "guess the price",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Guess the price of these fresh cargo pants",
+  "hashtags": [
+    "cargopants",
+    "streetwear",
+    "menswear",
+    "budgetfashion",
+    "wellpriced"
+  ],
+  "hookStyle": "banter",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "off",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-22T03:51:01.334Z",
+  "createdAt": "2026-12-22T03:51:01.334Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-car-sara",
+      "name": "Grey weave cargo pants",
+      "why": "textured weave stands out",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-car-sara.jpg",
+      "url": "https://thebearhouse.com/products/car-sara",
+      "productTitle": "Grey Textured Waffle Weave Straight Fit Cargo Pants with Flap Pockets",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 1699
+    },
+    {
+      "catalogId": "thebearhouse-harlow-dkbr",
+      "name": "Dark brown utility cargo",
+      "why": "rich earth tone color",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-harlow-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/harlow-dkbr",
+      "productTitle": "Dark Brown Solid Relax Fit Utility Cargo with Panel Stitch Detailing",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-harlow-ol",
+      "name": "Olive Solid Relax Fit Utility Cargo",
+      "why": "panel stitching adds edge",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-harlow-ol.jpg",
+      "url": "https://thebearhouse.com/products/harlow-ol",
+      "productTitle": "Olive Solid Relax Fit Utility Cargo with Panel Stitch Detailing",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_77bf408ff0.mp3",
+  "coverSeconds": 12.53,
+  "qc": {
+    "pass": false,
+    "score": 4,
+    "issues": [
+      "First frame opens on a text-only hook screen instead of leading directly with the product photo as required by brand guidelines."
+    ],
+    "improvements": [
+      "Modify the hook screen to show the product photo prominently in the background or layout from frame 0 rather than a plain background with text.",
+      "Ensure all interactive elements and overlays follow the strict visual guidelines for first-frame product presentation."
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-22T03:54:13.548Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-cargos-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-cargos-2.cover.jpg",
+  "postCaption": "Guess the price of these fresh cargo pants\n\n1. Grey weave cargo pants – ₹1,359 (The Bear House)\n2. Dark brown utility cargo – ₹1,689 (The Bear House)\n3. Olive Solid Relax Fit Utility Cargo – ₹1,689 (The Bear House)\nPrices checked 22 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#cargopants #streetwear #menswear #budgetfashion #wellpriced",
+  "publishedAt": "2026-12-22T03:54:15.808Z"
+}
