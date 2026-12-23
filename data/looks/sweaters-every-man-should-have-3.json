@@ -1,0 +1,147 @@
+{
+  "id": "sweaters-every-man-should-have-3",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweaters every man should have",
+  "type": "sweater",
+  "budget": 2999,
+  "hook": "Sweaters every man should own under ₹2,999",
+  "subhook": "upgrade your winter rotation",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "four essential sweaters to level up your cool-weather wardrobe",
+  "hashtags": [],
+  "hookStyle": "identity",
+  "hashtagStyle": "none",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-23T03:56:02.579Z",
+  "createdAt": "2026-12-23T03:56:02.579Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-vicente-bk",
+      "name": "Black Elevated Oversized Ribbed Sweater",
+      "why": "wear with relaxed black trousers",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-vicente-bk.jpg",
+      "url": "https://thebearhouse.com/products/vicente-bk",
+      "productTitle": "Black Elevated Oversized Ribbed Sweater with Half-Zip High Neck",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 4
+    },
+    {
+      "catalogId": "thebearhouse-benito-br",
+      "name": "Brown ribbed crew-neck sweater",
+      "why": "layer over a white tee",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-benito-br.jpg",
+      "url": "https://thebearhouse.com/products/benito-br",
+      "productTitle": "Brown Elevated Regular Fit Self-Design Ribbed Crew-Neck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-benito-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-rames-ow",
+      "name": "Off white knit turtleneck sweater",
+      "why": "pair with dark straight jeans",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-rames-ow.jpg",
+      "url": "https://thebearhouse.com/products/rames-ow",
+      "productTitle": "Off White Elevated Regular Fit Solid Flat Knit Turtleneck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-rames-ow.png"
+    },
+    {
+      "catalogId": "thebearhouse-alejandro-dkol",
+      "name": "Dark olive polo neck sweater",
+      "why": "style with casual beige pants",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-alejandro-dkol.jpg",
+      "url": "https://thebearhouse.com/products/alejandro-dkol",
+      "productTitle": "Dark Olive Regular Fit Self Design Polo Neck Sweater with Cable Knit",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 5,
+      "cutout": "cutout/thebearhouse-alejandro-dkol.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.07,
+    2.85,
+    2.78,
+    3.04,
+    2.66,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweaters-every-man-should-have-3-0.wav",
+      "from": 0.1,
+      "seconds": 2.72,
+      "text": "सर्दियों में ये 4 sweaters हर guy को चाहिए।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-3-1.wav",
+      "from": 3.17,
+      "seconds": 2.5,
+      "text": "ये black oversized piece layering के लिए मस्त है।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-3-2.wav",
+      "from": 6.02,
+      "seconds": 2.43,
+      "text": "brown ribbed sweater denim के साथ बवाल लगेगा।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-3-3.wav",
+      "from": 8.8,
+      "seconds": 2.69,
+      "text": "off white turtleneck पहनके एकदम clean aesthetic मिलेगी।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-3-4.wav",
+      "from": 11.84,
+      "seconds": 2.31,
+      "text": "style बढ़ाएगा ये dark olive polo casuals में।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-3-5.wav",
+      "from": 14.5,
+      "seconds": 1.76,
+      "text": "prices और links के लिए comment करो LINK।"
+    }
+  ],
+  "music": "music/audio_77bf408ff0.mp3",
+  "coverSeconds": 16.93,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the drop poster format remains visually consistent across categories.",
+      "Monitor DM engagement rates for the price-in-DM experiment compared to price-on-screen reels.",
+      "Add more styling cues in the caption to maximize saves and shares."
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-23T04:00:34.294Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have-3.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have-3.cover.jpg",
+  "postCaption": "four essential sweaters to level up your cool-weather wardrobe\n\n1. Black Elevated Oversized Ribbed Sweater – ₹2,799 (The Bear House)\n2. Brown ribbed crew-neck sweater – ₹2,799 (The Bear House)\n3. Off white knit turtleneck sweater – ₹2,599 (The Bear House)\n4. Dark olive polo neck sweater – ₹2,799 (The Bear House)\nPrices checked 23 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.",
+  "publishedAt": "2026-12-23T04:00:36.742Z"
+}
