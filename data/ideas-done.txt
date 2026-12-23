@@ -66,3 +66,4 @@ Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-
 Guess the price: cargos | cargo | 1999 | guess  ->  guess-the-price-cargos-2
 Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have-2
 Sweaters every man should have | sweater | 2999 | drop  ->  sweaters-every-man-should-have-3
+Jeans every man should have | jeans | 1999 | drop  ->  jeans-every-man-should-have-2

@@ -1,0 +1,135 @@
+{
+  "id": "jeans-every-man-should-have-2",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Jeans every man should have",
+  "type": "jeans",
+  "budget": 1999,
+  "hook": "Jeans every man should have",
+  "subhook": "upgrade your rotation",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential jeans for your wardrobe",
+  "hashtags": [
+    "menswear",
+    "jeans",
+    "streetwear",
+    "denim",
+    "style"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-23T10:59:56.867Z",
+  "createdAt": "2026-12-23T10:59:56.867Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-aeros-bk",
+      "name": "Black Washed Relaxed Fit Jeans",
+      "why": "Pair with a dark knit",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-aeros-bk.jpg",
+      "url": "https://thebearhouse.com/products/aeros-bk",
+      "productTitle": "Black Washed Mid-Rise Relaxed Fit Jeans with Light Fade",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-aeros-bk.png"
+    },
+    {
+      "catalogId": "thebearhouse-hareo-mb",
+      "name": "Mid Blue Washed Relaxed Fit Jeans",
+      "why": "Layer with an overshirt",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-hareo-mb.jpg",
+      "url": "https://thebearhouse.com/products/hareo-mb",
+      "productTitle": "Mid Blue Washed Mid-Rise Relaxed Fit Jeans with Light Fade",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-hareo-mb.png"
+    },
+    {
+      "catalogId": "thebearhouse-methe-mb",
+      "name": "Mid Blue Relax Fit Jeans",
+      "why": "Style with a boxy jacket",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-methe-mb.jpg",
+      "url": "https://thebearhouse.com/products/methe-mb",
+      "productTitle": "Mid Blue Mid-Rise Relax Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2299,
+      "cutout": "cutout/thebearhouse-methe-mb.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.78,
+    3.4,
+    3.07,
+    2.96,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/jeans-every-man-should-have-2-0.wav",
+      "from": 0.1,
+      "seconds": 2.43,
+      "text": "ये तीन jeans हर guy की wardrobe में होनी चाहिए."
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-2-1.wav",
+      "from": 2.88,
+      "seconds": 3.05,
+      "text": "Black washed वाला relaxed fit, club night के लिए एकदम solid है."
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-2-2.wav",
+      "from": 6.28,
+      "seconds": 2.72,
+      "text": "Mid blue washed piece, casual day out में अलग ही vibe देता है."
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-2-3.wav",
+      "from": 9.35,
+      "seconds": 2.61,
+      "text": "Simple mid blue relaxed pair, college wear के लिए best है."
+    },
+    {
+      "src": "vo/jeans-every-man-should-have-2-4.wav",
+      "from": 12.31,
+      "seconds": 2.48,
+      "text": "Prices और direct links के लिए comment करो LINK."
+    }
+  ],
+  "music": "music/audio_9b5def363d.mp3",
+  "coverSeconds": 14.73,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the drop poster grid alignment remains consistent across mobile devices",
+      "Monitor DM automation response times to maximize comment-to-link conversion"
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-23T11:04:14.270Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/jeans-every-man-should-have-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/jeans-every-man-should-have-2.cover.jpg",
+  "postCaption": "Essential jeans for your wardrobe\n\n1. Black Washed Relaxed Fit Jeans – ₹1,689 (The Bear House)\n2. Mid Blue Washed Relaxed Fit Jeans – ₹1,689 (The Bear House)\n3. Mid Blue Relax Fit Jeans – ₹1,494 (The Bear House)\nPrices checked 23 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#menswear #jeans #streetwear #denim #style",
+  "publishedAt": "2026-12-23T11:04:16.674Z"
+}
