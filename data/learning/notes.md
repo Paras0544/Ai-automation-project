@@ -261,3 +261,9 @@ Daily checks leave observations here; the weekly review acts on them and clears 
 - Stores: no change (no paying store found or approved; Bear House still direct links = no commission).
 - Accuracy: sweaters drop (benito-br 2,799, rames-tl 2,599, adad-ol 2,799, nanna-gy 2,599), flannel guess (rhian-gr 1,709, parto-gr 1,519, offte-mr 1,819), cargos drop (carbonne-bg/everlys-ol/harlow-dkbr 1,689, car-sara 1,359): all match today's 09:46 UTC store feed, in stock, photos are the right products (live pages unreachable from this sandbox). Labels drop some pattern words ("colour-blocked", "houndstooth") - minor.
 - Checks: tsc, site, mock auto with forced voiceover (rendered, caption has the AI line) pass.
+
+## 2026-12-23 Trend scout (web only)
+- Instagram skipped again: @wellpriced.fit still locked (day 21; this morning's Graph API research got "does not exist / missing permissions" for every page). Principles: no browser scout until a week of normal posting after the lock clears.
+- Web (Who What Wear NYE 19 Dec, Esquire India winter, Myntra EORS blog, WedMeGood 2027 dates): all agree with the 20 Dec style refresh, so style.json, typeBoost and caps are unchanged. Shiny satin stays out even though NYE guides show satin/silk shirts.
+- Changed: hooks/plannerNotes now follow the calendar: 31st-night hooks until 31 Dec, "new year, new fits" 1-10 Jan, wedding-guest fits from ~12 Jan (muhurats resume mid-Jan, busy 15-29 Jan). EORS ended 20 Dec, so no "sale" hooks unless our own MRP shows it. Monochrome noted for versus/date-night.
+- No format built: versus is still the queued winner and still unjudged on Instagram. Next scout after the lock clears + a week: grids only, max ~5 pages.
