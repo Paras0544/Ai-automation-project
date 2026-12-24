@@ -1,0 +1,132 @@
+{
+  "id": "steal-the-look-streetwear-under-5-501",
+  "kind": "steal",
+  "format": "steal",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Steal the look: streetwear under ₹5,499",
+  "type": "streetwear",
+  "budget": 5499,
+  "hook": "She said I have zero fashion sense",
+  "subhook": "iss streetwear fit se jawab do",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Full streetwear outfit with white knitted sweatshirt light blue jeans and sneakers",
+  "hashtags": [
+    "streetwearfashion",
+    "menswear",
+    "outfitinspo",
+    "streetstyle",
+    "wellpriced"
+  ],
+  "hookStyle": "banter",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-24T10:59:05.277Z",
+  "createdAt": "2026-12-24T10:59:05.277Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-pharoh-wh",
+      "name": "White Relaxed High-Neck Knitted Sweatshirt",
+      "why": "Pairs clean with denim base",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-pharoh-wh.jpg",
+      "url": "https://thebearhouse.com/products/pharoh-wh",
+      "productTitle": "White Relaxed Fit High-Neck Knitted Sweatshirt with Classic Stripe Design",
+      "type": "sweatshirt",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 1999
+    },
+    {
+      "catalogId": "thebearhouse-elyra-lb",
+      "name": "Light Blue Relaxed Fit Jeans",
+      "why": "Balances the high-neck top look",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-elyra-lb.jpg",
+      "url": "https://thebearhouse.com/products/elyra-lb",
+      "productTitle": "Light Blue Acid-Wash Mid-Rise Relaxed Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2299
+    },
+    {
+      "catalogId": "thebearhouse-varsitylow-ltbr",
+      "name": "Light Brown Low-Top Casual Sneakers",
+      "why": "Grounds the whole streetwear look",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-varsitylow-ltbr.jpg",
+      "url": "https://thebearhouse.com/products/varsitylow-ltbr",
+      "productTitle": "Light Brown Low-Top Lace-Up Casual Sneakers",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    1.82,
+    3.91,
+    2.8,
+    2.89,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-501-0.wav",
+      "from": 0.1,
+      "seconds": 1.47,
+      "text": "उसने zero fashion sense बोला? अब ये look देखो!"
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-501-1.wav",
+      "from": 1.92,
+      "seconds": 3.56,
+      "text": "relaxed white high-neck सिर्फ बारह सौ निन्यानवे में।"
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-501-2.wav",
+      "from": 5.83,
+      "seconds": 2.45,
+      "text": "match करो light blue jeans, चौदह सौ चौरानवे।"
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-501-3.wav",
+      "from": 8.63,
+      "seconds": 2.54,
+      "text": "नीचे light brown sneakers, पच्चीस सौ निन्यानवे में।"
+    },
+    {
+      "src": "vo/steal-the-look-streetwear-under-5-501-4.wav",
+      "from": 11.52,
+      "seconds": 1.91,
+      "text": "पूरे outfit के लिए LINK comment कर दो!"
+    }
+  ],
+  "music": "music/audio_2dd00a3bbb.mp3",
+  "coverSeconds": 14.17,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the final grid thumbnail matches the grid layout cleanly to maximize profile aesthetic",
+      "Keep monitoring click-through rates on the 'Comment LINK' call-to-action to optimize engagement",
+      "Maintain this exact 3-piece layout for future steal-the-look reels as it reads extremely well at a glance"
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-24T11:01:47.802Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-streetwear-under-5-501.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/steal-the-look-streetwear-under-5-501.cover.jpg",
+  "postCaption": "Full streetwear outfit with white knitted sweatshirt light blue jeans and sneakers\n\n1. White Relaxed High-Neck Knitted Sweatshirt – ₹1,299 (The Bear House)\n2. Light Blue Relaxed Fit Jeans – ₹1,494 (The Bear House)\n3. Light Brown Low-Top Casual Sneakers – ₹2,599 (The Bear House)\nFull look: ₹5,392 · prices checked 24 Dec\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#streetwearfashion #menswear #outfitinspo #streetstyle #wellpriced",
+  "publishedAt": "2026-12-24T11:01:58.847Z"
+}

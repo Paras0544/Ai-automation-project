@@ -67,3 +67,4 @@ Guess the price: cargos | cargo | 1999 | guess  ->  guess-the-price-cargos-2
 Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have-2
 Sweaters every man should have | sweater | 2999 | drop  ->  sweaters-every-man-should-have-3
 Jeans every man should have | jeans | 1999 | drop  ->  jeans-every-man-should-have-2
+Steal the look: streetwear under ₹5,499 | streetwear | 5499 | steal  ->  steal-the-look-streetwear-under-5-501
