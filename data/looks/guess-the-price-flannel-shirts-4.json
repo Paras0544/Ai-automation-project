@@ -1,0 +1,133 @@
+{
+  "id": "guess-the-price-flannel-shirts-4",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: flannel shirts",
+  "type": "flannel",
+  "budget": 1999,
+  "hook": "Under ₹1,999: guess the real price",
+  "subhook": "kitne ka lagta hai batao",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK for every link",
+  "caption": "Guess the price of these flannel shirts in comments.",
+  "hashtags": [
+    "flannelshirt",
+    "menswearindia",
+    "winterfashion",
+    "streetwear",
+    "outfitideas"
+  ],
+  "hookStyle": "number",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-25T11:10:04.352Z",
+  "createdAt": "2026-12-25T11:10:04.352Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-tally",
+      "name": "Men Flannel Casual Shirt",
+      "why": "Layer over a white tee",
+      "store": "The Bear House",
+      "price": 1746,
+      "image": "catalog/thebearhouse-tally.jpg",
+      "url": "https://thebearhouse.com/products/tally",
+      "productTitle": "Men Slim Flannel Button-Down Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 5,
+      "mrp": 2495
+    },
+    {
+      "catalogId": "thebearhouse-tbh-coruma-mc",
+      "name": "Multicolor Flannel Casual Shirt",
+      "why": "Pair with dark washed denim",
+      "store": "The Bear House",
+      "price": 1329,
+      "image": "catalog/thebearhouse-tbh-coruma-mc.jpg",
+      "url": "https://thebearhouse.com/products/tbh-coruma-mc",
+      "productTitle": "Multicolor Flannel Check Slim Fit Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 1899
+    },
+    {
+      "catalogId": "thebearhouse-alty-bk",
+      "name": "Black & White Flannel Shirt",
+      "why": "Style with relaxed black trousers",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-alty-bk.jpg",
+      "url": "https://thebearhouse.com/products/alty-bk",
+      "productTitle": "Black & White Slim Fit Shadow Check Flannel Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2599
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    4.87,
+    4.48,
+    5.32,
+    4.24,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/guess-the-price-flannel-shirts-4-0.wav",
+      "from": 0.1,
+      "seconds": 4.52,
+      "text": "Under ₹1999: guess the real price in the comments."
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-4-1.wav",
+      "from": 4.97,
+      "seconds": 4.13,
+      "text": "Classic checkered flannel, daily college wear ke liye best hai, guess the price."
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-4-2.wav",
+      "from": 9.45,
+      "seconds": 4.97,
+      "text": "Multicolor flannel shirt, casual hangout pe ekdum vibrant lagega, batao price kya hai."
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-4-3.wav",
+      "from": 14.77,
+      "seconds": 3.89,
+      "text": "Black and white flannel, nightouts mein vibe match karega, guess its price."
+    },
+    {
+      "src": "vo/guess-the-price-flannel-shirts-4-4.wav",
+      "from": 19.01,
+      "seconds": 3.05,
+      "text": "LINK comment karo saare products ke direct links ke liye."
+    }
+  ],
+  "music": "music/audio_ddf5bf9edf.mp3",
+  "coverSeconds": 21.63,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure final grid price alignment is consistent across all product cards.",
+      "Add more visual diversity in background styling for the products.",
+      "Include a subtle callout for fabric texture close-ups in the middle cards."
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-25T11:12:29.311Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts-4.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-flannel-shirts-4.cover.jpg",
+  "postCaption": "Guess the price of these flannel shirts in comments.\n\n1. Men Flannel Casual Shirt – ₹1,746 (The Bear House)\n2. Multicolor Flannel Casual Shirt – ₹1,329 (The Bear House)\n3. Black & White Flannel Shirt – ₹1,819 (The Bear House)\nPrices checked 25 Dec; they can change.\n\nGuessed right? Comment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#flannelshirt #menswearindia #winterfashion #streetwear #outfitideas",
+  "publishedAt": "2026-12-25T11:12:31.884Z"
+}
