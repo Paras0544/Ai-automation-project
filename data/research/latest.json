@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-26",
   "pages": [
     {
       "username": "linen_alchemy",
@@ -37,16 +37,5 @@
       "username": "kinshukwearss",
       "error": "Unsupported get request. Object with ID '17841461989685675' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     }
-  ],
-  "web": {
-    "date": "2026-12-23",
-    "by": "trend scout (Claude, web only)",
-    "instagram": "skipped: account locked (Graph API 'does not exist / missing permissions' for all pages this morning)",
-    "observations": [
-      "Who What Wear NYE 2026 (19 Dec): leather bomber, open silk shirt, pinstripe blazer; black/ecru/cream/silver",
-      "Esquire India winter: wide trousers, textured knits, brown/washed leather jackets, varsity, quilted utility, earthy checks, monochrome, mid/vintage-wash denim",
-      "Myntra EORS 5-20 Dec 2026 (men's winterwear min 50% off, party wear min 55%): over",
-      "WedMeGood 2027 popular wedding dates: Jan 15,18,20,25-29; Feb 2,10-14,20,27"
-    ]
-  }
+  ]
 }
