@@ -36,7 +36,7 @@ export function voiceLines(look) {
   const items = look.items.map((it, i) =>
     look.kind === "guess" ? `Number ${ONES[i + 1]}, guess?` : `${short(it.name)}, ${priceWords(it.price)}.`,
   );
-  const end = look.dmKeyword ? `Comment ${look.dmKeyword} for every link.` : look.kind === "guess" ? "How many did you get right?" : "Links in bio.";
+  const end = look.dmKeyword ? `Comment ${look.dmKeyword} and we'll DM you every piece.` : look.kind === "guess" ? "How many did you get right?" : "Links in bio.";
   return [sayHook(look.hook), ...items, end];
 }
 

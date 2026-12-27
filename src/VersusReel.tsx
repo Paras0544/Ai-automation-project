@@ -149,7 +149,7 @@ const End: React.FC<{ look: Look }> = ({ look }) => {
       </div>
       <VsBadge y={860} />
       <div style={{ marginTop: 30, opacity: cta, transform: `scale(${0.85 + 0.15 * cta})`, background: RED, color: "#fff", fontFamily: fonts.sans, fontWeight: 800, fontSize: 46, padding: "18px 36px", borderRadius: 24, textAlign: "center" }}>
-        {look.dmKeyword ? `Comment 1 or 2 · ${kw} for every link` : `Comment 1 or 2 · ${look.cta}`}
+        {look.dmKeyword ? `Vote 1 or 2 · comment ${kw} to get the fits` : `Comment 1 or 2 · ${look.cta}`}
       </div>
       <div style={{ marginTop: 14, fontFamily: fonts.sans, fontSize: 28, color: INK, opacity: 0.6 }}>#affiliate</div>
     </AbsoluteFill>

@@ -199,6 +199,8 @@ function validate(ai, byId, cap, need = MIN_FINDS, format = "finds", topic = "")
 
 // keep the AI's label only if its colours exactly match the product name's (none added, none dropped)
 function safeLabel(label, title) {
+  // the AI sometimes copies the store's "Men …" prefix ("Men Flannel Casual Shirt", 25 Dec 2026)
+  label = String(label || "").replace(/^\s*(men'?s?|mens|for men)\b\s*/i, "").trim();
   const has = new Set((title.match(COLOURS) || []).map((x) => x.toLowerCase()));
   const got = new Set((label.match(COLOURS) || []).map((x) => x.toLowerCase()));
   const adds = [...got].some((x) => !has.has(x)) || [...has].some((x) => !got.has(x));
@@ -335,7 +337,7 @@ export async function planFinds(topic, types, cap, format = "finds") {
     ...(() => {
       const dm = readStrategy().dm || {};
       const kw = (dm.keyword || "LINK").toUpperCase();
-      if (dm.enabled) return { dmKeyword: kw, cta: format === "versus" ? `Comment 1 or 2 · ${kw} for every link` : format === "guess" ? `Guessed right? Comment ${kw} for every link` : priceDisplay === "dm-only" ? `Comment ${kw} for prices + links` : `Comment ${kw} for every link` };
+      if (dm.enabled) return { dmKeyword: kw, cta: format === "versus" ? `Vote 1 or 2 · comment ${kw} to get the fits` : format === "guess" ? `Guessed right? Comment ${kw} to get them` : priceDisplay === "dm-only" ? `Comment ${kw} for prices + links` : `Comment ${kw}, we'll DM them all` };
       return { cta: format === "guess" ? "How many did you guess right? 👇" : `Links in bio · ${stores.join(" & ")}` };
     })(),
     caption: ai.caption,

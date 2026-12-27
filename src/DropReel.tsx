@@ -105,7 +105,7 @@ const End: React.FC<{ look: Look }> = ({ look }) => {
         ))}
       </div>
       <div style={{ marginTop: 56, opacity: cta, transform: `scale(${0.85 + 0.15 * cta})`, background: RED, color: "#fff", fontFamily: fonts.sans, fontWeight: 800, fontSize: 54, padding: "22px 44px", borderRadius: 24, textAlign: "center" }}>
-        {look.dmKeyword ? (look.priceDisplay === "dm-only" ? `Comment ${kw} for prices + links` : `Comment ${kw} for every link`) : look.cta}
+        {look.dmKeyword ? (look.priceDisplay === "dm-only" ? `Comment ${kw} for prices + links` : `Comment ${kw}, we'll DM them all`) : look.cta}
       </div>
       <div style={{ marginTop: 20, fontFamily: fonts.sans, fontSize: 30, color: INK, opacity: 0.6 }}>#affiliate</div>
       <Handle />

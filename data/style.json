@@ -1,6 +1,6 @@
 {
   "_about": "What 18-28 Indian guys actually buy now. Products are scored before the AI sees them: 'out' never goes in a reel, 'in' is ranked first, 'core' fills gaps (max ~1 in 3). Refreshed by the weekly review from current trend sources; edit freely.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "sources": [
     "Straight/relaxed is the mainstream default in 2026, wide-leg is the fashion-forward end, skinny is out (Levi's, PacSun, RealMenRealStyle, Yiume 2026 denim guides)",
     "India 2026: relaxed straight jeans, oversized top + relaxed bottom + clean footwear, mature streetwear with subtler graphics (Underrated Club, Pearl Academy)",
@@ -9,7 +9,8 @@
     "Winter 2026 (6 Dec check): leather/bomber/flight jackets, chunky ribbed and cable knits with relaxed trousers or straight denim, earth tones olive/rust/charcoal (Elle India, Ape to Gentleman, Esquire India)",
     "6 Dec 2026 weekly review: winter guides still agree on relaxed/straight denim, cable and fuzzy knits, flight/bomber and shearling outerwear, trouser breaks returning, skinny jeans \"beyond out of fashion\" (Ape to Gentleman winter trends; Underrated Club India 2026; Esquire India winter). No keyword change needed beyond the 6 Dec trend scout; office smart / old money now also avoid flannels, plaid, quilted and parachute pieces after QC failed an office-smart look with a flannel + quilted wide pants (4 Dec).",
     "13 Dec 2026 weekly review: winter guides still agree (relaxed/straight denim, wide legs with zipped-up cropped jackets, cable/fuzzy knits and knit vests, flight/shearling/leather/trucker jackets, Ametora workwear, earth tones + burgundy/forest green/charcoal; skinny jeans \"beyond out of fashion\") - Ape to Gentleman 12 trending winter pieces (Dec 2026), Esquire India winter trends, Elle India men's winter trends, Underrated Club India 2026, Who What Wear Gen Z 2026 (toggle/shearling jackets, hybrid shoes). Added trucker/denim/track/flight jackets, sweater/knit vests, fleece, toggle, tweed, workwear, burgundy, camo. Bootcut stays out: only one source (Ape to Gentleman's 'Bob Dylan' look) calls it back; Indian 18-28 sources still say straight/relaxed.",
-    "20 Dec 2026 weekly review: guides agree on relaxed/straight fits (oversized but structured, not extreme), leather/suede/biker and quilted jackets, fuzzy/mohair and cable knits, checks/plaid, mandarin-collar overshirts, camel/chocolate/burgundy/olive/charcoal; footwear swinging from chunky dad shoes to low-profile sneakers, brown suede, German army trainers and retro runners; skinny jeans out (\"quietly stepped aside\") - Mango FW26-27 men, Esquire India winter trends, Elle India men winter, Ape to Gentleman winter pieces + AW26 sneaker trends, Underrated Club India 2026. Added leather/suede/biker jacket, mandarin/band collar, camel, chocolate, mohair, fuzzy, brushed, plaid, double breasted, low profile, german army, retro runner, skate shoe. Heavily distressed stays out (only a brand blog, Genrage, pushes it); bootcut stays out. Out list now also catches character/licensed prints that dodged \"batman\" (a Batmobile-print sweatshirt reached the 20 Dec sweatshirts reel as \"Grey crew neck sweatshirt\") and motivational-quote prints."
+    "20 Dec 2026 weekly review: guides agree on relaxed/straight fits (oversized but structured, not extreme), leather/suede/biker and quilted jackets, fuzzy/mohair and cable knits, checks/plaid, mandarin-collar overshirts, camel/chocolate/burgundy/olive/charcoal; footwear swinging from chunky dad shoes to low-profile sneakers, brown suede, German army trainers and retro runners; skinny jeans out (\"quietly stepped aside\") - Mango FW26-27 men, Esquire India winter trends, Elle India men winter, Ape to Gentleman winter pieces + AW26 sneaker trends, Underrated Club India 2026. Added leather/suede/biker jacket, mandarin/band collar, camel, chocolate, mohair, fuzzy, brushed, plaid, double breasted, low profile, german army, retro runner, skate shoe. Heavily distressed stays out (only a brand blog, Genrage, pushes it); bootcut stays out. Out list now also catches character/licensed prints that dodged \"batman\" (a Batmobile-print sweatshirt reached the 20 Dec sweatshirts reel as \"Grey crew neck sweatshirt\") and motivational-quote prints.",
+    "27 Dec 2026 weekly review: sources still agree on relaxed-not-sloppy fits (straight/relaxed, extra-baggy only at the edge), prep (cable knits, oxford and rugby shirts, corduroy, loafers), retro athletic (track jackets, slim retro sneakers), rugged winter (flannel, thermals, fleece, puffer vests, work/hiking boots), leather jacket as the hero piece, jewel tones (aubergine, mustard, emerald, forest green) and velvet; grown-up streetwear drops oversized logos and hype fits (Elle India \"grown man streetwear\", AOL \"Style experts say every man should try these winter trends\" (Dec 2025, still matches), Harrods AW26/27 menswear, plus the 20 Dec sources). Added rugby, thermal, gilet/puffer vest, hiking/work boot, windbreaker, double knit, french terry, velvet, jewel tones; out: oversized/chest logo, logo tee. Skinny/bootcut/ripped stay out."
   ],
   "out": {
     "any": [
@@ -42,7 +43,10 @@
       "mickey",
       "looney",
       "harry potter",
-      "motivational"
+      "motivational",
+      "oversized logo",
+      "logo tee",
+      "chest logo"
     ],
     "bottom": [
       "slim",
@@ -141,7 +145,21 @@
       "low profile",
       "german army",
       "retro runner",
-      "skate shoe"
+      "skate shoe",
+      "rugby",
+      "thermal",
+      "gilet",
+      "puffer vest",
+      "hiking boot",
+      "work boot",
+      "forest green",
+      "emerald",
+      "aubergine",
+      "mustard",
+      "velvet",
+      "windbreaker",
+      "double knit",
+      "french terry"
     ],
     "top": [],
     "bottom": [
@@ -163,21 +181,24 @@
         "cable",
         "quarter zip",
         "turtleneck",
-        "ribbed"
+        "ribbed",
+        "rugby"
       ],
       "bottom": [
         "pleated",
         "trouser",
         "straight fit",
         "linen",
-        "pleat"
+        "pleat",
+        "corduroy"
       ],
       "footwear": [
         "loafer",
         "derby",
         "suede",
         "minimal",
-        "classic"
+        "classic",
+        "low top"
       ],
       "avoid": [
         "cargo",
@@ -188,7 +209,8 @@
         "print",
         "plaid",
         "quilted",
-        "parachute"
+        "parachute",
+        "multicolor"
       ]
     },
     "clean casual": {
@@ -231,7 +253,10 @@
         "turtleneck",
         "quilted",
         "puffer",
-        "overcoat"
+        "overcoat",
+        "thermal",
+        "fleece",
+        "gilet"
       ],
       "bottom": [
         "straight",
@@ -301,13 +326,15 @@
         "loafer",
         "suede",
         "derby",
-        "minimal"
+        "minimal",
+        "low top"
       ],
       "avoid": [
         "graphic",
         "cargo",
         "hoodie",
-        "flannel"
+        "flannel",
+        "multicolor"
       ]
     },
     "office smart": {
@@ -330,7 +357,8 @@
         "loafer",
         "derby",
         "minimal",
-        "classic"
+        "classic",
+        "low top"
       ],
       "avoid": [
         "graphic",
@@ -344,15 +372,17 @@
         "parachute",
         "drawstring",
         "puffer",
-        "print"
+        "print",
+        "multicolor"
       ]
     }
   },
   "demote": {
-    "_help": "Not out, but never counts as on-trend (stays a basic filler, max ~1 in 3). Slim-fit shirts are still normal in India; they just are not the look.",
+    "_help": "Not out, but never counts as on-trend (stays a basic filler, max ~1 in 3). Slim-fit shirts are still normal in India; they just are not the look. 27 Dec 2026: any \"slim\" top (\"Men Slim Flannel…\") is a basic too: a 25 Dec flannel guess reel was all slim shirts.",
     "top": [
       "slim fit",
-      "muscle fit"
+      "muscle fit",
+      "slim"
     ]
   }
 }
