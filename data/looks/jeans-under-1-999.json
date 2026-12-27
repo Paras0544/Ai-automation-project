@@ -1,0 +1,154 @@
+{
+  "id": "jeans-under-1-999",
+  "kind": "finds",
+  "format": "finds",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Jeans under ₹1,999",
+  "type": "jeans",
+  "budget": 1999,
+  "hook": "Best relaxed jeans under ₹1,999",
+  "subhook": "best denim fits for your wardrobe",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for every link",
+  "caption": "Top relaxed fit jeans to elevate your everyday denim style.",
+  "hashtags": [
+    "mensjeans",
+    "relaxedfitjeans",
+    "mensfashionindia",
+    "streetwearindia",
+    "budgetfits"
+  ],
+  "hookStyle": "bold-claim",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-27T10:45:47.270Z",
+  "createdAt": "2026-12-27T10:45:47.270Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-aeros-bk",
+      "name": "Black Washed Relaxed Fit Jeans",
+      "why": "Pair with black bomber jacket",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-aeros-bk.jpg",
+      "url": "https://thebearhouse.com/products/aeros-bk",
+      "productTitle": "Black Washed Mid-Rise Relaxed Fit Jeans with Light Fade",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-elyra-lb",
+      "name": "Light Blue Acid-Wash Relaxed Jeans",
+      "why": "Style with white boxy tee",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-elyra-lb.jpg",
+      "url": "https://thebearhouse.com/products/elyra-lb",
+      "productTitle": "Light Blue Acid-Wash Mid-Rise Relaxed Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2299
+    },
+    {
+      "catalogId": "thebearhouse-sleet-mb",
+      "name": "Mid Blue Washed Relaxed Jeans",
+      "why": "Layer with brown knit sweater",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-sleet-mb.jpg",
+      "url": "https://thebearhouse.com/products/sleet-mb",
+      "productTitle": "Mid Blue Washed Mid-Rise Relaxed Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2299
+    },
+    {
+      "catalogId": "thebearhouse-kelra-mb",
+      "name": "Mid Blue Mid Fade Jeans",
+      "why": "Wear with beige oversized shirt",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-kelra-mb.jpg",
+      "url": "https://thebearhouse.com/products/kelra-mb",
+      "productTitle": "Mid Blue Mid Fade Washed Mid-Rise Relaxed Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2599
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.82,
+    3.78,
+    3.4,
+    2.84,
+    3.2,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/jeans-under-1-999-0.wav",
+      "from": 0.1,
+      "seconds": 2.47,
+      "text": "under ₹1999 best relaxed jeans चाहिए? ये देखो!"
+    },
+    {
+      "src": "vo/jeans-under-1-999-1.wav",
+      "from": 2.92,
+      "seconds": 3.43,
+      "text": "black washed वाला, सोलह सौ नवासी, एकदम sleek!"
+    },
+    {
+      "src": "vo/jeans-under-1-999-2.wav",
+      "from": 6.7,
+      "seconds": 3.05,
+      "text": "चौदह सौ चौरानवे में light blue acid-wash party-ready!"
+    },
+    {
+      "src": "vo/jeans-under-1-999-3.wav",
+      "from": 10.1,
+      "seconds": 2.49,
+      "text": "daily wear mid blue washed, चौदह सौ चौरानवे!"
+    },
+    {
+      "src": "vo/jeans-under-1-999-4.wav",
+      "from": 12.94,
+      "seconds": 2.85,
+      "text": "और ये mid fade वाला सोलह सौ नवासी में premium!"
+    },
+    {
+      "src": "vo/jeans-under-1-999-5.wav",
+      "from": 16.14,
+      "seconds": 2.37,
+      "text": "इन सब के links के लिए LINK comment करो!"
+    }
+  ],
+  "music": "music/audio_fa83385379.mp3",
+  "coverSeconds": 18.77,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure background music is high energy and trending within the menswear niche to boost completion rate.",
+      "Add explicit call-to-action in the audio to drive more 'LINK' comments.",
+      "Verify affiliate deep links function correctly on mobile before publishing."
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2026-12-27T10:47:32.150Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/jeans-under-1-999.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/jeans-under-1-999.cover.jpg",
+  "postCaption": "Top relaxed fit jeans to elevate your everyday denim style.\n\n1. Black Washed Relaxed Fit Jeans – ₹1,689 (The Bear House)\n2. Light Blue Acid-Wash Relaxed Jeans – ₹1,494 (The Bear House)\n3. Mid Blue Washed Relaxed Jeans – ₹1,494 (The Bear House)\n4. Mid Blue Mid Fade Jeans – ₹1,689 (The Bear House)\nPrices checked 27 Dec; they can change.\n\nComment LINK for every link\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#mensjeans #relaxedfitjeans #mensfashionindia #streetwearindia #budgetfits",
+  "publishedAt": "2026-12-27T10:47:35.229Z"
+}
