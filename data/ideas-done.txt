@@ -71,3 +71,4 @@ Steal the look: streetwear under ₹5,499 | streetwear | 5499 | steal  ->  steal
 Guess the price: flannel shirts | flannel | 1999 | guess  ->  guess-the-price-flannel-shirts-4
 Guess the price: cargos | cargo | 1999 | guess  ->  guess-the-price-cargos-3
 Jeans under ₹1,999 | jeans | 1999 | finds  ->  jeans-under-1-999
+Sweatshirts every man should have | sweatshirt | 2499 | drop  ->  sweatshirts-every-man-should-have-3
