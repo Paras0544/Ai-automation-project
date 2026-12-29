@@ -72,3 +72,4 @@ Guess the price: flannel shirts | flannel | 1999 | guess  ->  guess-the-price-fl
 Guess the price: cargos | cargo | 1999 | guess  ->  guess-the-price-cargos-3
 Jeans under ₹1,999 | jeans | 1999 | finds  ->  jeans-under-1-999
 Sweatshirts every man should have | sweatshirt | 2499 | drop  ->  sweatshirts-every-man-should-have-3
+Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have-3

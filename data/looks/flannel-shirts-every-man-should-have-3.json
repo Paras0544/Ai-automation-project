@@ -1,0 +1,156 @@
+{
+  "id": "flannel-shirts-every-man-should-have-3",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Flannel shirts every man should have",
+  "type": "flannel",
+  "budget": 1999,
+  "hook": "Flannel shirts every man should have under ₹1,999",
+  "subhook": "upgrade your shirt game",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "four essential flannel shirts to level up your rotation",
+  "hashtags": [
+    "flannel",
+    "shirtstyle",
+    "streetwear"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "niche-3",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-29T11:45:29.098Z",
+  "createdAt": "2026-12-29T11:45:29.098Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-serap",
+      "name": "Mustard and Navy Blue Flannel Shirt",
+      "why": "layer over a crisp tee",
+      "store": "The Bear House",
+      "price": 1424,
+      "image": "catalog/thebearhouse-serap.jpg",
+      "url": "https://thebearhouse.com/products/serap",
+      "productTitle": "Mustard with Navy Blue Flannel Checked Regular Fit Overshirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899,
+      "cutout": "cutout/thebearhouse-serap.png"
+    },
+    {
+      "catalogId": "thebearhouse-formy-ny",
+      "name": "Navy and Off-White Flannel Shirt",
+      "why": "style with relaxed denim",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-formy-ny.jpg",
+      "url": "https://thebearhouse.com/products/formy-ny",
+      "productTitle": "Navy & Off-White Plaid Slim Fit Casual Flannel Shirt with Button-Down Collar",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-formy-ny.png"
+    },
+    {
+      "catalogId": "thebearhouse-cheno-1",
+      "name": "Blue and Green Flannel Shirt",
+      "why": "wear buttoned up with boots",
+      "store": "The Bear House",
+      "price": 1749,
+      "image": "catalog/thebearhouse-cheno-1.jpg",
+      "url": "https://thebearhouse.com/products/cheno-1",
+      "productTitle": "Blue & Green Flannel Woven Checked Slim Fit Casual Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 2499,
+      "cutout": "cutout/thebearhouse-cheno-1.png"
+    },
+    {
+      "catalogId": "thebearhouse-anty-rd",
+      "name": "Red Flannel Shirt",
+      "why": "pair with dark cargo trousers",
+      "store": "The Bear House",
+      "price": 1819,
+      "image": "catalog/thebearhouse-anty-rd.jpg",
+      "url": "https://thebearhouse.com/products/anty-rd",
+      "productTitle": "Red Slim Fit Woven Checked Flannel Shirt",
+      "type": "flannel",
+      "category": "top",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-anty-rd.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.27,
+    3.5,
+    3.11,
+    2.9,
+    3.11,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-3-0.wav",
+      "from": 0.1,
+      "seconds": 2.92,
+      "text": "Flannel shirts every man should have under ₹1,999."
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-3-1.wav",
+      "from": 3.37,
+      "seconds": 3.15,
+      "text": "Mustard and navy वाला vibe एकदम bold और cozy है."
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-3-2.wav",
+      "from": 6.87,
+      "seconds": 2.76,
+      "text": "Navy off-white check casual outings के लिए perfect है."
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-3-3.wav",
+      "from": 9.98,
+      "seconds": 2.55,
+      "text": "Blue green shade daytime hangouts में फाड़ लगेगा."
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-3-4.wav",
+      "from": 12.88,
+      "seconds": 2.76,
+      "text": "Red flannel winter evenings पर सबसे अलग दिखेगा."
+    },
+    {
+      "src": "vo/flannel-shirts-every-man-should-have-3-5.wav",
+      "from": 15.99,
+      "seconds": 2.41,
+      "text": "Comment LINK karo direct DM mein prices ke liye."
+    }
+  ],
+  "music": "music/audio_9f2f77bd17.mp3",
+  "coverSeconds": 18.43,
+  "qc": {
+    "pass": false,
+    "score": 5,
+    "issues": [
+      "The cutout for product #1 has a severe background removal artifact (jagged black and white fragment) on the left side next to the chair."
+    ],
+    "improvements": [
+      "Clean up the background removal mask on product #1 so no background fragments remain around the chair and leg.",
+      "Double-check image cutouts before generating reel frames to maintain brand visual standards."
+    ],
+    "at": "2026-12-29T11:49:16.081Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/flannel-shirts-every-man-should-have-3.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/flannel-shirts-every-man-should-have-3.cover.jpg",
+  "postCaption": "four essential flannel shirts to level up your rotation\n\n1. Mustard and Navy Blue Flannel Shirt – ₹1,424 (The Bear House)\n2. Navy and Off-White Flannel Shirt – ₹1,819 (The Bear House)\n3. Blue and Green Flannel Shirt – ₹1,749 (The Bear House)\n4. Red Flannel Shirt – ₹1,819 (The Bear House)\nPrices checked 29 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#flannel #shirtstyle #streetwear",
+  "publishedAt": "2026-12-29T11:49:18.715Z"
+}

@@ -1604,7 +1604,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-WH_1_47dd4309-cf88-49e7-8e81-2c41c27906c4.jpg?v=1766993846",
-    "checkedAt": "2026-12-29T03:47:45.546Z",
+    "checkedAt": "2026-12-29T11:44:48.369Z",
     "mrp": 2499
   },
   "thebearhouse-jude-gy": {
@@ -1624,7 +1624,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-GY_1.jpg?v=1766994135",
-    "checkedAt": "2026-12-29T03:47:45.549Z",
+    "checkedAt": "2026-12-29T11:44:48.371Z",
     "mrp": null
   },
   "thebearhouse-jude-cr": {
@@ -1644,7 +1644,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-CR_1.jpg?v=1767778619",
-    "checkedAt": "2026-12-29T03:47:45.541Z",
+    "checkedAt": "2026-12-29T11:44:48.364Z",
     "mrp": null
   },
   "thebearhouse-jude-bk": {
@@ -1664,7 +1664,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-BK_1.jpg?v=1769750782",
-    "checkedAt": "2026-12-29T03:47:45.538Z",
+    "checkedAt": "2026-12-29T11:44:48.361Z",
     "mrp": null
   },
   "thebearhouse-dark": {
@@ -1681,10 +1681,10 @@
       "hoodie"
     ],
     "price": 1949,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-DARK-BK_6.jpg?v=1757343340",
-    "checkedAt": "2026-12-29T03:47:46.727Z",
+    "checkedAt": "2026-12-29T11:44:49.403Z",
     "mrp": 2999
   },
   "thebearhouse-shell": {
@@ -1704,7 +1704,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SHELL-GY_1.jpg?v=1753866066",
-    "checkedAt": "2026-12-29T03:47:46.724Z",
+    "checkedAt": "2026-12-29T11:44:49.385Z",
     "lastUsed": "2026-11-28T13:31:08.010Z",
     "mrp": 2999
   },
@@ -1722,13 +1722,12 @@
       "hoodie"
     ],
     "price": 1259,
-    "sizesInStock": 1,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-EMOTE-PL_1.jpg?v=1757343331",
-    "checkedAt": "2026-12-29T03:47:46.739Z",
+    "checkedAt": "2026-12-29T11:44:49.416Z",
     "lastUsed": "2026-11-28T13:31:08.010Z",
-    "mrp": 2999,
-    "offReason": "sold out"
+    "mrp": 2999
   },
   "thebearhouse-tarboke": {
     "id": "thebearhouse-tarboke",
@@ -1747,7 +1746,7 @@
     "sizesInStock": 3,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-TARBOKE-BG_1.jpg?v=1759910583",
-    "checkedAt": "2026-12-29T03:48:01.701Z",
+    "checkedAt": "2026-12-29T11:45:03.206Z",
     "lastUsed": "2026-11-28T13:31:08.010Z",
     "mrp": null,
     "offReason": "₹2599 is over the ₹2499 cap"
@@ -1832,7 +1831,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/products/TBH-TIMON-YL_4.jpg?v=1753868642",
-    "checkedAt": "2026-12-29T03:47:47.821Z",
+    "checkedAt": "2026-12-29T11:44:50.405Z",
     "mrp": 2590,
     "lastUsed": "2026-12-04T04:53:21.551Z"
   },
@@ -1853,7 +1852,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHAROH-WH_1.jpg?v=1765275519",
-    "checkedAt": "2026-12-29T03:47:47.823Z",
+    "checkedAt": "2026-12-29T11:44:50.412Z",
     "mrp": 1999,
     "lastUsed": "2026-12-28T12:33:57.576Z"
   },
@@ -1871,13 +1870,12 @@
       "sweatshirt"
     ],
     "price": 2099,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 4,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BLEND-WH_1.jpg?v=1753866051",
-    "checkedAt": "2026-12-29T03:47:47.823Z",
+    "checkedAt": "2026-12-29T11:44:50.407Z",
     "mrp": 2999,
-    "lastUsed": "2026-12-08T14:57:41.935Z",
-    "offReason": "sold out"
+    "lastUsed": "2026-12-08T14:57:41.935Z"
   },
   "thebearhouse-blend-wh": {
     "id": "thebearhouse-blend-wh",
@@ -1915,10 +1913,10 @@
       "sweatshirt"
     ],
     "price": 1299,
-    "sizesInStock": 1,
+    "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHAROH-BK_1.jpg?v=1765273993",
-    "checkedAt": "2026-12-29T03:47:47.823Z",
+    "checkedAt": "2026-12-29T11:44:50.407Z",
     "mrp": 1999,
     "lastUsed": "2026-12-20T09:47:09.756Z",
     "offReason": "sold out"
@@ -1940,7 +1938,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHILIS-DKBR_1.webp?v=1790075570",
-    "checkedAt": "2026-12-29T03:47:47.813Z",
+    "checkedAt": "2026-12-29T11:44:50.398Z",
     "mrp": null,
     "lastUsed": "2026-12-28T12:33:57.576Z"
   },
@@ -1961,7 +1959,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-PHILIS-OW_1.webp?v=1790075078",
-    "checkedAt": "2026-12-29T03:47:47.827Z",
+    "checkedAt": "2026-12-29T11:44:50.417Z",
     "mrp": null,
     "lastUsed": "2026-12-28T12:33:57.576Z"
   },
@@ -1982,7 +1980,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/1_948dd46b-d3e6-41f0-b19c-d157842a82ac.webp?v=1792667603",
-    "checkedAt": "2026-12-29T03:47:47.831Z",
+    "checkedAt": "2026-12-29T11:44:50.421Z",
     "mrp": null
   },
   "thebearhouse-gordon-bk": {
@@ -2002,7 +2000,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/6_1a3632aa-515a-4af6-b800-7db3061917f4.webp?v=1792656367",
-    "checkedAt": "2026-12-29T03:47:47.815Z",
+    "checkedAt": "2026-12-29T11:44:50.400Z",
     "mrp": null
   },
   "thebearhouse-killercroc-gy": {
@@ -2022,7 +2020,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/7_9d4c83cd-e63f-4938-8b0d-b7b033943a57.webp?v=1792667854",
-    "checkedAt": "2026-12-29T03:47:47.811Z",
+    "checkedAt": "2026-12-29T11:44:50.396Z",
     "mrp": null,
     "lastUsed": "2026-12-20T09:47:09.756Z"
   },
@@ -2043,7 +2041,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/7.webp?v=1792666943",
-    "checkedAt": "2026-12-29T03:47:47.829Z",
+    "checkedAt": "2026-12-29T11:44:50.419Z",
     "mrp": null
   },
   "thebearhouse-bricc": {
@@ -2060,10 +2058,10 @@
       "sweatshirt"
     ],
     "price": 1087,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/products/TBH-BRICC-RD_1.jpg?v=1753868640",
-    "checkedAt": "2026-12-29T03:47:47.819Z",
+    "checkedAt": "2026-12-29T11:44:50.403Z",
     "mrp": 2590,
     "lastUsed": "2026-12-05T03:50:28.655Z"
   },
@@ -2084,7 +2082,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CHEKA-MC_1.jpg?v=1753864595",
-    "checkedAt": "2026-12-29T03:47:49.989Z",
+    "checkedAt": "2026-12-29T11:44:52.334Z",
     "mrp": 3299
   },
   "thebearhouse-chaze": {
@@ -2144,7 +2142,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-TALLY-BK1.jpg?v=1753869624",
-    "checkedAt": "2026-12-29T03:47:51.067Z",
+    "checkedAt": "2026-12-29T11:44:53.312Z",
     "mrp": 2495,
     "lastUsed": "2026-12-25T11:10:04.354Z"
   },
@@ -2850,7 +2848,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CORUMA-MC_1.jpg?v=1766475161",
-    "checkedAt": "2026-12-29T03:47:51.063Z",
+    "checkedAt": "2026-12-29T11:44:53.308Z",
     "mrp": 1899,
     "lastUsed": "2026-12-25T11:10:04.354Z"
   },
@@ -2912,7 +2910,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-WOLTA-RD_1.webp?v=1793865911",
-    "checkedAt": "2026-12-29T03:47:51.065Z",
+    "checkedAt": "2026-12-29T11:44:53.310Z",
     "mrp": 2599
   },
   "thebearhouse-lera-gr": {
@@ -3115,7 +3113,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ANDREI-CR_1.jpg?v=1757335859",
-    "checkedAt": "2026-12-29T03:47:52.172Z",
+    "checkedAt": "2026-12-29T11:44:54.303Z",
     "mrp": 1699
   },
   "thebearhouse-armose-pk": {
@@ -3135,7 +3133,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-PK_1.webp?v=1795595690",
-    "checkedAt": "2026-12-29T03:47:52.129Z",
+    "checkedAt": "2026-12-29T11:44:54.270Z",
     "mrp": null
   },
   "thebearhouse-unam": {
@@ -3279,7 +3277,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-PK_1.webp?v=1780061601",
-    "checkedAt": "2026-12-29T03:47:53.192Z",
+    "checkedAt": "2026-12-29T11:44:55.242Z",
     "mrp": null
   },
   "thebearhouse-astron-gr": {
@@ -3299,7 +3297,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-GR_1.webp?v=1780315302",
-    "checkedAt": "2026-12-29T03:47:53.211Z",
+    "checkedAt": "2026-12-29T11:44:55.261Z",
     "mrp": null
   },
   "thebearhouse-astron-yl": {
@@ -3319,7 +3317,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-YL_1.webp?v=1780061835",
-    "checkedAt": "2026-12-29T03:47:53.165Z",
+    "checkedAt": "2026-12-29T11:44:55.221Z",
     "mrp": null
   },
   "thebearhouse-astron-ny": {
@@ -3339,7 +3337,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-NY_1.webp?v=1786518392",
-    "checkedAt": "2026-12-29T03:47:53.197Z",
+    "checkedAt": "2026-12-29T11:44:55.246Z",
     "mrp": null
   },
   "thebearhouse-astron-ltbl": {
@@ -3359,7 +3357,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-LTBL_1.webp?v=1782288357",
-    "checkedAt": "2026-12-29T03:47:53.173Z",
+    "checkedAt": "2026-12-29T11:44:55.227Z",
     "mrp": null
   },
   "thebearhouse-astron-pl": {
@@ -3379,7 +3377,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-PL_1.webp?v=1780315427",
-    "checkedAt": "2026-12-29T03:47:53.155Z",
+    "checkedAt": "2026-12-29T11:44:55.208Z",
     "mrp": null
   },
   "thebearhouse-astron-bg": {
@@ -3399,7 +3397,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-BG_1.webp?v=1780315134",
-    "checkedAt": "2026-12-29T03:47:53.160Z",
+    "checkedAt": "2026-12-29T11:44:55.213Z",
     "mrp": null
   },
   "thebearhouse-astron-bk": {
@@ -3419,7 +3417,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-BK_1.webp?v=1786695957",
-    "checkedAt": "2026-12-29T03:47:53.178Z",
+    "checkedAt": "2026-12-29T11:44:55.231Z",
     "mrp": null
   },
   "thebearhouse-astron-or": {
@@ -3439,7 +3437,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-OR_1.webp?v=1780061313",
-    "checkedAt": "2026-12-29T03:47:53.175Z",
+    "checkedAt": "2026-12-29T11:44:55.229Z",
     "mrp": null
   },
   "thebearhouse-astrat-bg": {
@@ -3480,7 +3478,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-RAIL-OW_1.webp?v=1783072214",
-    "checkedAt": "2026-12-29T03:47:54.206Z",
+    "checkedAt": "2026-12-29T11:44:56.250Z",
     "lastUsed": "2026-12-21T11:17:15.582Z",
     "mrp": 1899
   },
@@ -3501,7 +3499,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/1_5685e4d9-4009-447a-ac6e-312b38f6fe72.jpg?v=1753864339",
-    "checkedAt": "2026-12-29T03:47:54.216Z",
+    "checkedAt": "2026-12-29T11:44:56.261Z",
     "lastUsed": "2026-12-17T03:50:01.626Z",
     "mrp": 2599
   },
@@ -3522,7 +3520,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-MIFROA-BL_2.jpg?v=1783410709",
-    "checkedAt": "2026-12-29T03:47:54.204Z",
+    "checkedAt": "2026-12-29T11:44:56.248Z",
     "mrp": 1699,
     "lastUsed": "2026-12-17T03:50:01.626Z"
   },
@@ -3626,7 +3624,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-BG_1.webp?v=1795601177",
-    "checkedAt": "2026-12-29T03:47:54.202Z",
+    "checkedAt": "2026-12-29T11:44:56.223Z",
     "mrp": null
   },
   "thebearhouse-asiat-tl": {
@@ -3646,7 +3644,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-ASIAT-TL_1.jpg?v=1772520242",
-    "checkedAt": "2026-12-29T03:47:55.333Z",
+    "checkedAt": "2026-12-29T11:44:57.244Z",
     "mrp": 1499,
     "lastUsed": "2026-12-11T03:48:38.649Z"
   },
@@ -3667,7 +3665,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-TARAKAN-PC__1.jpg?v=1775137296",
-    "checkedAt": "2026-12-29T03:47:55.331Z",
+    "checkedAt": "2026-12-29T11:44:57.242Z",
     "mrp": 1499,
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
@@ -3688,7 +3686,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-QORTOG-BL_1.jpg?v=1770717540",
-    "checkedAt": "2026-12-29T03:47:55.340Z",
+    "checkedAt": "2026-12-29T11:44:57.250Z",
     "mrp": 1499,
     "lastUsed": "2026-12-14T20:05:54.027Z"
   },
@@ -3709,7 +3707,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SARGASO-GR_1.jpg?v=1771315354",
-    "checkedAt": "2026-12-29T03:47:55.335Z",
+    "checkedAt": "2026-12-29T11:44:57.246Z",
     "mrp": 1499,
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
@@ -3730,7 +3728,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-THRUM-MR__1.jpg?v=1775135740",
-    "checkedAt": "2026-12-29T03:47:55.329Z",
+    "checkedAt": "2026-12-29T11:44:57.240Z",
     "mrp": 1999
   },
   "thebearhouse-spire-bk": {
@@ -3750,7 +3748,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SPIRE-BK-M_1.jpg?v=1768288109",
-    "checkedAt": "2026-12-29T03:47:55.348Z",
+    "checkedAt": "2026-12-29T11:44:57.275Z",
     "mrp": 1999,
     "lastUsed": "2026-12-11T03:48:38.649Z"
   },
@@ -3791,7 +3789,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WILHE-RD_1.jpg?v=1767952240",
-    "checkedAt": "2026-12-29T03:47:55.352Z",
+    "checkedAt": "2026-12-29T11:44:57.280Z",
     "mrp": 1499
   },
   "thebearhouse-markos-gr": {
@@ -3811,7 +3809,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MARKOS-GR_1.jpg?v=1767951789",
-    "checkedAt": "2026-12-29T03:47:55.356Z",
+    "checkedAt": "2026-12-29T11:44:57.284Z",
     "mrp": 1499,
     "lastUsed": "2026-12-11T03:48:38.649Z"
   },
@@ -3852,7 +3850,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-CELTIC-PL_1.jpg?v=1768634263",
-    "checkedAt": "2026-12-29T03:47:55.344Z",
+    "checkedAt": "2026-12-29T11:44:57.258Z",
     "mrp": 1499
   },
   "thebearhouse-ojos-br": {
@@ -3872,7 +3870,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-OJOS-BR_1.jpg?v=1767860452",
-    "checkedAt": "2026-12-29T03:47:55.358Z",
+    "checkedAt": "2026-12-29T11:44:57.305Z",
     "mrp": 1499
   },
   "thebearhouse-sibuyan-bg": {
@@ -3892,7 +3890,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SIBUYAN-BG_1.jpg?v=1767952847",
-    "checkedAt": "2026-12-29T03:47:55.350Z",
+    "checkedAt": "2026-12-29T11:44:57.277Z",
     "mrp": 1499
   },
   "thebearhouse-nuuk-ol": {
@@ -3912,7 +3910,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-NUUK-OL_1.jpg?v=1767860236",
-    "checkedAt": "2026-12-29T03:47:55.360Z",
+    "checkedAt": "2026-12-29T11:44:57.307Z",
     "mrp": 1499
   },
   "thebearhouse-spill": {
@@ -3992,7 +3990,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SAKAH-WH_1.jpg?v=1767952027",
-    "checkedAt": "2026-12-29T03:47:55.354Z",
+    "checkedAt": "2026-12-29T11:44:57.282Z",
     "mrp": 1499
   },
   "thebearhouse-thrum-bk": {
@@ -4012,7 +4010,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-THRUM-BK__1.jpg?v=1776334951",
-    "checkedAt": "2026-12-29T03:47:55.331Z",
+    "checkedAt": "2026-12-29T11:44:57.242Z",
     "mrp": 1999,
     "offReason": "sold out"
   },
@@ -4033,7 +4031,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-QUAND-BG_1.jpg?v=1762252839",
-    "checkedAt": "2026-12-29T03:47:55.370Z",
+    "checkedAt": "2026-12-29T11:44:57.316Z",
     "mrp": 1999
   },
   "thebearhouse-palix-bk": {
@@ -4074,7 +4072,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-GIZA-GY_1_1aeba042-38da-408c-8873-404c193b99a6.jpg?v=1760077984",
-    "checkedAt": "2026-12-29T03:47:55.395Z",
+    "checkedAt": "2026-12-29T11:44:57.343Z",
     "mrp": 1999
   },
   "thebearhouse-sing": {
@@ -4094,7 +4092,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-SING-PL_1.jpg?v=1761636133",
-    "checkedAt": "2026-12-29T03:47:55.389Z",
+    "checkedAt": "2026-12-29T11:44:57.335Z",
     "mrp": 1999
   },
   "thebearhouse-bril-cr": {
@@ -4114,7 +4112,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-BRIL-CR_1.jpg?v=1769685718",
-    "checkedAt": "2026-12-29T03:47:55.342Z",
+    "checkedAt": "2026-12-29T11:44:57.256Z",
     "mrp": 1999,
     "lastUsed": "2026-12-04T04:53:21.551Z"
   },
@@ -4135,7 +4133,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-STERO-CR_1.jpg?v=1762246776",
-    "checkedAt": "2026-12-29T03:47:55.380Z",
+    "checkedAt": "2026-12-29T11:44:57.324Z",
     "mrp": 1999
   },
   "thebearhouse-coast": {
@@ -4175,7 +4173,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WANT-GY_1.jpg?v=1761650415",
-    "checkedAt": "2026-12-29T03:47:55.387Z",
+    "checkedAt": "2026-12-29T11:44:57.333Z",
     "mrp": 1999
   },
   "thebearhouse-wave": {
@@ -4195,7 +4193,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WAVE-BG_1.jpg?v=1761630956",
-    "checkedAt": "2026-12-29T03:47:55.391Z",
+    "checkedAt": "2026-12-29T11:44:57.337Z",
     "mrp": 1999
   },
   "thebearhouse-ryol": {
@@ -4215,7 +4213,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-RYOL-GY_1_29be6e09-3775-4c1f-80de-a2e7a540a8f9.jpg?v=1758891037",
-    "checkedAt": "2026-12-29T03:47:55.401Z",
+    "checkedAt": "2026-12-29T11:44:57.349Z",
     "mrp": 1999
   },
   "thebearhouse-lorin": {
@@ -4235,7 +4233,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DSC05002.jpg?v=1762334294",
-    "checkedAt": "2026-12-29T03:47:55.376Z",
+    "checkedAt": "2026-12-29T11:44:57.320Z",
     "mrp": 1999
   },
   "thebearhouse-taxus-bk": {
@@ -4296,7 +4294,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MALI-BL_1.jpg?v=1770719579",
-    "checkedAt": "2026-12-29T03:47:55.338Z",
+    "checkedAt": "2026-12-29T11:44:57.248Z",
     "mrp": 1499
   },
   "thebearhouse-lerom": {
@@ -4316,7 +4314,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-LEROM-GY_1.jpg?v=1762252633",
-    "checkedAt": "2026-12-29T03:47:55.374Z",
+    "checkedAt": "2026-12-29T11:44:57.318Z",
     "mrp": 1999
   },
   "thebearhouse-molo": {
@@ -4336,7 +4334,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MOLO-OL_1.jpg?v=1761651391",
-    "checkedAt": "2026-12-29T03:47:55.383Z",
+    "checkedAt": "2026-12-29T11:44:57.328Z",
     "mrp": 1999
   },
   "thebearhouse-toyam": {
@@ -4394,12 +4392,11 @@
       "oversized-tee"
     ],
     "price": 1599,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-ALMO-CR_1.jpg?v=1761286756",
-    "checkedAt": "2026-12-29T03:47:55.395Z",
-    "mrp": 1999,
-    "offReason": "sold out"
+    "checkedAt": "2026-12-29T11:44:57.341Z",
+    "mrp": 1999
   },
   "thebearhouse-cayo-1": {
     "id": "thebearhouse-cayo-1",
@@ -4418,7 +4415,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-CAYO-CR_1.jpg?v=1759138967",
-    "checkedAt": "2026-12-29T03:47:55.397Z",
+    "checkedAt": "2026-12-29T11:44:57.345Z",
     "mrp": 1999
   },
   "thebearhouse-spoy": {
@@ -4438,7 +4435,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SPOY_2.jpg?v=1762334131",
-    "checkedAt": "2026-12-29T03:47:55.403Z",
+    "checkedAt": "2026-12-29T11:44:57.351Z",
     "mrp": 1999
   },
   "thebearhouse-carbonne-bk": {
@@ -4458,7 +4455,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-BK-32_1.webp?v=1788939250",
-    "checkedAt": "2026-12-29T03:47:56.396Z",
+    "checkedAt": "2026-12-29T11:44:58.281Z",
     "mrp": 2599,
     "lastUsed": "2026-12-26T10:40:14.092Z"
   },
@@ -4479,7 +4476,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-BR-32_1.webp?v=1788938917",
-    "checkedAt": "2026-12-29T03:47:56.400Z",
+    "checkedAt": "2026-12-29T11:44:58.285Z",
     "mrp": 2599,
     "lastUsed": "2026-12-05T03:50:28.655Z"
   },
@@ -4500,7 +4497,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-BG-32_1.webp?v=1788938053",
-    "checkedAt": "2026-12-29T03:47:56.398Z",
+    "checkedAt": "2026-12-29T11:44:58.283Z",
     "mrp": 2599,
     "lastUsed": "2026-12-17T10:38:25.409Z"
   },
@@ -4521,7 +4518,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CARBONNE-OL-32_1.webp?v=1788939085",
-    "checkedAt": "2026-12-29T03:47:56.394Z",
+    "checkedAt": "2026-12-29T11:44:58.279Z",
     "mrp": 2599,
     "lastUsed": "2026-12-18T10:07:44.214Z"
   },
@@ -4542,7 +4539,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-SCOVE-OL_1.jpg?v=1776664985",
-    "checkedAt": "2026-12-29T03:47:56.402Z",
+    "checkedAt": "2026-12-29T11:44:58.287Z",
     "mrp": 2799,
     "lastUsed": "2026-11-30T03:49:19.008Z"
   },
@@ -4563,7 +4560,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-SARA-GY_1.jpg?v=1757335119",
-    "checkedAt": "2026-12-29T03:47:56.404Z",
+    "checkedAt": "2026-12-29T11:44:58.289Z",
     "mrp": 1699,
     "lastUsed": "2026-12-26T10:40:14.092Z"
   },
@@ -4581,10 +4578,10 @@
       "cargo"
     ],
     "price": 1689,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-HARLOW-DKBR_2.jpg?v=1784113895",
-    "checkedAt": "2026-12-29T03:47:56.410Z",
+    "checkedAt": "2026-12-29T11:44:58.296Z",
     "mrp": 2599,
     "lastUsed": "2026-12-26T10:40:14.092Z"
   },
@@ -4605,7 +4602,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-CANBE-GY_1.jpg?v=1776665184",
-    "checkedAt": "2026-12-29T03:47:56.418Z",
+    "checkedAt": "2026-12-29T11:44:58.303Z",
     "mrp": 2799,
     "offReason": "sold out"
   },
@@ -4626,7 +4623,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-DINBE-BK_1.jpg?v=1763027284",
-    "checkedAt": "2026-12-29T03:47:56.418Z",
+    "checkedAt": "2026-12-29T11:44:58.303Z",
     "mrp": 2799
   },
   "thebearhouse-athen": {
@@ -4646,7 +4643,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-ATHEN-BG_1.jpg?v=1763027126",
-    "checkedAt": "2026-12-29T03:47:56.416Z",
+    "checkedAt": "2026-12-29T11:44:58.301Z",
     "mrp": 2799
   },
   "thebearhouse-zagry-bl": {
@@ -4707,7 +4704,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-ELYRA-LB1.webp?v=1785304433",
-    "checkedAt": "2026-12-29T03:47:57.422Z",
+    "checkedAt": "2026-12-29T11:44:59.226Z",
     "mrp": 2299,
     "lastUsed": "2026-12-27T10:45:47.273Z"
   },
@@ -4728,7 +4725,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-KELRA-MB_2.jpg?v=1784113364",
-    "checkedAt": "2026-12-29T03:47:57.424Z",
+    "checkedAt": "2026-12-29T11:44:59.228Z",
     "mrp": 2599,
     "lastUsed": "2026-12-27T10:45:47.273Z"
   },
@@ -4749,7 +4746,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-HAREO-MB_2.jpg?v=1784113068",
-    "checkedAt": "2026-12-29T03:47:57.426Z",
+    "checkedAt": "2026-12-29T11:44:59.230Z",
     "mrp": 2599,
     "lastUsed": "2026-12-23T10:59:56.870Z"
   },
@@ -4767,10 +4764,10 @@
       "jeans"
     ],
     "price": 1494,
-    "sizesInStock": 4,
+    "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-SLEET-MB_2.jpg?v=1784111325",
-    "checkedAt": "2026-12-29T03:47:57.430Z",
+    "checkedAt": "2026-12-29T11:44:59.234Z",
     "mrp": 2299,
     "lastUsed": "2026-12-27T10:45:47.273Z"
   },
@@ -4791,7 +4788,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-WAVEL-MB_2.jpg?v=1780905993",
-    "checkedAt": "2026-12-29T03:47:57.432Z",
+    "checkedAt": "2026-12-29T11:44:59.236Z",
     "mrp": 2599,
     "lastUsed": "2026-12-16T14:58:49.436Z"
   },
@@ -4812,7 +4809,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-TALON-BL_1.webp?v=1787728986",
-    "checkedAt": "2026-12-29T03:47:58.702Z",
+    "checkedAt": "2026-12-29T11:45:00.311Z",
     "mrp": 2299,
     "lastUsed": "2026-12-15T03:50:11.890Z"
   },
@@ -4854,7 +4851,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LOOPER-MT-32_1.webp?v=1785309119",
-    "checkedAt": "2026-12-29T03:47:58.694Z",
+    "checkedAt": "2026-12-29T11:45:00.303Z",
     "mrp": 2599,
     "lastUsed": "2026-12-15T03:50:11.890Z"
   },
@@ -4875,7 +4872,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-TALON-OL_1.webp?v=1787729350",
-    "checkedAt": "2026-12-29T03:47:58.698Z",
+    "checkedAt": "2026-12-29T11:45:00.307Z",
     "mrp": 2299,
     "lastUsed": "2026-12-21T03:50:37.915Z"
   },
@@ -4896,7 +4893,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LOOPER-BG-32_1.webp?v=1785151576",
-    "checkedAt": "2026-12-29T03:47:58.696Z",
+    "checkedAt": "2026-12-29T11:45:00.305Z",
     "mrp": 2599,
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
@@ -4937,7 +4934,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LOOPER-NY-32_1.webp?v=1785152309",
-    "checkedAt": "2026-12-29T03:47:58.690Z",
+    "checkedAt": "2026-12-29T11:45:00.299Z",
     "mrp": 2599,
     "lastUsed": "2026-12-14T20:05:54.027Z"
   },
@@ -4955,10 +4952,10 @@
       "trouser"
     ],
     "price": 1494,
-    "sizesInStock": 7,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BRINJ-NY_1.webp?v=1789026701",
-    "checkedAt": "2026-12-29T03:47:58.706Z",
+    "checkedAt": "2026-12-29T11:45:00.315Z",
     "mrp": 2299,
     "lastUsed": "2026-11-29T04:53:24.381Z"
   },
@@ -4976,10 +4973,10 @@
       "trouser"
     ],
     "price": 1494,
-    "sizesInStock": 7,
+    "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BRINJ-CR_1.webp?v=1789026408",
-    "checkedAt": "2026-12-29T03:47:58.700Z",
+    "checkedAt": "2026-12-29T11:45:00.309Z",
     "mrp": 2299,
     "lastUsed": "2026-12-21T03:50:37.915Z"
   },
@@ -5000,7 +4997,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LEDGE-NY_1.webp?v=1788876114",
-    "checkedAt": "2026-12-29T03:47:58.723Z",
+    "checkedAt": "2026-12-29T11:45:00.332Z",
     "mrp": 2599
   },
   "thebearhouse-poise-ny": {
@@ -5037,10 +5034,10 @@
       "trouser"
     ],
     "price": 2079,
-    "sizesInStock": 6,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-ZIMB-NY_1.webp?v=1786432580",
-    "checkedAt": "2026-12-29T03:47:58.715Z",
+    "checkedAt": "2026-12-29T11:45:00.323Z",
     "mrp": 2599,
     "lastUsed": "2026-12-01T03:48:24.675Z"
   },
@@ -5099,10 +5096,10 @@
       "trouser"
     ],
     "price": 1494,
-    "sizesInStock": 7,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NIVAL-GY_1.webp?v=1780308115",
-    "checkedAt": "2026-12-29T03:47:58.692Z",
+    "checkedAt": "2026-12-29T11:45:00.301Z",
     "mrp": 2299,
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
@@ -5185,7 +5182,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LUDEK-BL_1.webp?v=1786431092",
-    "checkedAt": "2026-12-29T03:47:58.743Z",
+    "checkedAt": "2026-12-29T11:45:00.414Z",
     "mrp": 1699,
     "lastUsed": "2026-12-21T11:17:15.582Z"
   },
@@ -5203,10 +5200,10 @@
       "trouser"
     ],
     "price": 2079,
-    "sizesInStock": 6,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-LEDGE-GY_1.webp?v=1788875501",
-    "checkedAt": "2026-12-29T03:47:58.709Z",
+    "checkedAt": "2026-12-29T11:45:00.317Z",
     "mrp": 2599
   },
   "thebearhouse-aurel-bl": {
@@ -5226,7 +5223,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-AUREL-BL_1.webp?v=1786528557",
-    "checkedAt": "2026-12-29T03:47:58.727Z",
+    "checkedAt": "2026-12-29T11:45:00.336Z",
     "mrp": 1699,
     "lastUsed": "2026-12-21T03:50:37.915Z"
   },
@@ -5346,9 +5343,9 @@
     ],
     "price": 979,
     "sizesInStock": 6,
-    "inStock": false,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SUSAK-GR_1.jpg?v=1753865382",
-    "checkedAt": "2026-12-23T10:59:28.264Z",
+    "checkedAt": "2026-12-29T11:45:00.446Z",
     "mrp": 2799
   },
   "thebearhouse-zyren-br": {
@@ -5388,7 +5385,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-REHAN-BK_1.webp?v=1780664140",
-    "checkedAt": "2026-12-29T03:47:58.749Z",
+    "checkedAt": "2026-12-29T11:45:00.420Z",
     "mrp": 1899,
     "lastUsed": "2026-12-04T04:54:01.333Z"
   },
@@ -5595,7 +5592,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-AURYN-BK_1.webp?v=1786430481",
-    "checkedAt": "2026-12-29T03:47:58.768Z",
+    "checkedAt": "2026-12-29T11:45:00.441Z",
     "mrp": 1699
   },
   "thebearhouse-niokai-br": {
@@ -6110,7 +6107,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NISABA-BK_1.webp?v=1795260743",
-    "checkedAt": "2026-12-29T03:47:48.960Z"
+    "checkedAt": "2026-12-29T11:44:51.368Z"
   },
   "thebearhouse-camila-bg": {
     "id": "thebearhouse-camila-bg",
@@ -6130,7 +6127,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-CAMILA-BG_1.webp?v=1794026296",
-    "checkedAt": "2026-12-29T03:47:48.962Z",
+    "checkedAt": "2026-12-29T11:44:51.371Z",
     "lastUsed": "2026-12-15T23:54:15.121Z"
   },
   "thebearhouse-swt-camila-dkol": {
@@ -6151,7 +6148,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-CAMILA-DKOL_1.webp?v=1793944897",
-    "checkedAt": "2026-12-29T03:47:48.964Z"
+    "checkedAt": "2026-12-29T11:44:51.373Z"
   },
   "thebearhouse-amarsin-br": {
     "id": "thebearhouse-amarsin-br",
@@ -6171,7 +6168,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-AMARSIN-BR_1.webp?v=1793942893",
-    "checkedAt": "2026-12-29T03:47:48.966Z",
+    "checkedAt": "2026-12-29T11:44:51.375Z",
     "lastUsed": "2026-12-09T03:50:48.503Z"
   },
   "thebearhouse-anubis-bk": {
@@ -6192,7 +6189,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ANUBIS-BK_1.webp?v=1793873947",
-    "checkedAt": "2026-12-29T03:47:48.967Z",
+    "checkedAt": "2026-12-29T11:44:51.377Z",
     "offReason": "sold out"
   },
   "thebearhouse-amarsin-tl": {
@@ -6210,10 +6207,10 @@
     ],
     "price": 2599,
     "mrp": null,
-    "sizesInStock": 6,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-AMARSIN-TL_1.webp?v=1793871134",
-    "checkedAt": "2026-12-29T03:47:48.967Z"
+    "checkedAt": "2026-12-29T11:44:51.377Z"
   },
   "thebearhouse-nanna-gy": {
     "id": "thebearhouse-nanna-gy",
@@ -6233,7 +6230,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NANNA-GY_1.webp?v=1793869865",
-    "checkedAt": "2026-12-29T03:47:48.969Z",
+    "checkedAt": "2026-12-29T11:44:51.380Z",
     "lastUsed": "2026-12-19T09:41:28.081Z"
   },
   "thebearhouse-porfirio-rd": {
@@ -6254,7 +6251,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-PORFIRIO-RD_1.webp?v=1793855013",
-    "checkedAt": "2026-12-29T03:47:48.972Z"
+    "checkedAt": "2026-12-29T11:44:51.382Z"
   },
   "thebearhouse-porfirio-bl": {
     "id": "thebearhouse-porfirio-bl",
@@ -6274,7 +6271,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-PORFIRIO-BL_1.webp?v=1793854615",
-    "checkedAt": "2026-12-29T03:47:48.974Z"
+    "checkedAt": "2026-12-29T11:44:51.383Z"
   },
   "thebearhouse-rames-bk": {
     "id": "thebearhouse-rames-bk",
@@ -6294,7 +6291,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-BK_1.webp?v=1793853928",
-    "checkedAt": "2026-12-29T03:47:48.976Z",
+    "checkedAt": "2026-12-29T11:44:51.385Z",
     "lastUsed": "2026-11-29T12:42:20.318Z"
   },
   "thebearhouse-rames-pl": {
@@ -6315,7 +6312,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-PL_1.webp?v=1793795349",
-    "checkedAt": "2026-12-29T03:47:48.978Z",
+    "checkedAt": "2026-12-29T11:44:51.388Z",
     "lastUsed": "2026-12-15T23:54:15.121Z"
   },
   "thebearhouse-rames-tl": {
@@ -6336,7 +6333,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-TL_1.webp?v=1793783699",
-    "checkedAt": "2026-12-29T03:47:48.980Z",
+    "checkedAt": "2026-12-29T11:44:51.390Z",
     "lastUsed": "2026-12-19T09:41:28.081Z"
   },
   "thebearhouse-rames-ow": {
@@ -6357,7 +6354,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-OW_1.webp?v=1793766554",
-    "checkedAt": "2026-12-29T03:47:48.982Z",
+    "checkedAt": "2026-12-29T11:44:51.392Z",
     "lastUsed": "2026-12-23T03:56:02.581Z"
   },
   "thebearhouse-diaz-bk": {
@@ -6375,10 +6372,10 @@
     ],
     "price": 2799,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-DIAZ-BK_1.webp?v=1793702139",
-    "checkedAt": "2026-12-29T03:47:48.985Z"
+    "checkedAt": "2026-12-29T11:44:51.394Z"
   },
   "thebearhouse-ximena-ol": {
     "id": "thebearhouse-ximena-ol",
@@ -6398,7 +6395,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-XIMENA-OL_1.webp?v=1793699533",
-    "checkedAt": "2026-12-29T03:47:48.987Z",
+    "checkedAt": "2026-12-29T11:44:51.396Z",
     "lastUsed": "2026-12-15T23:54:15.121Z"
   },
   "thebearhouse-selena-ny": {
@@ -6419,7 +6416,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-SELENA-NY_1.webp?v=1793698867",
-    "checkedAt": "2026-12-29T03:47:48.990Z"
+    "checkedAt": "2026-12-29T11:44:51.398Z"
   },
   "thebearhouse-rames-br": {
     "id": "thebearhouse-rames-br",
@@ -6439,7 +6436,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RAMES-BR_1.webp?v=1793698186",
-    "checkedAt": "2026-12-29T03:47:48.992Z"
+    "checkedAt": "2026-12-29T11:44:51.400Z"
   },
   "thebearhouse-porfirio-ow": {
     "id": "thebearhouse-porfirio-ow",
@@ -6459,7 +6456,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-PORFIRIO-OW_1.webp?v=1793696740",
-    "checkedAt": "2026-12-29T03:47:48.994Z"
+    "checkedAt": "2026-12-29T11:44:51.402Z"
   },
   "thebearhouse-balam-bk": {
     "id": "thebearhouse-balam-bk",
@@ -6479,7 +6476,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-BALAM-BK_1.webp?v=1793695907",
-    "checkedAt": "2026-12-29T03:47:48.996Z"
+    "checkedAt": "2026-12-29T11:44:51.404Z"
   },
   "thebearhouse-alejandro-dkol": {
     "id": "thebearhouse-alejandro-dkol",
@@ -6499,7 +6496,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ALEJANDRO-DKOL_1.webp?v=1793692490",
-    "checkedAt": "2026-12-29T03:47:48.998Z",
+    "checkedAt": "2026-12-29T11:44:51.406Z",
     "lastUsed": "2026-12-23T03:56:02.581Z"
   },
   "thebearhouse-adad-ol": {
@@ -6520,7 +6517,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ADAD-OL_1.webp?v=1793690529",
-    "checkedAt": "2026-12-29T03:47:49.000Z",
+    "checkedAt": "2026-12-29T11:44:51.408Z",
     "lastUsed": "2026-12-19T09:41:28.081Z"
   },
   "thebearhouse-narmer-gr": {
@@ -6541,7 +6538,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-GR_1.webp?v=1793686982",
-    "checkedAt": "2026-12-29T03:47:49.002Z"
+    "checkedAt": "2026-12-29T11:44:51.410Z"
   },
   "thebearhouse-narmer-dsbl": {
     "id": "thebearhouse-narmer-dsbl",
@@ -6561,7 +6558,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-DSBL_1.webp?v=1793686605",
-    "checkedAt": "2026-12-29T03:47:49.003Z",
+    "checkedAt": "2026-12-29T11:44:51.412Z",
     "lastUsed": "2026-12-03T03:20:52.947Z"
   },
   "thebearhouse-narmer-bk": {
@@ -6582,7 +6579,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-BK_1.webp?v=1793686361",
-    "checkedAt": "2026-12-29T03:47:49.005Z"
+    "checkedAt": "2026-12-29T11:44:51.414Z"
   },
   "thebearhouse-narmer-bg": {
     "id": "thebearhouse-narmer-bg",
@@ -6602,7 +6599,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NARMER-BG_1.webp?v=1793685873",
-    "checkedAt": "2026-12-29T03:47:49.008Z"
+    "checkedAt": "2026-12-29T11:44:51.416Z"
   },
   "thebearhouse-juan-ny": {
     "id": "thebearhouse-juan-ny",
@@ -6622,7 +6619,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-JUAN-NY_1_af731b2e-ebfd-442f-bfb5-214a8ba53259.webp?v=1793424507",
-    "checkedAt": "2026-12-29T03:47:49.010Z"
+    "checkedAt": "2026-12-29T11:44:51.418Z"
   },
   "thebearhouse-nisaba-br": {
     "id": "thebearhouse-nisaba-br",
@@ -6642,7 +6639,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-NISABA-BR_1.webp?v=1793269764",
-    "checkedAt": "2026-12-29T03:47:49.012Z",
+    "checkedAt": "2026-12-29T11:44:51.420Z",
     "lastUsed": "2026-11-29T12:42:20.318Z"
   },
   "thebearhouse-benito-br": {
@@ -6663,7 +6660,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-BENITO-BR_1.webp?v=1793268610",
-    "checkedAt": "2026-12-29T03:47:49.013Z",
+    "checkedAt": "2026-12-29T11:44:51.422Z",
     "lastUsed": "2026-12-23T03:56:02.581Z"
   },
   "thebearhouse-swt-lugal-bk": {
@@ -6684,7 +6681,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-LUGAL-BK_1.webp?v=1793268068",
-    "checkedAt": "2026-12-29T03:47:49.015Z",
+    "checkedAt": "2026-12-29T11:44:51.424Z",
     "lastUsed": "2026-12-09T03:50:48.503Z"
   },
   "thebearhouse-horus-ol": {
@@ -6705,7 +6702,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-OL_1.webp?v=1793008141",
-    "checkedAt": "2026-12-29T03:47:49.017Z"
+    "checkedAt": "2026-12-29T11:44:51.426Z"
   },
   "thebearhouse-horus-br": {
     "id": "thebearhouse-horus-br",
@@ -6725,7 +6722,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-BR_1.webp?v=1793007931",
-    "checkedAt": "2026-12-29T03:47:49.019Z"
+    "checkedAt": "2026-12-29T11:44:51.428Z"
   },
   "thebearhouse-horus-bk": {
     "id": "thebearhouse-horus-bk",
@@ -6745,7 +6742,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-BK_1.webp?v=1793007800",
-    "checkedAt": "2026-12-29T03:47:49.021Z"
+    "checkedAt": "2026-12-29T11:44:51.430Z"
   },
   "thebearhouse-swt-horus-ow": {
     "id": "thebearhouse-swt-horus-ow",
@@ -6765,7 +6762,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-HORUS-OW_1.webp?v=1793007383",
-    "checkedAt": "2026-12-29T03:47:49.023Z"
+    "checkedAt": "2026-12-29T11:44:51.432Z"
   },
   "thebearhouse-cardenas-tl": {
     "id": "thebearhouse-cardenas-tl",
@@ -6785,7 +6782,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-CARDENAS-TL_1.webp?v=1792996614",
-    "checkedAt": "2026-12-29T03:47:49.025Z"
+    "checkedAt": "2026-12-29T11:44:51.434Z"
   },
   "thebearhouse-jone-ol": {
     "id": "thebearhouse-jone-ol",
@@ -6805,7 +6802,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-JONE-PL_1.webp?v=1792995446",
-    "checkedAt": "2026-12-29T03:47:49.027Z"
+    "checkedAt": "2026-12-29T11:44:51.436Z"
   },
   "thebearhouse-jone-gr": {
     "id": "thebearhouse-jone-gr",
@@ -6825,7 +6822,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-JONE-GR_1.webp?v=1792661206",
-    "checkedAt": "2026-12-29T03:47:49.029Z"
+    "checkedAt": "2026-12-29T11:44:51.438Z"
   },
   "thebearhouse-thoth-ny": {
     "id": "thebearhouse-thoth-ny",
@@ -6845,7 +6842,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-THOTH-NY_1_0faaf464-71b0-4120-855c-ae6bf4542c0f.webp?v=1792392224",
-    "checkedAt": "2026-12-29T03:47:49.031Z"
+    "checkedAt": "2026-12-29T11:44:51.440Z"
   },
   "thebearhouse-rimsin-gr": {
     "id": "thebearhouse-rimsin-gr",
@@ -6865,7 +6862,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-RIMSIN-GR_1.webp?v=1792134119",
-    "checkedAt": "2026-12-29T03:47:49.033Z"
+    "checkedAt": "2026-12-29T11:44:51.442Z"
   },
   "thebearhouse-thoth-ow": {
     "id": "thebearhouse-thoth-ow",
@@ -6925,7 +6922,7 @@
     "sizesInStock": 5,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/LUX-SOLANE-BK_1.jpg?v=1757343228",
-    "checkedAt": "2026-12-29T03:48:00.736Z",
+    "checkedAt": "2026-12-29T11:45:02.317Z",
     "offReason": "₹3199 is over the ₹2999 cap"
   },
   "thebearhouse-minosa": {
@@ -6966,7 +6963,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-KROLO-GY_6.jpg?v=1789731544",
-    "checkedAt": "2026-12-29T03:48:00.734Z",
+    "checkedAt": "2026-12-29T11:45:02.315Z",
     "lastUsed": "2026-12-12T03:48:27.333Z"
   },
   "thebearhouse-krolo-ny": {
@@ -6987,7 +6984,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-KROLO-NY_6.jpg?v=1789731134",
-    "checkedAt": "2026-12-29T03:48:00.731Z",
+    "checkedAt": "2026-12-29T11:45:02.313Z",
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
   "thebearhouse-woofy-gr": {
@@ -7008,7 +7005,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WOOFY-GR_1.webp?v=1791524476",
-    "checkedAt": "2026-12-29T03:47:55.327Z"
+    "checkedAt": "2026-12-29T11:44:57.238Z"
   },
   "thebearhouse-woofy-or": {
     "id": "thebearhouse-woofy-or",
@@ -7028,7 +7025,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-WOOFY-OR_1.webp?v=1791525310",
-    "checkedAt": "2026-12-29T03:47:55.325Z"
+    "checkedAt": "2026-12-29T11:44:57.236Z"
   },
   "thebearhouse-fiod-bk": {
     "id": "thebearhouse-fiod-bk",
@@ -7109,7 +7106,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-VICENTE-BK_1.webp?v=1795691662",
-    "checkedAt": "2026-12-29T03:47:48.954Z",
+    "checkedAt": "2026-12-29T11:44:51.361Z",
     "lastUsed": "2026-12-23T03:56:02.581Z"
   },
   "thebearhouse-sharru-bg": {
@@ -7130,7 +7127,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-SHARRU-BG_1.webp?v=1795690563",
-    "checkedAt": "2026-12-29T03:47:48.956Z",
+    "checkedAt": "2026-12-29T11:44:51.364Z",
     "lastUsed": "2026-12-12T19:00:19.511Z"
   },
   "thebearhouse-alejandro-ny": {
@@ -7151,7 +7148,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWT-ALEJANDRO-NY_1.webp?v=1795685164",
-    "checkedAt": "2026-12-29T03:47:48.958Z",
+    "checkedAt": "2026-12-29T11:44:51.366Z",
     "lastUsed": "2026-12-12T19:00:19.511Z"
   },
   "thebearhouse-compass": {
@@ -7192,7 +7189,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-BG_1.webp?v=1795629916",
-    "checkedAt": "2026-12-29T03:47:52.143Z"
+    "checkedAt": "2026-12-29T11:44:54.286Z"
   },
   "thebearhouse-armose-bl": {
     "id": "thebearhouse-armose-bl",
@@ -7209,10 +7206,10 @@
     ],
     "price": 2499,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-BL_1.webp?v=1795630136",
-    "checkedAt": "2026-12-29T03:47:52.139Z"
+    "checkedAt": "2026-12-29T11:44:54.282Z"
   },
   "thebearhouse-armose-br": {
     "id": "thebearhouse-armose-br",
@@ -7232,7 +7229,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-BR_1.webp?v=1795630332",
-    "checkedAt": "2026-12-29T03:47:52.127Z"
+    "checkedAt": "2026-12-29T11:44:54.268Z"
   },
   "thebearhouse-armose-gr": {
     "id": "thebearhouse-armose-gr",
@@ -7252,7 +7249,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-GR_1.webp?v=1795630457",
-    "checkedAt": "2026-12-29T03:47:52.135Z"
+    "checkedAt": "2026-12-29T11:44:54.277Z"
   },
   "thebearhouse-armose-gy": {
     "id": "thebearhouse-armose-gy",
@@ -7272,7 +7269,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-GY_1.webp?v=1795630605",
-    "checkedAt": "2026-12-29T03:47:52.149Z"
+    "checkedAt": "2026-12-29T11:44:54.292Z"
   },
   "thebearhouse-armose-ny": {
     "id": "thebearhouse-armose-ny",
@@ -7292,7 +7289,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-NY_1.webp?v=1795630857",
-    "checkedAt": "2026-12-29T03:47:52.147Z"
+    "checkedAt": "2026-12-29T11:44:54.290Z"
   },
   "thebearhouse-armose-ol": {
     "id": "thebearhouse-armose-ol",
@@ -7309,10 +7306,10 @@
     ],
     "price": 2499,
     "mrp": null,
-    "sizesInStock": 4,
+    "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-OL_1.webp?v=1795631011",
-    "checkedAt": "2026-12-29T03:47:52.137Z"
+    "checkedAt": "2026-12-29T11:44:54.280Z"
   },
   "thebearhouse-armose-rt": {
     "id": "thebearhouse-armose-rt",
@@ -7332,7 +7329,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-RT_1.webp?v=1795631138",
-    "checkedAt": "2026-12-29T03:47:52.133Z"
+    "checkedAt": "2026-12-29T11:44:54.275Z"
   },
   "thebearhouse-armose-yl": {
     "id": "thebearhouse-armose-yl",
@@ -7352,7 +7349,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-YL_1.webp?v=1795631320",
-    "checkedAt": "2026-12-29T03:47:52.131Z"
+    "checkedAt": "2026-12-29T11:44:54.272Z"
   },
   "thebearhouse-armose-dkbl": {
     "id": "thebearhouse-armose-dkbl",
@@ -7369,10 +7366,10 @@
     ],
     "price": 2499,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-DKBL_1.webp?v=1795634169",
-    "checkedAt": "2026-12-29T03:47:52.125Z"
+    "checkedAt": "2026-12-29T11:44:54.265Z"
   },
   "thebearhouse-latin-ltgr": {
     "id": "thebearhouse-latin-ltgr",
@@ -7391,8 +7388,8 @@
     "mrp": null,
     "sizesInStock": 6,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-LATIN-LTGR_1.webp?v=1795667630",
-    "checkedAt": "2026-12-29T03:47:52.151Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/02_LATIN-LTGR_lifestyle_green.jpg?v=1798542392",
+    "checkedAt": "2026-12-29T11:44:54.294Z"
   },
   "thebearhouse-khafre-mr": {
     "id": "thebearhouse-khafre-mr",
@@ -7412,7 +7409,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-MR_1.webp?v=1795668758",
-    "checkedAt": "2026-12-29T03:47:54.200Z"
+    "checkedAt": "2026-12-29T11:44:56.221Z"
   },
   "thebearhouse-khafre-ol": {
     "id": "thebearhouse-khafre-ol",
@@ -7432,7 +7429,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-OL_1.webp?v=1795669526",
-    "checkedAt": "2026-12-29T03:47:54.198Z"
+    "checkedAt": "2026-12-29T11:44:56.219Z"
   },
   "thebearhouse-hexam-ny": {
     "id": "thebearhouse-hexam-ny",
@@ -7532,7 +7529,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SFD-KIMASO-BL_1.jpg?v=1761735712",
-    "checkedAt": "2026-12-29T03:47:51.110Z",
+    "checkedAt": "2026-12-29T11:44:53.356Z",
     "offReason": "sold out"
   },
   "thebearhouse-swayo-yl": {
@@ -7557,7 +7554,7 @@
   },
   "thebearhouse-cheno-1": {
     "id": "thebearhouse-cheno-1",
-    "timesUsed": 1,
+    "timesUsed": 2,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/cheno-1",
     "store": "The Bear House",
@@ -7573,8 +7570,8 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SFD-CHENO-GR_1.jpg?v=1762171299",
-    "checkedAt": "2026-12-29T03:47:51.094Z",
-    "lastUsed": "2026-12-22T10:52:16.383Z"
+    "checkedAt": "2026-12-29T11:44:53.340Z",
+    "lastUsed": "2026-12-29T11:45:29.100Z"
   },
   "thebearhouse-sanik-ny": {
     "id": "thebearhouse-sanik-ny",
@@ -7594,7 +7591,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-SANIK-NY_1.webp?v=1793862614",
-    "checkedAt": "2026-12-29T03:47:51.108Z"
+    "checkedAt": "2026-12-29T11:44:53.353Z"
   },
   "thebearhouse-boxit-rd": {
     "id": "thebearhouse-boxit-rd",
@@ -7639,7 +7636,7 @@
   },
   "thebearhouse-serap": {
     "id": "thebearhouse-serap",
-    "timesUsed": 0,
+    "timesUsed": 1,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/serap",
     "store": "The Bear House",
@@ -7655,7 +7652,8 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SERAP-BR_1.jpg?v=1762941220",
-    "checkedAt": "2026-12-29T03:47:51.081Z"
+    "checkedAt": "2026-12-29T11:44:53.326Z",
+    "lastUsed": "2026-12-29T11:45:29.100Z"
   },
   "thebearhouse-zusan-ol": {
     "id": "thebearhouse-zusan-ol",
@@ -7692,10 +7690,10 @@
     ],
     "price": 1519,
     "mrp": 1899,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-PARTO-GR_1.jpg?v=1778147106",
-    "checkedAt": "2026-12-29T03:47:51.110Z",
+    "checkedAt": "2026-12-29T11:44:53.356Z",
     "lastUsed": "2026-12-19T03:52:33.332Z"
   },
   "thebearhouse-comparo": {
@@ -7736,7 +7734,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-KHAFRE-NY_1.webp?v=1796126384",
-    "checkedAt": "2026-12-29T03:47:54.196Z"
+    "checkedAt": "2026-12-29T11:44:56.216Z"
   },
   "thebearhouse-zivo-pk": {
     "id": "thebearhouse-zivo-pk",
@@ -7756,7 +7754,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-ZIVO-PK_1.jpg?v=1761125320",
-    "checkedAt": "2026-12-29T03:47:54.214Z",
+    "checkedAt": "2026-12-29T11:44:56.259Z",
     "lastUsed": "2026-12-17T03:50:01.626Z"
   },
   "thebearhouse-zivo-bl": {
@@ -7777,7 +7775,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-ZIVO-BL_1_fc712e3b-a822-4e44-87f3-715f024d3c3c.jpg?v=1761123642",
-    "checkedAt": "2026-12-29T03:47:54.216Z",
+    "checkedAt": "2026-12-29T11:44:56.261Z",
     "offReason": "sold out"
   },
   "thebearhouse-fleu-br": {
@@ -7798,7 +7796,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-FLEU-BR_1.jpg?v=1768289530",
-    "checkedAt": "2026-12-29T03:47:55.346Z"
+    "checkedAt": "2026-12-29T11:44:57.273Z"
   },
   "thebearhouse-colca-cr": {
     "id": "thebearhouse-colca-cr",
@@ -7838,7 +7836,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-BINE-WH_1.jpg?v=1763114438",
-    "checkedAt": "2026-12-29T03:47:55.361Z"
+    "checkedAt": "2026-12-29T11:44:57.309Z"
   },
   "thebearhouse-quen": {
     "id": "thebearhouse-quen",
@@ -7858,7 +7856,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-QUEN-BR_1.jpg?v=1761653005",
-    "checkedAt": "2026-12-29T03:47:55.381Z"
+    "checkedAt": "2026-12-29T11:44:57.326Z"
   },
   "thebearhouse-aeros-bk": {
     "id": "thebearhouse-aeros-bk",
@@ -7878,7 +7876,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-AEROS-BK_2.jpg?v=1784111642",
-    "checkedAt": "2026-12-29T03:47:57.428Z",
+    "checkedAt": "2026-12-29T11:44:59.232Z",
     "lastUsed": "2026-12-27T10:45:47.273Z"
   },
   "thebearhouse-narli-gy": {
@@ -7899,7 +7897,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NARLI-GY_1.webp?v=1791290348",
-    "checkedAt": "2026-12-29T03:47:58.725Z"
+    "checkedAt": "2026-12-29T11:45:00.334Z"
   },
   "thebearhouse-narli-bk": {
     "id": "thebearhouse-narli-bk",
@@ -7919,7 +7917,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NARLI-BK_1.webp?v=1791290895",
-    "checkedAt": "2026-12-29T03:47:58.721Z"
+    "checkedAt": "2026-12-29T11:45:00.328Z"
   },
   "thebearhouse-subaro-wh": {
     "id": "thebearhouse-subaro-wh",
@@ -7939,7 +7937,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-WH_1.webp?v=1791285911",
-    "checkedAt": "2026-12-29T03:47:58.713Z"
+    "checkedAt": "2026-12-29T11:45:00.321Z"
   },
   "thebearhouse-kloro-gy": {
     "id": "thebearhouse-kloro-gy",
@@ -7959,7 +7957,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-GY_1.webp?v=1791224467",
-    "checkedAt": "2026-12-29T03:47:58.753Z"
+    "checkedAt": "2026-12-29T11:45:00.424Z"
   },
   "thebearhouse-subaro-cr": {
     "id": "thebearhouse-subaro-cr",
@@ -7979,7 +7977,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-CR_1.webp?v=1791285733",
-    "checkedAt": "2026-12-29T03:47:58.719Z"
+    "checkedAt": "2026-12-29T11:45:00.326Z"
   },
   "thebearhouse-narli-bk-copy": {
     "id": "thebearhouse-narli-bk-copy",
@@ -7999,7 +7997,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-NARLI-KH_1.webp?v=1791894867",
-    "checkedAt": "2026-12-29T03:47:58.711Z"
+    "checkedAt": "2026-12-29T11:45:00.319Z"
   },
   "thebearhouse-grat-dkgy": {
     "id": "thebearhouse-grat-dkgy",
@@ -8019,7 +8017,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-GRAT-DK-GY_1.webp?v=1791895923",
-    "checkedAt": "2026-12-29T03:47:58.736Z"
+    "checkedAt": "2026-12-29T11:45:00.374Z"
   },
   "thebearhouse-talon-bg": {
     "id": "thebearhouse-talon-bg",
@@ -8037,7 +8035,7 @@
     "price": 2299,
     "mrp": null,
     "sizesInStock": 7,
-    "inStock": true,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-TALON-BG_1.webp?v=1788874011",
     "checkedAt": "2026-12-29T03:47:58.738Z"
   },
@@ -8057,7 +8055,7 @@
     "price": 2299,
     "mrp": null,
     "sizesInStock": 7,
-    "inStock": true,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/tro-talon-black_1.webp?v=1788874563",
     "checkedAt": "2026-12-29T03:47:58.729Z"
   },
@@ -8079,7 +8077,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-FLENK-NY_1.jpg?v=1789974903",
-    "checkedAt": "2026-12-29T03:47:58.755Z"
+    "checkedAt": "2026-12-29T11:45:00.426Z"
   },
   "thebearhouse-kloro-bg": {
     "id": "thebearhouse-kloro-bg",
@@ -8099,7 +8097,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-BG_1.webp?v=1791206961",
-    "checkedAt": "2026-12-29T03:47:58.731Z"
+    "checkedAt": "2026-12-29T11:45:00.338Z"
   },
   "thebearhouse-sobete-ol": {
     "id": "thebearhouse-sobete-ol",
@@ -8119,7 +8117,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SOBETE-OL_1.webp?v=1789032202",
-    "checkedAt": "2026-12-29T03:47:58.741Z"
+    "checkedAt": "2026-12-29T11:45:00.376Z"
   },
   "thebearhouse-flenk-bg": {
     "id": "thebearhouse-flenk-bg",
@@ -8139,7 +8137,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-FLENK-BG_1.webp?v=1789974383",
-    "checkedAt": "2026-12-29T03:47:58.761Z"
+    "checkedAt": "2026-12-29T11:45:00.434Z"
   },
   "thebearhouse-flenk-bk": {
     "id": "thebearhouse-flenk-bk",
@@ -8159,7 +8157,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-FLENK-BK_1.webp?v=1789974650",
-    "checkedAt": "2026-12-29T03:47:58.733Z"
+    "checkedAt": "2026-12-29T11:45:00.370Z"
   },
   "thebearhouse-briu-ny": {
     "id": "thebearhouse-briu-ny",
@@ -8179,7 +8177,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BRIU-NY_1.webp?v=1789973233",
-    "checkedAt": "2026-12-29T03:47:58.751Z"
+    "checkedAt": "2026-12-29T11:45:00.422Z"
   },
   "thebearhouse-tro-plune-ol": {
     "id": "thebearhouse-tro-plune-ol",
@@ -8199,7 +8197,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-PLUNE-OL_1.webp?v=1795258474",
-    "checkedAt": "2026-12-29T03:47:58.717Z"
+    "checkedAt": "2026-12-29T11:45:00.325Z"
   },
   "thebearhouse-briu-bl": {
     "id": "thebearhouse-briu-bl",
@@ -8219,7 +8217,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BRIU-BL_1_0966b366-b19c-45b4-b1cc-b58a5fd11586.webp?v=1789974196",
-    "checkedAt": "2026-12-29T03:47:58.747Z"
+    "checkedAt": "2026-12-29T11:45:00.418Z"
   },
   "thebearhouse-subaro-ny": {
     "id": "thebearhouse-subaro-ny",
@@ -8239,7 +8237,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-NY_1.webp?v=1791286152",
-    "checkedAt": "2026-12-29T03:47:58.734Z"
+    "checkedAt": "2026-12-29T11:45:00.372Z"
   },
   "thebearhouse-briu-ol": {
     "id": "thebearhouse-briu-ol",
@@ -8279,7 +8277,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-PLUNE-BK_1.webp?v=1795257889",
-    "checkedAt": "2026-12-29T03:47:58.765Z"
+    "checkedAt": "2026-12-29T11:45:00.437Z"
   },
   "thebearhouse-aadiky-ny": {
     "id": "thebearhouse-aadiky-ny",
@@ -8299,7 +8297,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-AADIKY-NY_1.jpg?v=1791450056",
-    "checkedAt": "2026-12-29T03:47:58.759Z"
+    "checkedAt": "2026-12-29T11:45:00.432Z"
   },
   "thebearhouse-tro-kloro-br": {
     "id": "thebearhouse-tro-kloro-br",
@@ -8319,7 +8317,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-BR_1.webp?v=1791224255",
-    "checkedAt": "2026-12-29T03:47:58.757Z"
+    "checkedAt": "2026-12-29T11:45:00.428Z"
   },
   "thebearhouse-plune-ny": {
     "id": "thebearhouse-plune-ny",
@@ -8339,7 +8337,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-PLUNE-NY_1.webp?v=1795259352",
-    "checkedAt": "2026-12-29T03:47:58.766Z"
+    "checkedAt": "2026-12-29T11:45:00.439Z"
   },
   "thebearhouse-kloro-bk": {
     "id": "thebearhouse-kloro-bk",
@@ -8357,9 +8355,9 @@
     "price": 2299,
     "mrp": null,
     "sizesInStock": 6,
-    "inStock": false,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-KLORO-BK_1.webp?v=1791224757",
-    "checkedAt": "2026-12-28T12:33:27.491Z"
+    "checkedAt": "2026-12-29T11:45:00.443Z"
   },
   "thebearhouse-subaro-bk": {
     "id": "thebearhouse-subaro-bk",
@@ -8379,7 +8377,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-SUBARO-BK_1.webp?v=1791285110",
-    "checkedAt": "2026-12-29T03:47:58.763Z"
+    "checkedAt": "2026-12-29T11:45:00.436Z"
   },
   "thebearhouse-luton-1": {
     "id": "thebearhouse-luton-1",
@@ -8439,7 +8437,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-HOMI-PK_1.jpg?v=1757343344",
-    "checkedAt": "2026-12-29T03:47:46.730Z",
+    "checkedAt": "2026-12-29T11:44:49.407Z",
     "lastUsed": "2026-12-04T03:49:59.268Z"
   },
   "thebearhouse-sho-bearsky-rd": {
@@ -8460,7 +8458,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3JPG_JPG.webp?v=1794032555",
-    "checkedAt": "2026-12-29T03:47:59.762Z"
+    "checkedAt": "2026-12-29T11:45:01.390Z"
   },
   "thebearhouse-bearcourt-dkbr": {
     "id": "thebearhouse-bearcourt-dkbr",
@@ -8480,7 +8478,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/32.webp?v=1793083034",
-    "checkedAt": "2026-12-29T03:47:59.765Z",
+    "checkedAt": "2026-12-29T11:45:01.393Z",
     "lastUsed": "2026-12-13T03:48:16.964Z"
   },
   "thebearhouse-beardrift-ow": {
@@ -8501,7 +8499,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_87c3b30c-0e07-44bd-80dd-6c6038f0f720.webp?v=1793040389",
-    "checkedAt": "2026-12-29T03:47:59.767Z",
+    "checkedAt": "2026-12-29T11:45:01.408Z",
     "lastUsed": "2026-12-21T11:17:15.582Z"
   },
   "thebearhouse-bearterrain-ol": {
@@ -8522,7 +8520,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/7_3_008b019e-e1bc-486e-a298-9c7978885d6b.webp?v=1793082906",
-    "checkedAt": "2026-12-29T03:47:59.769Z",
+    "checkedAt": "2026-12-29T11:45:01.410Z",
     "lastUsed": "2026-12-16T03:50:36.706Z"
   },
   "thebearhouse-bearsky-ltbl": {
@@ -8543,7 +8541,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_536d4325-be16-4cf0-bef4-f51ca668671d.webp?v=1793082963",
-    "checkedAt": "2026-12-29T03:47:59.771Z"
+    "checkedAt": "2026-12-29T11:45:01.412Z"
   },
   "thebearhouse-beardrift-dkbr": {
     "id": "thebearhouse-beardrift-dkbr",
@@ -8563,7 +8561,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_ba0f324a-6721-4e22-9844-1abeedc9ba57.webp?v=1793040765",
-    "checkedAt": "2026-12-29T03:47:59.773Z",
+    "checkedAt": "2026-12-29T11:45:01.414Z",
     "lastUsed": "2026-12-21T11:17:15.582Z"
   },
   "thebearhouse-sho-bearcourt-bl": {
@@ -8584,7 +8582,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_a4866429-c375-4661-a5bc-65e68de4d91d.webp?v=1793014873",
-    "checkedAt": "2026-12-29T03:47:59.775Z"
+    "checkedAt": "2026-12-29T11:45:01.416Z"
   },
   "thebearhouse-bearterrain-br": {
     "id": "thebearhouse-bearterrain-br",
@@ -8604,7 +8602,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/3_b3c3c0e5-f879-4d27-b84e-408cd2e252f5.webp?v=1793082877",
-    "checkedAt": "2026-12-29T03:47:59.777Z",
+    "checkedAt": "2026-12-29T11:45:01.418Z",
     "lastUsed": "2026-12-10T06:40:16.734Z"
   },
   "thebearhouse-huzza-br": {
@@ -8625,7 +8623,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-HUZZA-BR_1.webp?v=1791523076",
-    "checkedAt": "2026-12-29T03:47:46.734Z"
+    "checkedAt": "2026-12-29T11:44:49.411Z"
   },
   "thebearhouse-besto-bk": {
     "id": "thebearhouse-besto-bk",
@@ -8645,7 +8643,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-BESTO-BK_1.jpg?v=1796126063",
-    "checkedAt": "2026-12-29T03:47:58.704Z",
+    "checkedAt": "2026-12-29T11:45:00.313Z",
     "lastUsed": "2026-12-15T03:50:11.890Z"
   },
   "thebearhouse-delt": {
@@ -8728,7 +8726,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-OFFTE-MR_1.webp?v=1796282797",
-    "checkedAt": "2026-12-29T03:47:51.069Z",
+    "checkedAt": "2026-12-29T11:44:53.314Z",
     "lastUsed": "2026-12-19T03:52:33.332Z"
   },
   "thebearhouse-boms-gr": {
@@ -8748,8 +8746,8 @@
     "mrp": 2599,
     "sizesInStock": 6,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-BOMS-GR_1.webp?v=1796278395",
-    "checkedAt": "2026-12-29T03:47:51.104Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/03_BOMS-GR_lifestyle_green.jpg?v=1798542614",
+    "checkedAt": "2026-12-29T11:44:53.349Z"
   },
   "thebearhouse-beartrack-dkgy": {
     "id": "thebearhouse-beartrack-dkgy",
@@ -8769,7 +8767,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SKU-B_1_side_profile.webp?v=1796293618",
-    "checkedAt": "2026-12-29T03:47:59.781Z"
+    "checkedAt": "2026-12-29T11:45:01.429Z"
   },
   "thebearhouse-beartrack-bg": {
     "id": "thebearhouse-beartrack-bg",
@@ -8789,7 +8787,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SKU-A_1_side_profile.webp?v=1796293220",
-    "checkedAt": "2026-12-29T03:47:59.779Z",
+    "checkedAt": "2026-12-29T11:45:01.425Z",
     "lastUsed": "2026-12-04T03:49:59.268Z"
   },
   "thebearhouse-gloy": {
@@ -8808,7 +8806,7 @@
     "price": 1599,
     "mrp": 1999,
     "sizesInStock": 4,
-    "inStock": true,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-GLOY-OL_1.jpg?v=1758544035",
     "checkedAt": "2026-12-29T03:47:55.405Z"
   },
@@ -8827,10 +8825,10 @@
     ],
     "price": 1424,
     "mrp": 1899,
-    "sizesInStock": 1,
+    "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-ARLAN-GY_1.jpg?v=1774087230",
-    "checkedAt": "2026-12-29T03:47:54.210Z",
+    "checkedAt": "2026-12-29T11:44:56.254Z",
     "offReason": "sold out"
   },
   "thebearhouse-zeal-1": {
@@ -8872,7 +8870,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-ARDI-BK_1.jpg?v=1757336550",
-    "checkedAt": "2026-12-29T03:47:56.422Z",
+    "checkedAt": "2026-12-29T11:44:58.307Z",
     "offReason": "sold out"
   },
   "thebearhouse-malise": {
@@ -8893,7 +8891,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-MALISE-CR_1.jpg?v=1763026986",
-    "checkedAt": "2026-12-29T03:47:56.406Z"
+    "checkedAt": "2026-12-29T11:44:58.290Z"
   },
   "thebearhouse-capet": {
     "id": "thebearhouse-capet",
@@ -8976,7 +8974,7 @@
     "sizesInStock": 7,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TRO-GWENI-BR_1.jpg?v=1765277067",
-    "checkedAt": "2026-12-29T03:47:58.745Z"
+    "checkedAt": "2026-12-29T11:45:00.416Z"
   },
   "thebearhouse-robig": {
     "id": "thebearhouse-robig",
@@ -8996,7 +8994,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ROBIG-GR_1.jpg?v=1757337630",
-    "checkedAt": "2026-12-29T03:47:52.174Z",
+    "checkedAt": "2026-12-29T11:44:54.305Z",
     "offReason": "sold out"
   },
   "thebearhouse-astron-mr": {
@@ -9017,7 +9015,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-MR_1.webp?v=1786518226",
-    "checkedAt": "2026-12-29T03:47:53.162Z"
+    "checkedAt": "2026-12-29T11:44:55.216Z"
   },
   "thebearhouse-astrale-ny": {
     "id": "thebearhouse-astrale-ny",
@@ -9037,7 +9035,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-NY1.webp?v=1785222389",
-    "checkedAt": "2026-12-29T03:47:53.163Z"
+    "checkedAt": "2026-12-29T11:44:55.218Z"
   },
   "thebearhouse-astron-dkgr": {
     "id": "thebearhouse-astron-dkgr",
@@ -9057,7 +9055,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBHASTRON-DKGR_1.webp?v=1788868807",
-    "checkedAt": "2026-12-29T03:47:53.167Z"
+    "checkedAt": "2026-12-29T11:44:55.223Z"
   },
   "thebearhouse-onl-hinter-rd": {
     "id": "thebearhouse-onl-hinter-rd",
@@ -9076,8 +9074,8 @@
     "mrp": 2599,
     "sizesInStock": 6,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-HINTER-RD_1.webp?v=1796635865",
-    "checkedAt": "2026-12-29T03:47:51.087Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/01_HINTER-RD_lifestyle_green_8daabd14-520e-450b-bbd9-66b3c1ae639f.jpg?v=1798541764",
+    "checkedAt": "2026-12-29T11:44:53.332Z"
   },
   "thebearhouse-form-ny": {
     "id": "thebearhouse-form-ny",
@@ -9097,11 +9095,11 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-FORM-NY_1.webp?v=1796638839",
-    "checkedAt": "2026-12-29T03:47:51.098Z"
+    "checkedAt": "2026-12-29T11:44:53.344Z"
   },
   "thebearhouse-formy-ny": {
     "id": "thebearhouse-formy-ny",
-    "timesUsed": 2,
+    "timesUsed": 3,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/formy-ny",
     "store": "The Bear House",
@@ -9117,8 +9115,8 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-FORMY-NY_1.webp?v=1796639326",
-    "checkedAt": "2026-12-29T03:47:51.085Z",
-    "lastUsed": "2026-12-22T10:52:16.383Z"
+    "checkedAt": "2026-12-29T11:44:53.330Z",
+    "lastUsed": "2026-12-29T11:45:29.100Z"
   },
   "thebearhouse-limori-br": {
     "id": "thebearhouse-limori-br",
@@ -9156,10 +9154,10 @@
     ],
     "price": 1494,
     "mrp": 2299,
-    "sizesInStock": 5,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/DNM-METHE-MB_1.webp?v=1787726703",
-    "checkedAt": "2026-12-29T03:47:57.419Z",
+    "checkedAt": "2026-12-29T11:44:59.224Z",
     "lastUsed": "2026-12-23T10:59:56.870Z"
   },
   "thebearhouse-jude-tl": {
@@ -9180,7 +9178,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-TL_1.jpg?v=1767778409",
-    "checkedAt": "2026-12-29T03:47:45.544Z"
+    "checkedAt": "2026-12-29T11:44:48.367Z"
   },
   "thebearhouse-cozy": {
     "id": "thebearhouse-cozy",
@@ -9197,10 +9195,10 @@
     ],
     "price": 1199,
     "mrp": 2999,
-    "sizesInStock": 3,
-    "inStock": false,
+    "sizesInStock": 5,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-COZY-GY_1.jpg?v=1757341804",
-    "checkedAt": "2026-12-26T10:39:47.102Z",
+    "checkedAt": "2026-12-29T11:44:49.420Z",
     "lastUsed": "2026-12-18T10:07:44.214Z"
   },
   "thebearhouse-jrom-rd": {
@@ -9221,7 +9219,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-JROM-RD_1.webp?v=1796713426",
-    "checkedAt": "2026-12-29T03:47:51.092Z"
+    "checkedAt": "2026-12-29T11:44:53.338Z"
   },
   "thebearhouse-onl-kairo-gr": {
     "id": "thebearhouse-onl-kairo-gr",
@@ -9240,8 +9238,8 @@
     "mrp": 2599,
     "sizesInStock": 6,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-KAIRO-GR_1.webp?v=1796731717",
-    "checkedAt": "2026-12-29T03:47:51.080Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/04_KAIRO-GR_lifestyle_green.jpg?v=1798542767",
+    "checkedAt": "2026-12-29T11:44:53.325Z"
   },
   "thebearhouse-astrale-ltbl": {
     "id": "thebearhouse-astrale-ltbl",
@@ -9258,10 +9256,11 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 3,
-    "inStock": true,
+    "sizesInStock": 2,
+    "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-LTBL_1.webp?v=1782286928",
-    "checkedAt": "2026-12-29T03:47:53.169Z"
+    "checkedAt": "2026-12-29T11:44:55.225Z",
+    "offReason": "sold out"
   },
   "thebearhouse-astrat-bk": {
     "id": "thebearhouse-astrat-bk",
@@ -9281,7 +9280,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-BK_1.webp?v=1782294433",
-    "checkedAt": "2026-12-29T03:47:53.189Z"
+    "checkedAt": "2026-12-29T11:44:55.240Z"
   },
   "thebearhouse-astrale-pk": {
     "id": "thebearhouse-astrale-pk",
@@ -9301,7 +9300,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-PK_1.webp?v=1782287973",
-    "checkedAt": "2026-12-29T03:47:53.187Z"
+    "checkedAt": "2026-12-29T11:44:55.238Z"
   },
   "thebearhouse-astrat-pl": {
     "id": "thebearhouse-astrat-pl",
@@ -9321,7 +9320,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-PL_1.webp?v=1782295334",
-    "checkedAt": "2026-12-29T03:47:53.195Z"
+    "checkedAt": "2026-12-29T11:44:55.244Z"
   },
   "thebearhouse-birao-mr": {
     "id": "thebearhouse-birao-mr",
@@ -9341,7 +9340,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-BIRAO-MR_1.jpg?v=1767857585",
-    "checkedAt": "2026-12-29T03:47:55.361Z",
+    "checkedAt": "2026-12-29T11:44:57.309Z",
     "offReason": "sold out"
   },
   "thebearhouse-velore-db": {
@@ -9419,11 +9418,10 @@
     ],
     "price": 1819,
     "mrp": 2599,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 4,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-MOLOSER-MR_1.jpg?v=1759561410",
-    "checkedAt": "2026-12-29T03:48:01.701Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-29T11:44:49.418Z"
   },
   "thebearhouse-tbh-olula-bl": {
     "id": "thebearhouse-tbh-olula-bl",
@@ -9443,7 +9441,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-OLULA-BL_1.jpg?v=1767012184",
-    "checkedAt": "2026-12-29T03:47:51.112Z",
+    "checkedAt": "2026-12-29T11:44:53.358Z",
     "lastUsed": "2026-12-10T18:59:50.860Z"
   },
   "thebearhouse-zella-br": {
@@ -9464,7 +9462,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ZELLA-BR_1.webp?v=1795418364",
-    "checkedAt": "2026-12-29T03:47:51.071Z"
+    "checkedAt": "2026-12-29T11:44:53.316Z"
   },
   "thebearhouse-frytem-br": {
     "id": "thebearhouse-frytem-br",
@@ -9483,8 +9481,8 @@
     "mrp": null,
     "sizesInStock": 6,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-FRYTEM-BR_1.webp?v=1796793566",
-    "checkedAt": "2026-12-29T03:47:51.076Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/08_FRYTEM-BR_lifestyle_green.jpg?v=1798543075",
+    "checkedAt": "2026-12-29T11:44:53.321Z"
   },
   "thebearhouse-velin-rd": {
     "id": "thebearhouse-velin-rd",
@@ -9525,7 +9523,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-HARLOW-OL_1.webp?v=1781763632",
-    "checkedAt": "2026-12-29T03:47:56.412Z",
+    "checkedAt": "2026-12-29T11:44:58.297Z",
     "lastUsed": "2026-12-26T10:40:14.092Z"
   },
   "thebearhouse-everlys-ol": {
@@ -9546,7 +9544,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-EVERLYS-OL_1.webp?v=1781682098",
-    "checkedAt": "2026-12-29T03:47:56.414Z",
+    "checkedAt": "2026-12-29T11:44:58.299Z",
     "lastUsed": "2026-12-17T10:38:25.409Z"
   },
   "thebearhouse-hint": {
@@ -9587,7 +9585,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CROC-MR_1.webp?v=1796816591",
-    "checkedAt": "2026-12-29T03:47:51.073Z"
+    "checkedAt": "2026-12-29T11:44:53.318Z"
   },
   "thebearhouse-nthos": {
     "id": "thebearhouse-nthos",
@@ -9628,7 +9626,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-TAVREN-RD_1.jpg?v=1796794903",
-    "checkedAt": "2026-12-29T03:47:51.089Z"
+    "checkedAt": "2026-12-29T11:44:53.334Z"
   },
   "thebearhouse-frytem-ny": {
     "id": "thebearhouse-frytem-ny",
@@ -9648,7 +9646,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-FRYTEM-NY_1.webp?v=1796965544",
-    "checkedAt": "2026-12-29T03:47:51.078Z"
+    "checkedAt": "2026-12-29T11:44:53.323Z"
   },
   "thebearhouse-bulak-ol": {
     "id": "thebearhouse-bulak-ol",
@@ -9668,7 +9666,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BULAK-OL_1.webp?v=1796969797",
-    "checkedAt": "2026-12-29T03:47:51.083Z"
+    "checkedAt": "2026-12-29T11:44:53.328Z"
   },
   "thebearhouse-ciekol-br": {
     "id": "thebearhouse-ciekol-br",
@@ -9687,8 +9685,8 @@
     "mrp": null,
     "sizesInStock": 6,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CIEKOL-BR_1.webp?v=1796969148",
-    "checkedAt": "2026-12-29T03:47:52.141Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/10_CIEKOL-BR_lifestyle_green.jpg?v=1798544572",
+    "checkedAt": "2026-12-29T11:44:54.284Z"
   },
   "thebearhouse-jumble": {
     "id": "thebearhouse-jumble",
@@ -9708,7 +9706,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-JUMBLE-GR_2_a429575e-3d33-4361-b161-7b92880cc413.jpg?v=1762334253",
-    "checkedAt": "2026-12-29T03:47:55.368Z"
+    "checkedAt": "2026-12-29T11:44:57.314Z"
   },
   "thebearhouse-recor": {
     "id": "thebearhouse-recor",
@@ -9728,7 +9726,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-RECOR-BG_1.jpg?v=1761565183",
-    "checkedAt": "2026-12-29T03:47:55.393Z"
+    "checkedAt": "2026-12-29T11:44:57.339Z"
   },
   "thebearhouse-ouzo-1": {
     "id": "thebearhouse-ouzo-1",
@@ -9748,7 +9746,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-OUZO-BL_1.jpg?v=1759137322",
-    "checkedAt": "2026-12-29T03:47:55.399Z"
+    "checkedAt": "2026-12-29T11:44:57.347Z"
   },
   "thebearhouse-bislo": {
     "id": "thebearhouse-bislo",
@@ -9768,7 +9766,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-BISLO-BL-M_1.jpg?v=1757336532",
-    "checkedAt": "2026-12-29T03:47:56.420Z"
+    "checkedAt": "2026-12-29T11:44:58.305Z"
   },
   "thebearhouse-ciekol-bk": {
     "id": "thebearhouse-ciekol-bk",
@@ -9787,8 +9785,8 @@
     "mrp": null,
     "sizesInStock": 6,
     "inStock": true,
-    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CIEKOL-BK_1.jpg?v=1797225651",
-    "checkedAt": "2026-12-29T03:47:52.166Z"
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/07_CIEKOL-BK_lifestyle_green.jpg?v=1798542979",
+    "checkedAt": "2026-12-29T11:44:54.296Z"
   },
   "thebearhouse-armose-ow": {
     "id": "thebearhouse-armose-ow",
@@ -9808,7 +9806,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ARMOSE-OW_1.webp?v=1797227089",
-    "checkedAt": "2026-12-29T03:47:52.145Z"
+    "checkedAt": "2026-12-29T11:44:54.288Z"
   },
   "thebearhouse-jorum-bk": {
     "id": "thebearhouse-jorum-bk",
@@ -9828,7 +9826,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-JORUM-BK_1.webp?v=1797228631",
-    "checkedAt": "2026-12-29T03:47:52.168Z"
+    "checkedAt": "2026-12-29T11:44:54.298Z"
   },
   "thebearhouse-bravia-gr-1": {
     "id": "thebearhouse-bravia-gr-1",
@@ -9848,7 +9846,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BRAVIA-GR_2.jpg?v=1783584508",
-    "checkedAt": "2026-12-29T03:47:51.114Z",
+    "checkedAt": "2026-12-29T11:44:53.360Z",
     "offReason": "sold out"
   },
   "thebearhouse-astron-gy": {
@@ -9869,7 +9867,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRON-GY_1.webp?v=1786944913",
-    "checkedAt": "2026-12-29T03:47:53.218Z"
+    "checkedAt": "2026-12-29T11:44:55.267Z"
   },
   "thebearhouse-baman-gy": {
     "id": "thebearhouse-baman-gy",
@@ -9889,7 +9887,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-BAMAN-GY_1.webp?v=1779974949",
-    "checkedAt": "2026-12-29T03:47:54.208Z",
+    "checkedAt": "2026-12-29T11:44:56.252Z",
     "lastUsed": "2026-12-21T11:17:15.582Z"
   },
   "thebearhouse-mero-1": {
@@ -9910,7 +9908,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-MERO-PK_1.jpg?v=1762247568",
-    "checkedAt": "2026-12-29T03:47:55.378Z"
+    "checkedAt": "2026-12-29T11:44:57.322Z"
   },
   "thebearhouse-asto": {
     "id": "thebearhouse-asto",
@@ -9930,7 +9928,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-ASTO-BL_1.jpg?v=1761558040",
-    "checkedAt": "2026-12-29T03:47:55.395Z",
+    "checkedAt": "2026-12-29T11:44:57.341Z",
     "offReason": "sold out"
   },
   "thebearhouse-car-accer": {
@@ -9951,7 +9949,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-ACCER-MR_1.jpg?v=1757335116",
-    "checkedAt": "2026-12-29T03:47:56.422Z"
+    "checkedAt": "2026-12-29T11:44:58.307Z"
   },
   "thebearhouse-oracle-bk": {
     "id": "thebearhouse-oracle-bk",
@@ -9971,7 +9969,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/6_1e7f1187-01a4-47ec-98e3-f49901c61b90.webp?v=1792653480",
-    "checkedAt": "2026-12-29T03:47:47.825Z"
+    "checkedAt": "2026-12-29T11:44:50.415Z"
   },
   "thebearhouse-priz": {
     "id": "thebearhouse-priz",
@@ -9991,7 +9989,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/1_ab5dd3b0-530c-41c0-a790-7bd88640edde.jpg?v=1753865414",
-    "checkedAt": "2026-12-29T03:47:49.996Z"
+    "checkedAt": "2026-12-29T11:44:52.340Z"
   },
   "thebearhouse-rhian-gr": {
     "id": "thebearhouse-rhian-gr",
@@ -10011,7 +10009,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-RHIAN-GR_1.jpg?v=1772620788",
-    "checkedAt": "2026-12-29T03:47:51.096Z",
+    "checkedAt": "2026-12-29T11:44:53.342Z",
     "lastUsed": "2026-12-22T10:52:16.383Z"
   },
   "thebearhouse-velin-ny": {
@@ -10029,10 +10027,10 @@
     ],
     "price": 2299,
     "mrp": null,
-    "sizesInStock": 5,
+    "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-VELIN-NY_1.webp?v=1785232685",
-    "checkedAt": "2026-12-29T03:47:53.158Z"
+    "checkedAt": "2026-12-29T11:44:55.211Z"
   },
   "thebearhouse-astrale-gr": {
     "id": "thebearhouse-astrale-gr",
@@ -10052,7 +10050,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-GR_1.webp?v=1783084802",
-    "checkedAt": "2026-12-29T03:47:53.199Z"
+    "checkedAt": "2026-12-29T11:44:55.248Z"
   },
   "thebearhouse-astrat-pk": {
     "id": "thebearhouse-astrat-pk",
@@ -10072,7 +10070,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-PK_1.webp?v=1782295184",
-    "checkedAt": "2026-12-29T03:47:53.209Z"
+    "checkedAt": "2026-12-29T11:44:55.259Z"
   },
   "thebearhouse-astrale-mr": {
     "id": "thebearhouse-astrale-mr",
@@ -10092,7 +10090,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-MR_1.webp?v=1783403520",
-    "checkedAt": "2026-12-29T03:47:53.207Z"
+    "checkedAt": "2026-12-29T11:44:55.257Z"
   },
   "thebearhouse-astrat-dkgr": {
     "id": "thebearhouse-astrat-dkgr",
@@ -10112,7 +10110,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-DKGR_1.webp?v=1782294719",
-    "checkedAt": "2026-12-29T03:47:53.216Z"
+    "checkedAt": "2026-12-29T11:44:55.265Z"
   },
   "thebearhouse-astrale-bg": {
     "id": "thebearhouse-astrale-bg",
@@ -10132,7 +10130,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-BG_1.webp?v=1783084941",
-    "checkedAt": "2026-12-29T03:47:53.220Z"
+    "checkedAt": "2026-12-29T11:44:55.269Z"
   },
   "thebearhouse-marlam-bk": {
     "id": "thebearhouse-marlam-bk",
@@ -10173,7 +10171,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-WOLVO-WH_1.jpg?v=1771313166",
-    "checkedAt": "2026-12-29T03:47:54.212Z",
+    "checkedAt": "2026-12-29T11:44:56.257Z",
     "offReason": "sold out"
   },
   "thebearhouse-astrat-or": {
@@ -10194,7 +10192,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-OR_1.webp?v=1783084674",
-    "checkedAt": "2026-12-29T03:47:53.171Z"
+    "checkedAt": "2026-12-29T11:44:55.225Z"
   },
   "thebearhouse-linke": {
     "id": "thebearhouse-linke",
@@ -10214,7 +10212,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-LINKE-BG_1.jpg?v=1753865730",
-    "checkedAt": "2026-12-29T03:47:49.998Z"
+    "checkedAt": "2026-12-29T11:44:52.343Z"
   },
   "thebearhouse-bigbo-bl": {
     "id": "thebearhouse-bigbo-bl",
@@ -10234,7 +10232,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-BIGBO-BL_1.jpg?v=1774085398",
-    "checkedAt": "2026-12-29T03:47:54.210Z"
+    "checkedAt": "2026-12-29T11:44:56.254Z"
   },
   "thebearhouse-kharis": {
     "id": "thebearhouse-kharis",
@@ -10251,10 +10249,10 @@
     ],
     "price": 2239,
     "mrp": 2799,
-    "sizesInStock": 5,
+    "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/CAR-KHARIS-BR_1.jpg?v=1763026592",
-    "checkedAt": "2026-12-29T03:47:56.408Z"
+    "checkedAt": "2026-12-29T11:44:58.294Z"
   },
   "thebearhouse-jolt-1": {
     "id": "thebearhouse-jolt-1",
@@ -10274,7 +10272,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-JOLT-BL_1.jpg?v=1761650733",
-    "checkedAt": "2026-12-29T03:47:55.385Z"
+    "checkedAt": "2026-12-29T11:44:57.330Z"
   },
   "thebearhouse-tranq": {
     "id": "thebearhouse-tranq",
@@ -10291,11 +10289,10 @@
     ],
     "price": 1259,
     "mrp": 2999,
-    "sizesInStock": 1,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-TRANQ-NG_1.jpg?v=1757343098",
-    "checkedAt": "2026-12-26T10:39:47.110Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-29T11:44:49.423Z"
   },
   "thebearhouse-berro-rt": {
     "id": "thebearhouse-berro-rt",
@@ -10315,7 +10312,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-BERRO-RT_1.jpg?v=1770990709",
-    "checkedAt": "2026-12-29T03:47:46.739Z",
+    "checkedAt": "2026-12-29T11:44:49.420Z",
     "offReason": "sold out"
   },
   "thebearhouse-kivo-wh": {
@@ -10336,7 +10333,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-KIVO-WH_1.jpg?v=1770992208",
-    "checkedAt": "2026-12-29T03:47:47.823Z",
+    "checkedAt": "2026-12-29T11:44:50.412Z",
     "offReason": "sold out"
   },
   "thebearhouse-capue-gr": {
@@ -10357,7 +10354,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CAPUE-GR_1.webp?v=1780318574",
-    "checkedAt": "2026-12-29T03:47:51.114Z",
+    "checkedAt": "2026-12-29T11:44:53.360Z",
     "offReason": "sold out"
   },
   "thebearhouse-somit-gy": {
@@ -10378,7 +10375,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SOMIT-GY1.webp?v=1785738558",
-    "checkedAt": "2026-12-29T03:47:51.110Z",
+    "checkedAt": "2026-12-29T11:44:53.356Z",
     "offReason": "sold out"
   },
   "thebearhouse-astrale-gy": {
@@ -10399,7 +10396,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-GY_1.webp?v=1780654837",
-    "checkedAt": "2026-12-29T03:47:53.182Z"
+    "checkedAt": "2026-12-29T11:44:55.235Z"
   },
   "thebearhouse-astrat-ny": {
     "id": "thebearhouse-astrat-ny",
@@ -10419,7 +10416,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-NY_1.webp?v=1783084718",
-    "checkedAt": "2026-12-29T03:47:53.185Z"
+    "checkedAt": "2026-12-29T11:44:55.237Z"
   },
   "thebearhouse-astrat-yl": {
     "id": "thebearhouse-astrat-yl",
@@ -10439,7 +10436,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-YL_1.webp?v=1783082678",
-    "checkedAt": "2026-12-29T03:47:53.199Z",
+    "checkedAt": "2026-12-29T11:44:55.248Z",
     "offReason": "sold out"
   },
   "thebearhouse-astrat-gr": {
@@ -10460,7 +10457,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-GR_1.webp?v=1782294856",
-    "checkedAt": "2026-12-29T03:47:53.201Z"
+    "checkedAt": "2026-12-29T11:44:55.250Z"
   },
   "thebearhouse-astrale-pl": {
     "id": "thebearhouse-astrale-pl",
@@ -10480,7 +10477,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-PL_1.webp?v=1785749276",
-    "checkedAt": "2026-12-29T03:47:53.203Z"
+    "checkedAt": "2026-12-29T11:44:55.252Z"
   },
   "thebearhouse-astrale-yl": {
     "id": "thebearhouse-astrale-yl",
@@ -10500,7 +10497,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-YL_1.webp?v=1785223873",
-    "checkedAt": "2026-12-29T03:47:53.205Z"
+    "checkedAt": "2026-12-29T11:44:55.255Z"
   },
   "thebearhouse-astrat-gy": {
     "id": "thebearhouse-astrat-gy",
@@ -10520,7 +10517,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRAT-GY_1.webp?v=1785224091",
-    "checkedAt": "2026-12-29T03:47:53.213Z"
+    "checkedAt": "2026-12-29T11:44:55.263Z"
   },
   "thebearhouse-astrale-dkgr": {
     "id": "thebearhouse-astrale-dkgr",
@@ -10540,7 +10537,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-ASTRALE-DKGR_1.webp?v=1785223688",
-    "checkedAt": "2026-12-29T03:47:53.223Z"
+    "checkedAt": "2026-12-29T11:44:55.270Z"
   },
   "thebearhouse-bria": {
     "id": "thebearhouse-bria",
@@ -10560,7 +10557,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/POL-BRIA-GR_1.jpg?v=1761133825",
-    "checkedAt": "2026-12-29T03:47:54.212Z"
+    "checkedAt": "2026-12-29T11:44:56.257Z"
   },
   "thebearhouse-jungle-1": {
     "id": "thebearhouse-jungle-1",
@@ -10580,7 +10577,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-JUNGLE-CR_1.jpg?v=1764072035",
-    "checkedAt": "2026-12-29T03:47:55.361Z",
+    "checkedAt": "2026-12-29T11:44:57.309Z",
     "offReason": "sold out"
   },
   "thebearhouse-drego": {
@@ -10601,7 +10598,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-DREGO-GR_1.jpg?v=1762259542",
-    "checkedAt": "2026-12-29T03:47:55.366Z"
+    "checkedAt": "2026-12-29T11:44:57.313Z"
   },
   "thebearhouse-deme-1": {
     "id": "thebearhouse-deme-1",
@@ -10621,7 +10618,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-DEME-GR_1.jpg?v=1759140342",
-    "checkedAt": "2026-12-29T03:47:55.397Z",
+    "checkedAt": "2026-12-29T11:44:57.345Z",
     "offReason": "sold out"
   },
   "thebearhouse-alphon-mr": {
@@ -10642,7 +10639,7 @@
     "sizesInStock": 1,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-ALPHON-MR_1.webp?v=1795417140",
-    "checkedAt": "2026-12-29T03:47:51.108Z",
+    "checkedAt": "2026-12-29T11:44:53.353Z",
     "offReason": "sold out"
   },
   "thebearhouse-ciekol-rt": {
@@ -10663,7 +10660,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-CIEKOL-RT_1.webp?v=1797657338",
-    "checkedAt": "2026-12-29T03:47:52.170Z"
+    "checkedAt": "2026-12-29T11:44:54.300Z"
   },
   "thebearhouse-wrap": {
     "id": "thebearhouse-wrap",
@@ -10683,7 +10680,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-WRAP-BL_1.jpg?v=1753866064",
-    "checkedAt": "2026-12-29T03:47:46.732Z"
+    "checkedAt": "2026-12-29T11:44:49.409Z"
   },
   "thebearhouse-cocoon": {
     "id": "thebearhouse-cocoon",
@@ -10703,7 +10700,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-COCOON-PL_1.jpg?v=1753866069",
-    "checkedAt": "2026-12-29T03:47:46.736Z"
+    "checkedAt": "2026-12-29T11:44:49.414Z"
   },
   "thebearhouse-vexo": {
     "id": "thebearhouse-vexo",
@@ -10720,11 +10717,10 @@
     ],
     "price": 1424,
     "mrp": 1899,
-    "sizesInStock": 2,
-    "inStock": false,
+    "sizesInStock": 3,
+    "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-VEXO-WH_1_6a0639a7-5798-44e5-a1bc-cde66658ea36.jpg?v=1770962397",
-    "checkedAt": "2026-12-29T03:47:47.823Z",
-    "offReason": "sold out"
+    "checkedAt": "2026-12-29T11:44:50.410Z"
   },
   "thebearhouse-alty-bk": {
     "id": "thebearhouse-alty-bk",
@@ -10744,7 +10740,7 @@
     "sizesInStock": 5,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-ALTY-BK_1_564759bf-3a35-4cfa-a4f6-45da660ad282.webp?v=1797847970",
-    "checkedAt": "2026-12-29T03:47:51.102Z",
+    "checkedAt": "2026-12-29T11:44:53.347Z",
     "lastUsed": "2026-12-25T11:10:04.354Z"
   },
   "thebearhouse-alty-bk-copy": {
@@ -10765,11 +10761,11 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-ARCH-RD_1_e11ab475-d14a-42da-9624-b0f4edb713e4.webp?v=1797848024",
-    "checkedAt": "2026-12-29T03:47:51.100Z"
+    "checkedAt": "2026-12-29T11:44:53.345Z"
   },
   "thebearhouse-anty-rd": {
     "id": "thebearhouse-anty-rd",
-    "timesUsed": 1,
+    "timesUsed": 2,
     "source": "shopify",
     "url": "https://thebearhouse.com/products/anty-rd",
     "store": "The Bear House",
@@ -10785,8 +10781,8 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/ONL-ANTY-RD_1_eef6a044-fafa-4380-a293-4331e62dbf73.webp?v=1797848315",
-    "checkedAt": "2026-12-29T03:47:51.106Z",
-    "lastUsed": "2026-12-22T10:52:16.383Z"
+    "checkedAt": "2026-12-29T11:44:53.351Z",
+    "lastUsed": "2026-12-29T11:45:29.100Z"
   },
   "thebearhouse-varsitylow-mc": {
     "id": "thebearhouse-varsitylow-mc",
@@ -10806,7 +10802,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-VARSITYLOW-MC-44_2.jpg?v=1798007742",
-    "checkedAt": "2026-12-29T03:47:59.785Z"
+    "checkedAt": "2026-12-29T11:45:01.432Z"
   },
   "thebearhouse-varsitylow-bg": {
     "id": "thebearhouse-varsitylow-bg",
@@ -10826,7 +10822,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-VARSITYLOW-BG-44_2.jpg?v=1798007837",
-    "checkedAt": "2026-12-29T03:47:59.787Z"
+    "checkedAt": "2026-12-29T11:45:01.434Z"
   },
   "thebearhouse-varsitylow-ltbr": {
     "id": "thebearhouse-varsitylow-ltbr",
@@ -10846,7 +10842,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SHO-VARSITYLOW-LTBR-44_2.jpg?v=1798007984",
-    "checkedAt": "2026-12-29T03:47:59.783Z",
+    "checkedAt": "2026-12-29T11:45:01.430Z",
     "lastUsed": "2026-12-24T10:59:05.279Z"
   },
   "thebearhouse-jude-bl": {
@@ -10867,7 +10863,7 @@
     "sizesInStock": 6,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/JAC-JUDE-BL_1.jpg?v=1766992519",
-    "checkedAt": "2026-12-29T03:47:45.552Z"
+    "checkedAt": "2026-12-29T11:44:48.374Z"
   },
   "thebearhouse-sioux": {
     "id": "thebearhouse-sioux",
@@ -10884,10 +10880,10 @@
     ],
     "price": 2309,
     "mrp": 3299,
-    "sizesInStock": 3,
+    "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SIOUX-GY_1.jpg?v=1753864345",
-    "checkedAt": "2026-12-29T03:47:49.991Z"
+    "checkedAt": "2026-12-29T11:44:52.336Z"
   },
   "thebearhouse-mozaic": {
     "id": "thebearhouse-mozaic",
@@ -10907,7 +10903,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/SWE-MOZAIC-BL_1.jpg?v=1761912551",
-    "checkedAt": "2026-12-29T03:47:46.739Z",
+    "checkedAt": "2026-12-29T11:44:49.420Z",
     "offReason": "sold out"
   },
   "thebearhouse-sila": {
@@ -10928,7 +10924,7 @@
     "sizesInStock": 2,
     "inStock": false,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-SILA-BR_6.jpg?v=1753866370",
-    "checkedAt": "2026-12-29T03:47:49.993Z",
+    "checkedAt": "2026-12-29T11:44:52.338Z",
     "offReason": "sold out"
   },
   "thebearhouse-brawn": {
@@ -10949,7 +10945,7 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-BRAWN-MC_1.jpg?v=1753864542",
-    "checkedAt": "2026-12-29T03:47:49.993Z"
+    "checkedAt": "2026-12-29T11:44:52.338Z"
   },
   "thebearhouse-velin-bk": {
     "id": "thebearhouse-velin-bk",
@@ -10969,7 +10965,7 @@
     "sizesInStock": 4,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TBH-VELIN-BK_1.webp?v=1785749458",
-    "checkedAt": "2026-12-29T03:47:53.180Z"
+    "checkedAt": "2026-12-29T11:44:55.233Z"
   },
   "thebearhouse-strings": {
     "id": "thebearhouse-strings",
@@ -10989,6 +10985,6 @@
     "sizesInStock": 3,
     "inStock": true,
     "imageUrl": "https://cdn.shopify.com/s/files/1/0517/2939/9964/files/TSH-STRINGS-GY_1.jpg?v=1763113372",
-    "checkedAt": "2026-12-29T03:47:55.363Z"
+    "checkedAt": "2026-12-29T11:44:57.311Z"
   }
 }
