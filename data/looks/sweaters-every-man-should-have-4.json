@@ -1,0 +1,152 @@
+{
+  "id": "sweaters-every-man-should-have-4",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweaters every man should have",
+  "type": "sweater",
+  "budget": 2999,
+  "hook": "Sweaters every man should have",
+  "subhook": "ye sweaters aapki style badal denge",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "essential winter sweaters to instantly upgrade your aesthetic",
+  "hashtags": [
+    "menswear",
+    "winterfits",
+    "sweaterweather",
+    "streetstyleindia",
+    "outfitideas"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-30T03:51:05.933Z",
+  "createdAt": "2026-12-30T03:51:05.933Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-rames-br",
+      "name": "Brown Flat Knit Turtleneck Sweater",
+      "why": "Pair with dark tailored trousers",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-rames-br.jpg",
+      "url": "https://thebearhouse.com/products/rames-br",
+      "productTitle": "Brown Elevated Regular Fit Solid Flat Knit Turtleneck Sweater",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-rames-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-cardenas-tl",
+      "name": "Teal Abstract Fuzzy Knit Sweater",
+      "why": "Style with clean white denim",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-cardenas-tl.jpg",
+      "url": "https://thebearhouse.com/products/cardenas-tl",
+      "productTitle": "Teal Oversized Elevated Sweater with Abstract Fuzzy Knit Pattern",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 5,
+      "cutout": "cutout/thebearhouse-cardenas-tl.png"
+    },
+    {
+      "catalogId": "thebearhouse-alejandro-ny",
+      "name": "Navy Cable Knit Polo Sweater",
+      "why": "Layer over wide pleated trousers",
+      "store": "The Bear House",
+      "price": 2799,
+      "image": "catalog/thebearhouse-alejandro-ny.jpg",
+      "url": "https://thebearhouse.com/products/alejandro-ny",
+      "productTitle": "Navy Regular Fit Self Design Polo Neck Sweater with Cable Knit",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-alejandro-ny.png"
+    },
+    {
+      "catalogId": "thebearhouse-nanna-gy",
+      "name": "Grey Houndstooth Design Knitted Sweater",
+      "why": "Combine with relaxed vintage jeans",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-nanna-gy.jpg",
+      "url": "https://thebearhouse.com/products/nanna-gy",
+      "productTitle": "Grey Oversized Fit Knitted Sweater with Tonal Houndstooth Design",
+      "type": "sweater",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-nanna-gy.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    3.23,
+    3.18,
+    2.82,
+    2.39,
+    3.16,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweaters-every-man-should-have-4-0.wav",
+      "from": 0.1,
+      "seconds": 2.88,
+      "text": "ये 4 sweaters हर बंदे की wardrobe में होने चाहिए।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-4-1.wav",
+      "from": 3.33,
+      "seconds": 2.83,
+      "text": "Brown turtleneck dates पर एकदम classy look देगा।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-4-2.wav",
+      "from": 6.51,
+      "seconds": 2.47,
+      "text": "Chill scenes के लिए teal fuzzy standout करेगा।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-4-3.wav",
+      "from": 9.33,
+      "seconds": 2.04,
+      "text": "Smart styling चाहिए तो Navy polo चुनो।"
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-4-4.wav",
+      "from": 11.72,
+      "seconds": 2.81,
+      "text": "Instant premium vibe के लिए Grey houndstooth best."
+    },
+    {
+      "src": "vo/sweaters-every-man-should-have-4-5.wav",
+      "from": 14.88,
+      "seconds": 2.38,
+      "text": "Prices और links के लिए नीचे LINK comment करो।"
+    }
+  ],
+  "music": "music/audio_77bf408ff0.mp3",
+  "coverSeconds": 17.3,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Add a budget callout on the cover screen (e.g., 'All Under ₹2999') to strengthen the value hook alongside 'Price in DM'.",
+      "Show close-up fabric texture detail shots on individual product cards to highlight knit quality."
+    ],
+    "at": "2026-12-30T03:53:02.868Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have-4.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweaters-every-man-should-have-4.cover.jpg",
+  "postCaption": "essential winter sweaters to instantly upgrade your aesthetic\n\n1. Brown Flat Knit Turtleneck Sweater – ₹2,599 (The Bear House)\n2. Teal Abstract Fuzzy Knit Sweater – ₹2,799 (The Bear House)\n3. Navy Cable Knit Polo Sweater – ₹2,799 (The Bear House)\n4. Grey Houndstooth Design Knitted Sweater – ₹2,599 (The Bear House)\nPrices checked 30 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#menswear #winterfits #sweaterweather #streetstyleindia #outfitideas",
+  "publishedAt": "2026-12-30T03:53:08.143Z"
+}
