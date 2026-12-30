@@ -1,0 +1,143 @@
+{
+  "id": "which-fit-wins-clean-casual-5",
+  "kind": "versus",
+  "format": "versus",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Which fit wins: clean casual",
+  "type": "clean casual",
+  "budget": 5499,
+  "hook": "Cool Tones vs Warm Earth Tones",
+  "subhook": "kaunsa fit zyaada sahi hai",
+  "sides": [
+    "Cool Tones",
+    "Warm Earth Tones"
+  ],
+  "dmKeyword": "LINK",
+  "cta": "Vote 1 or 2 · comment LINK to get the fits",
+  "caption": "knitted blue polo combo vs relaxed green tee combo",
+  "hashtags": [
+    "mensfashion",
+    "casualoutfit",
+    "streetwearindia",
+    "mensstyle",
+    "fitcheck"
+  ],
+  "hookStyle": "versus",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "off",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-30T11:23:11.388Z",
+  "createdAt": "2026-12-30T11:23:11.388Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-bigbo-bl",
+      "name": "Blue Relaxed Fit Knitted Polo",
+      "why": "pair textured blue for depth",
+      "store": "The Bear House",
+      "price": 1519,
+      "image": "catalog/thebearhouse-bigbo-bl.jpg",
+      "url": "https://thebearhouse.com/products/bigbo-bl",
+      "productTitle": "Blue Relaxed Fit Knitted Textured Polo with Button Placket",
+      "type": "polo",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1899,
+      "cutout": "cutout/thebearhouse-bigbo-bl.png"
+    },
+    {
+      "catalogId": "thebearhouse-auryn-bk",
+      "name": "Black Solid Pleated Regular Trousers",
+      "why": "anchor with black pleated trousers",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-auryn-bk.jpg",
+      "url": "https://thebearhouse.com/products/auryn-bk",
+      "productTitle": "Black Solid Pleated Regular Fit Semi Casual Trousers",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 7,
+      "mrp": 1699,
+      "cutout": "cutout/thebearhouse-auryn-bk.png"
+    },
+    {
+      "catalogId": "thebearhouse-krolo-gy",
+      "name": "Grey Suede Slip-On Loafers",
+      "why": "finish with grey suede loafers",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-krolo-gy-g4.jpg",
+      "url": "https://thebearhouse.com/products/krolo-gy",
+      "productTitle": "Grey Suede Slip-On Loafers with Tassel Accent",
+      "type": "loafer",
+      "category": "footwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-krolo-gy-g4.png"
+    },
+    {
+      "catalogId": "thebearhouse-markos-gr",
+      "name": "Dark Green Oversized Crew T-Shirt",
+      "why": "layer dark green crew tee",
+      "store": "The Bear House",
+      "price": 1199,
+      "image": "catalog/thebearhouse-markos-gr.jpg",
+      "url": "https://thebearhouse.com/products/markos-gr",
+      "productTitle": "Dark Green Oversized Crew Neck Sporty Casual T-Shirt",
+      "type": "oversized-tee",
+      "category": "top",
+      "sizesInStock": 4,
+      "mrp": 1499,
+      "cutout": "cutout/thebearhouse-markos-gr.png"
+    },
+    {
+      "catalogId": "thebearhouse-looper-bg",
+      "name": "Beige Solid Loose Fit Trouser",
+      "why": "match with loose beige trousers",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-looper-bg.jpg",
+      "url": "https://thebearhouse.com/products/looper-bg",
+      "productTitle": "Beige Solid Loose Fit Casual Trouser",
+      "type": "trouser",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-looper-bg.png"
+    },
+    {
+      "catalogId": "thebearhouse-varsitylow-ltbr",
+      "name": "Light Brown Low-Top Casual Sneakers",
+      "why": "style with light brown sneakers",
+      "store": "The Bear House",
+      "price": 2599,
+      "image": "catalog/thebearhouse-varsitylow-ltbr.jpg",
+      "url": "https://thebearhouse.com/products/varsitylow-ltbr",
+      "productTitle": "Light Brown Low-Top Lace-Up Casual Sneakers",
+      "type": "sneaker",
+      "category": "footwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-varsitylow-ltbr.png"
+    }
+  ],
+  "flags": [],
+  "music": "music/audio_ddf5bf9edf.mp3",
+  "coverSeconds": 10.93,
+  "qc": {
+    "pass": false,
+    "score": 7,
+    "issues": [
+      "Product labels contain e-commerce filler words ('Solid', 'Relaxed Fit', 'Regular') violating label writing standards."
+    ],
+    "improvements": [
+      "Clean up product labels by removing filler text (e.g. use 'Blue Knitted Polo' instead of 'Blue Relaxed Fit Knitted Polo').",
+      "Keep label names concise and conversational so they read naturally at a glance."
+    ],
+    "at": "2026-12-30T11:26:00.783Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/which-fit-wins-clean-casual-5.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/which-fit-wins-clean-casual-5.cover.jpg",
+  "postCaption": "knitted blue polo combo vs relaxed green tee combo\n\n1. Blue Relaxed Fit Knitted Polo – ₹1,519 (The Bear House)\n2. Black Solid Pleated Regular Trousers – ₹1,359 (The Bear House)\n3. Grey Suede Slip-On Loafers – ₹2,599 (The Bear House)\n4. Dark Green Oversized Crew T-Shirt – ₹1,199 (The Bear House)\n5. Beige Solid Loose Fit Trouser – ₹1,689 (The Bear House)\n6. Light Brown Low-Top Casual Sneakers – ₹2,599 (The Bear House)\nFit 1: ₹5,477 · Fit 2: ₹5,487 · prices checked 30 Dec\n\nVote 1 or 2 · comment LINK to get the fits\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\n#mensfashion #casualoutfit #streetwearindia #mensstyle #fitcheck",
+  "publishedAt": "2026-12-30T11:26:07.257Z"
+}

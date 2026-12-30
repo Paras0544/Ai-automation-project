@@ -74,3 +74,4 @@ Jeans under ₹1,999 | jeans | 1999 | finds  ->  jeans-under-1-999
 Sweatshirts every man should have | sweatshirt | 2499 | drop  ->  sweatshirts-every-man-should-have-3
 Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have-3
 Sweaters every man should have | sweater | 2999 | drop  ->  sweaters-every-man-should-have-4
+Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual-5
