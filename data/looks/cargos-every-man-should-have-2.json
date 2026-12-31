@@ -1,0 +1,138 @@
+{
+  "id": "cargos-every-man-should-have-2",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Cargos every man should have",
+  "type": "cargo",
+  "budget": 1999,
+  "hook": "Cargos every man should have",
+  "subhook": "upgrade your bottom wear game",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Essential cargo pants to elevate your daily style.",
+  "hashtags": [
+    "mensfashion",
+    "cargopants",
+    "streetstyle",
+    "mensstyle",
+    "outfitideas"
+  ],
+  "hookStyle": "identity",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-31T11:42:21.976Z",
+  "createdAt": "2026-12-31T11:42:21.976Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-car-accer",
+      "name": "Maroon Textured Waffle Cargo Pants",
+      "why": "Pair with a white tee",
+      "store": "The Bear House",
+      "price": 1359,
+      "image": "catalog/thebearhouse-car-accer.jpg",
+      "url": "https://thebearhouse.com/products/car-accer",
+      "productTitle": "Maroon Textured Waffle Weave Straight Fit Cargo Pants with Flap Pockets",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 1699,
+      "cutout": "cutout/thebearhouse-car-accer.png"
+    },
+    {
+      "catalogId": "thebearhouse-carbonne-br",
+      "name": "Brown Loose Fit Utility Cargo",
+      "why": "Style with cream knit sweater",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-carbonne-br.jpg",
+      "url": "https://thebearhouse.com/products/carbonne-br",
+      "productTitle": "Brown Solid Loose Fit Utility Cargo",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 6,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-carbonne-br.png"
+    },
+    {
+      "catalogId": "thebearhouse-everlys-ol",
+      "name": "Olive Loose Fit Utility Cargo",
+      "why": "Layer with a denim jacket",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-everlys-ol.jpg",
+      "url": "https://thebearhouse.com/products/everlys-ol",
+      "productTitle": "Olive Solid Loose Fit Utility Cargo with Panel Stitch Detailing",
+      "type": "cargo",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599,
+      "cutout": "cutout/thebearhouse-everlys-ol.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.81,
+    2.91,
+    2.32,
+    2.85,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/cargos-every-man-should-have-2-0.wav",
+      "from": 0.1,
+      "seconds": 2.46,
+      "text": "ये तीन cargos हर guy की wardrobe में होने चाहिए।"
+    },
+    {
+      "src": "vo/cargos-every-man-should-have-2-1.wav",
+      "from": 2.91,
+      "seconds": 2.56,
+      "text": "Maroon waffle वाला date nights पर solid लगेगा।"
+    },
+    {
+      "src": "vo/cargos-every-man-should-have-2-2.wav",
+      "from": 5.82,
+      "seconds": 1.97,
+      "text": "Streetwear look के लिए brown loose fit ट्राय करो।"
+    },
+    {
+      "src": "vo/cargos-every-man-should-have-2-3.wav",
+      "from": 8.14,
+      "seconds": 2.5,
+      "text": "Casual outings पर olive utility मस्त vibe देगा।"
+    },
+    {
+      "src": "vo/cargos-every-man-should-have-2-4.wav",
+      "from": 10.99,
+      "seconds": 2.36,
+      "text": "Prices और links के लिए बस LINK comment करो।"
+    }
+  ],
+  "music": "music/audio_c5530410a2.mp3",
+  "coverSeconds": 13.43,
+  "qc": {
+    "pass": false,
+    "score": 4,
+    "issues": [
+      "Product #1 image cutout contains unedited artifacts (white hand outline visible near the left pocket).",
+      "Product #2 image cutout includes an unrelated tan jacket attached to the pants.",
+      "Frame 3 leaves a massive blank empty space across the bottom third of the frame."
+    ],
+    "improvements": [
+      "Refine background removal on product images so only the single garment is visible without cut-out artifacts.",
+      "Adjust the layout on the final CTA frame to fill vertical space more evenly."
+    ],
+    "at": "2026-12-31T11:46:34.972Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/cargos-every-man-should-have-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/cargos-every-man-should-have-2.cover.jpg",
+  "postCaption": "Essential cargo pants to elevate your daily style.\n\n1. Maroon Textured Waffle Cargo Pants – ₹1,359 (The Bear House)\n2. Brown Loose Fit Utility Cargo – ₹1,689 (The Bear House)\n3. Olive Loose Fit Utility Cargo – ₹1,689 (The Bear House)\nPrices checked 31 Dec; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#mensfashion #cargopants #streetstyle #mensstyle #outfitideas",
+  "publishedAt": "2026-12-31T11:46:37.325Z"
+}
