@@ -75,3 +75,4 @@ Sweatshirts every man should have | sweatshirt | 2499 | drop  ->  sweatshirts-ev
 Flannel shirts every man should have | flannel | 1999 | drop  ->  flannel-shirts-every-man-should-have-3
 Sweaters every man should have | sweater | 2999 | drop  ->  sweaters-every-man-should-have-4
 Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual-5
+Guess the price: jeans | jeans | 1999 | guess  ->  guess-the-price-jeans-2

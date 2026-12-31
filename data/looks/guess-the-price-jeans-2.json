@@ -1,0 +1,132 @@
+{
+  "id": "guess-the-price-jeans-2",
+  "kind": "guess",
+  "format": "guess",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Guess the price: jeans",
+  "type": "jeans",
+  "budget": 1999,
+  "hook": "She said my denim looks too expensive",
+  "subhook": "sahi price guess karke dikhao",
+  "dmKeyword": "LINK",
+  "cta": "Guessed right? Comment LINK to get them",
+  "caption": "comment your guesses for these premium relaxed fit jeans",
+  "hashtags": [
+    "mensjeans",
+    "denimstyle",
+    "relaxedfitjeans",
+    "mensfashion",
+    "streetwearindia"
+  ],
+  "hookStyle": "banter",
+  "hashtagStyle": "mixed-5",
+  "voiceover": "on",
+  "priceDisplay": "shown",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2026-12-31T03:52:39.662Z",
+  "createdAt": "2026-12-31T03:52:39.662Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-aeros-bk",
+      "name": "Black Washed Relaxed Fit Jeans",
+      "why": "pair with an oversized shirt",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-aeros-bk.jpg",
+      "url": "https://thebearhouse.com/products/aeros-bk",
+      "productTitle": "Black Washed Mid-Rise Relaxed Fit Jeans with Light Fade",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599
+    },
+    {
+      "catalogId": "thebearhouse-methe-mb",
+      "name": "Mid Blue Relax Fit Jeans",
+      "why": "style with clean white sneakers",
+      "store": "The Bear House",
+      "price": 1494,
+      "image": "catalog/thebearhouse-methe-mb.jpg",
+      "url": "https://thebearhouse.com/products/methe-mb",
+      "productTitle": "Mid Blue Mid-Rise Relax Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 5,
+      "mrp": 2299
+    },
+    {
+      "catalogId": "thebearhouse-wavel-mb",
+      "name": "Mid Blue Relaxed Fit Jeans",
+      "why": "layer with a chunky knit",
+      "store": "The Bear House",
+      "price": 1689,
+      "image": "catalog/thebearhouse-wavel-mb.jpg",
+      "url": "https://thebearhouse.com/products/wavel-mb",
+      "productTitle": "Mid Blue Mid-Rise Relaxed Fit Jeans",
+      "type": "jeans",
+      "category": "bottom",
+      "sizesInStock": 4,
+      "mrp": 2599
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.67,
+    3.85,
+    2.7,
+    3.41,
+    3.4
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/guess-the-price-jeans-2-0.wav",
+      "from": 0.1,
+      "seconds": 2.32,
+      "text": "उसने बोला मेरी denim बहुत महंगी लगती है!"
+    },
+    {
+      "src": "vo/guess-the-price-jeans-2-1.wav",
+      "from": 2.77,
+      "seconds": 3.5,
+      "text": "ये black washed fit एकदम classy है, price guess?"
+    },
+    {
+      "src": "vo/guess-the-price-jeans-2-2.wav",
+      "from": 6.62,
+      "seconds": 2.17,
+      "text": "इस mid blue की chill vibe का price सोचो!"
+    },
+    {
+      "src": "vo/guess-the-price-jeans-2-3.wav",
+      "from": 9.32,
+      "seconds": 3.06,
+      "text": "Relaxed mid blue baggy looks देगा, price कितना?"
+    },
+    {
+      "src": "vo/guess-the-price-jeans-2-4.wav",
+      "from": 12.73,
+      "seconds": 1.99,
+      "text": "सबकी links के लिए comment करो LINK!"
+    }
+  ],
+  "music": "music/audio_9b5def363d.mp3",
+  "coverSeconds": 15.37,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Add a subtle budget indicator (e.g., 'All Under ₹1,999') directly on the hook frame to capture price-sensitive scrollers instantly.",
+      "Include full-body styled visuals or quick outfit pairing pop-ups instead of just text styling tips on product cards.",
+      "Increase the contrast of price badges on the final grid frame to make prices pop even faster on small mobile screens."
+    ],
+    "at": "2026-12-31T03:56:44.159Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-jeans-2.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/guess-the-price-jeans-2.cover.jpg",
+  "postCaption": "comment your guesses for these premium relaxed fit jeans\n\n1. Black Washed Relaxed Fit Jeans – ₹1,689 (The Bear House)\n2. Mid Blue Relax Fit Jeans – ₹1,494 (The Bear House)\n3. Mid Blue Relaxed Fit Jeans – ₹1,689 (The Bear House)\nPrices checked 31 Dec; they can change.\n\nGuessed right? Comment LINK to get them\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.\n#mensjeans #denimstyle #relaxedfitjeans #mensfashion #streetwearindia",
+  "publishedAt": "2026-12-31T03:56:48.692Z"
+}
