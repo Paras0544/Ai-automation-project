@@ -77,3 +77,4 @@ Sweaters every man should have | sweater | 2999 | drop  ->  sweaters-every-man-s
 Which fit wins: clean casual | clean casual | 5499 | versus  ->  which-fit-wins-clean-casual-5
 Guess the price: jeans | jeans | 1999 | guess  ->  guess-the-price-jeans-2
 Cargos every man should have | cargo | 1999 | drop  ->  cargos-every-man-should-have-2
+Which fit wins: streetwear | streetwear | 5499 | versus  ->  which-fit-wins-streetwear-2
