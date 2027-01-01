@@ -1,0 +1,128 @@
+{
+  "id": "sweatshirts-every-man-should-have-4",
+  "kind": "drop",
+  "format": "drop",
+  "source": "catalog",
+  "status": "ready",
+  "occasion": "Sweatshirts every man should have",
+  "type": "sweatshirt",
+  "budget": 2499,
+  "hook": "Sweatshirts every man should have under ₹2,499",
+  "subhook": "time to upgrade your layers",
+  "dmKeyword": "LINK",
+  "cta": "Comment LINK for prices + links",
+  "caption": "Elevated sweatshirt options for your rotation.",
+  "hashtags": [],
+  "hookStyle": "identity",
+  "hashtagStyle": "none",
+  "voiceover": "on",
+  "priceDisplay": "dm-only",
+  "mode": "board",
+  "fitImages": [],
+  "pricesCheckedAt": "2027-01-01T11:54:36.328Z",
+  "createdAt": "2027-01-01T11:54:36.328Z",
+  "items": [
+    {
+      "catalogId": "thebearhouse-pharoh-wh",
+      "name": "White Relaxed Fit High-Neck Knitted Sweatshirt",
+      "why": "Layer over straight trousers",
+      "store": "The Bear House",
+      "price": 1299,
+      "image": "catalog/thebearhouse-pharoh-wh.jpg",
+      "url": "https://thebearhouse.com/products/pharoh-wh",
+      "productTitle": "White Relaxed Fit High-Neck Knitted Sweatshirt with Classic Stripe Design",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 5,
+      "mrp": 1999,
+      "cutout": "cutout/thebearhouse-pharoh-wh.png"
+    },
+    {
+      "catalogId": "thebearhouse-philis-dkbr",
+      "name": "Dark brown graphic crew-neck sweatshirt",
+      "why": "Pair with relaxed denim",
+      "store": "The Bear House",
+      "price": 2499,
+      "image": "catalog/thebearhouse-philis-dkbr.jpg",
+      "url": "https://thebearhouse.com/products/philis-dkbr",
+      "productTitle": "Dark Brown Relaxed Fit Graphic Crew-Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 6,
+      "cutout": "cutout/thebearhouse-philis-dkbr.png"
+    },
+    {
+      "catalogId": "thebearhouse-philis-ow",
+      "name": "Off-White Relaxed Fit Graphic Crew-Neck Sweatshirt",
+      "why": "Style with earth tones",
+      "store": "The Bear House",
+      "price": 2499,
+      "image": "catalog/thebearhouse-philis-ow.jpg",
+      "url": "https://thebearhouse.com/products/philis-ow",
+      "productTitle": "Off-White Relaxed Fit Graphic Crew-Neck Sweatshirt",
+      "type": "sweatshirt",
+      "category": "outerwear",
+      "sizesInStock": 4,
+      "cutout": "cutout/thebearhouse-philis-ow.png"
+    }
+  ],
+  "flags": [],
+  "sceneSeconds": [
+    2.77,
+    2.08,
+    2.23,
+    2.92,
+    3.2
+  ],
+  "voiceoverLang": "hi",
+  "vo": [
+    {
+      "src": "vo/sweatshirts-every-man-should-have-4-0.wav",
+      "from": 0.1,
+      "seconds": 2.42,
+      "text": "इस winter 3 sweatshirts हर बंदे को चाहिए."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-4-1.wav",
+      "from": 2.87,
+      "seconds": 1.73,
+      "text": "ये white high-neck relaxed look देता है."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-4-2.wav",
+      "from": 4.95,
+      "seconds": 1.88,
+      "text": "dark brown graphic piece chill vibe देगा."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-4-3.wav",
+      "from": 7.18,
+      "seconds": 2.57,
+      "text": "off-white graphic sweatshirt denims के साथ जचेगी."
+    },
+    {
+      "src": "vo/sweatshirts-every-man-should-have-4-4.wav",
+      "from": 10.1,
+      "seconds": 2.11,
+      "text": "prices और links के लिए comment करो LINK."
+    }
+  ],
+  "music": "music/audio_2dd00a3bbb.mp3",
+  "coverSeconds": 12.53,
+  "qc": {
+    "pass": true,
+    "score": 9,
+    "issues": [],
+    "improvements": [
+      "Ensure the drop poster format accurately reflects all product types when multiple distinct garments are shown",
+      "Monitor engagement on the price-in-DM experiment to confirm higher comment rates compared to visible pricing",
+      "Maintain consistent typography hierarchy across all product detail cards"
+    ],
+    "model": "gemini-flash-lite-latest",
+    "at": "2027-01-01T11:57:11.220Z"
+  },
+  "videoUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-every-man-should-have-4.mp4",
+  "coverUrl": "https://github.com/Paras0544/Ai-automation-project/releases/download/reels/sweatshirts-every-man-should-have-4.cover.jpg",
+  "postCaption": "Elevated sweatshirt options for your rotation.\n\n1. White Relaxed Fit High-Neck Knitted Sweatshirt – ₹1,299 (The Bear House)\n2. Dark brown graphic crew-neck sweatshirt – ₹2,499 (The Bear House)\n3. Off-White Relaxed Fit Graphic Crew-Neck Sweatshirt – ₹2,499 (The Bear House)\nPrices checked 1 Jan; they can change.\n\nComment LINK for prices + links\n🔔 Daily price drops & new finds on Telegram: t.me/wellpricedfit (link in bio)\n\n#affiliate · I may earn a small commission from these links.\nVoiceover is AI-generated. Products, photos and prices are real.",
+  "publishedAt": "2027-01-01T11:57:14.552Z"
+}
